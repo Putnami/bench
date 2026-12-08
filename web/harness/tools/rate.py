@@ -63,7 +63,7 @@ if svc is None:
     sys.exit(f"no cgroup for container {svc_id}")
 warm = ["wrk", f"-t{THREADS}", "-c64", f"-d{WARMUP_S}s", "--timeout=30s", "-H", f"User-Agent: {UA}"]
 if users:
-    warm += ["-s", "/w/users.lua", url, "--", "expect=200", "pattern=.", f"users={users}"]
+    warm += ["-s", "/w/users.lua", url, "--", "expect=200", "pattern=.", f"users={users}", f"threads={THREADS}"]
 else:
     warm += [url]
 subprocess.run(warm, capture_output=True)

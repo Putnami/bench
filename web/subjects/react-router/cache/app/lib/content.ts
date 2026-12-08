@@ -7,7 +7,7 @@ export interface Row {
   price: string;
 }
 
-const store = globalThis as unknown as { __benchVersion?: number };
+const store = globalThis as unknown as { __benchVersion?: number; __benchFetches?: number };
 
 export function contentVersion(): number {
   return store.__benchVersion ?? 1;
@@ -18,7 +18,25 @@ export function publish(): number {
   return store.__benchVersion;
 }
 
+// The calls of fetchRows, counted on globalThis like the version. On SIGUSR2 the process prints
+// `bench-fetches <calls>` on stdout: the harness reads it around a measured window, to count the
+// answers that were not cache hits (web/SPEC.md, part B). The first call sets the handler, so a
+// process that never fetched prints nothing, and the module has no side effect when it loads.
+type Process = { on?: (signal: string, listener: () => void) => unknown; stdout?: { write(text: string): unknown } };
+
+function countFetch(): void {
+  if (store.__benchFetches === undefined) {
+    const proc = (globalThis as unknown as { process?: Process }).process;
+    if (proc?.on && proc.stdout) {
+      const stdout = proc.stdout;
+      proc.on('SIGUSR2', () => stdout.write(`bench-fetches ${store.__benchFetches ?? 0}\n`));
+    }
+  }
+  store.__benchFetches = (store.__benchFetches ?? 0) + 1;
+}
+
 export async function fetchRows(count: number, prefix = 'Item'): Promise<Row[]> {
+  countFetch();
   await new Promise((resolve) => setTimeout(resolve, 20));
   const rows: Row[] = [];
   for (let i = 1; i <= count; i++) rows.push({ id: i, name: `${prefix} ${i}`, price: (i * 1.5).toFixed(2) });

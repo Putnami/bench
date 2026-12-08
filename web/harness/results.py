@@ -18,11 +18,14 @@ OUT = sys.argv[1]
 CAMPAIGN = os.environ.get("CAMPAIGN", os.path.basename(os.path.abspath(OUT)))
 PATHS = {"health": "/health", "home": "/", "table-100": "/table/100", "table-1000": "/table/1000",
          "nested": "/nested/a/b/c", "stream": "/stream", "static": "/static", "isr": "/isr", "tagged": "/tagged",
-         "user-cached": "/user/cached", "user-live": "/user/live"}
+         "user-cached": "/user/cached", "user-one": "/user/cached as user 1", "user-live": "/user/live"}
 CACHE_PAGES = {"home": "/", "static": "/static", "isr": "/isr", "tagged": "/tagged", "user-cached": "/user/cached",
                "user-live": "/user/live"}
-RUNTIME_KPIS = (("cpu_per_request", "cpu_per_request_us", "µs"), ("peak_rps", "peak_rps", "requests/s"),
-                ("memory_under_load", "memory_under_load_mib", "MiB"))
+# id, key of the raw JSON, unit, scale, digits. fetches_per_request: part B only (measure.py counts fetchRows there).
+RUNTIME_KPIS = (("cpu_per_request", "cpu_per_request_us", "µs", 1, 2), ("peak_rps", "peak_rps", "requests/s", 1, 2),
+                ("memory_under_load", "memory_under_load_mib", "MiB", 1, 2),
+                ("bytes_per_request", "bytes_per_request", "KiB", 1 / 1024, 2),
+                ("fetches_per_request", "fetches_per_request", "fetches/request", 1, 4))
 # The publication of web/SPEC.md, "Publication": who pays the rebuild and what it costs. publish_post is timed, never compared.
 PUBLISH_KPIS = (("publish_rebuild_paid_by", "paid_by", "who"), ("publish_post", "post_ms_p50", "ms"),
                 ("publish_first_get", "first_get_ms_p50", "ms"), ("publish_first_request_fresh", "first_request_fresh", "of 10"),
@@ -95,13 +98,15 @@ for path in sorted(glob.glob(f"{OUT}/raw/*/*/runtime*/r*/*.json")):
                       "loadavg_after_1m": (r.get("loadavg_after") or [None])[0], "generator_share": r.get("generator_share"),
                       "service_cpu_usec": r.get("service_cpu_usec"), "window_s": (r.get("window_us") or 0) / 1e6,
                       "steal_max": r.get("steal_max"), "memory_method": r.get("memory_method"),
+                      "prime_s": (r.get("prime") or {}).get("seconds"), "prime_to_window_end_s": r.get("prime_to_window_end_s"),
+                      "fetches": r.get("fetches"), "fetches_unavailable": r.get("fetches_unavailable"),
                       "busy_cores": " ".join(f"{c[3:]}:{v['busy']:.0%}" for c, v in (r.get("cores") or {}).items() if v["busy"] >= 0.05)})
     if not r.get("valid"):
         bad(subject, profile, scenario, rnd, item, "; ".join(r.get("invalid", [])))
         continue
-    for kpi, key, unit in RUNTIME_KPIS:
+    for kpi, key, unit, scale, digits in RUNTIME_KPIS:
         if r.get(key) is not None:
-            row(subject, profile, scenario, condition, item, kpi, rnd, round(r[key], 2), unit, measured_at(path))
+            row(subject, profile, scenario, condition, item, kpi, rnd, round(r[key] * scale, digits), unit, measured_at(path))
 
 for path in sorted(glob.glob(f"{OUT}/raw/*/*/fixed-rate/r*/*.json")):
     subject, profile, scenario, rnd, name = split(path)
@@ -203,8 +208,9 @@ for r in rows:
 for key, members in groups.items():
     subject, profile, scenario, condition, item, kpi, unit = key
     values, date = [m["value"] for m in members], max(m["measured_at"] for m in members)
+    digits = 4 if kpi == "fetches_per_request" else 3
     for name, value in (("median", statistics.median(values)), ("min", min(values)), ("max", max(values))):
-        row(subject, profile, scenario, condition, item, kpi, name, round(value, 3), unit, date)
+        row(subject, profile, scenario, condition, item, kpi, name, round(value, digits), unit, date)
 
 fields = ["campaign", "category", "subject", "subject_version", "profile", "scenario", "condition", "item", "kpi",
           "round", "value", "unit", "measured_at"]
@@ -231,7 +237,7 @@ vms = load(f"{OUT}/vms.json") if os.path.exists(f"{OUT}/vms.json") else None
 parity = {os.path.basename(p)[:-5]: load(p)["ok"] for p in glob.glob(f"{OUT}/parity/*.json")}
 browser_version = next((load(p).get("browser") for p in glob.glob(f"{OUT}/raw/*/*/browser/r*/*.json")), None)
 manifest = {
-    "campaign": CAMPAIGN, "category": "web", "spec_version": 1, "harness_commit": machine.get("harness_commit"),
+    "campaign": CAMPAIGN, "category": "web", "spec_version": 2, "harness_commit": machine.get("harness_commit"),
     "machine": {"provider": "gcp" if machine.get("zone") else None, "type": machine.get("machine_type"),
                 "zone": machine.get("zone"), "cpu_model": machine.get("cpu_model"), "kernel": machine.get("kernel"),
                 "cmdline": machine.get("cmdline"), "docker": machine.get("docker"), "docker_host": machine.get("docker_host"),
@@ -277,7 +283,7 @@ def floor_of(subject):
     runtime = next((i["versions"].get("runtime", "") for i in images.values() if i["subject"] == subject), "")
     return "react-floor" if runtime.startswith("bun") else "react-floor-node" if runtime.startswith("node") else None
 items = lambda part: [f"{part}:{p}" for p in (["/health", "/", "/table/100", "/table/1000", "/nested/a/b/c", "/stream"] if part == "render"
-                                               else list(CACHE_PAGES.values()))]
+                                               else list(CACHE_PAGES.values()) + [PATHS["user-one"]])]
 lines = [f"# Summary of {CAMPAIGN}", ""]
 pct = lambda v: f"{v:.2%}" if v is not None else "n/a"
 aa_line = lambda a: (f"{a['valid_passes']} valid passes of {a['passes']}, gap between A and B {pct(a.get('gap'))}"
@@ -320,7 +326,8 @@ def table(title, scenario, kpi, part, unit=None, fmt="{:.1f}"):
 
 for part, name in (("render", "part A"), ("cache", "part B")):
     for scenario in ("runtime", "runtime-quota"):
-        for kpi, fmt in (("cpu_per_request", "{:.0f}"), ("peak_rps", "{:.0f}"), ("memory_under_load", "{:.0f}")):
+        for kpi, fmt in (("cpu_per_request", "{:.0f}"), ("peak_rps", "{:.0f}"), ("memory_under_load", "{:.0f}"),
+                         ("bytes_per_request", "{:.1f}"), ("fetches_per_request", "{:.4f}")):
             lines += table(f"{name}, {scenario}: {kpi}, median (min-max)", scenario, kpi, part, fmt=fmt)
     for kpi in ("latency_p50", "latency_p99"):
         lines += table(f"{name}, fixed-rate: {kpi} ms", "fixed-rate", kpi, part, fmt="{:.2f}")
