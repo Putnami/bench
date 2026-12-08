@@ -1,0 +1,28 @@
+{
+ "harness_commit": "2026-12-07-web",
+ "zone": "us-central1-a",
+ "machine_type": "c4-highcpu-32",
+ "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+ "kernel": "7.0.0-1021-gcp",
+ "cmdline": "BOOT_IMAGE=/vmlinuz-7.0.0-1021-gcp root=PARTUUID=0170ee9f-e9b0-40d7-97b7-713e3042e908 ro console=ttyS0,115200 nohz_full=2-5 rcu_nocbs=2-5 irqaffinity=0-1 panic=-1",
+ "isolated": "",
+ "nohz_full": "2-5",
+ "docker": "29.1.3",
+ "docker_host": "Ubuntu 24.04.5 LTS, kernel 7.0.0-1021-gcp, 2 CPUs, 67415498752 bytes",
+ "runtimes": "bun",
+ "cores": {
+  "service": "2",
+  "service_all": "2-5",
+  "generator": "6-9",
+  "probes": "14-15"
+ },
+ "load": {
+  "wrk_threads": 4,
+  "wrk_connections": 64,
+  "wrk_timeout_s": 30,
+  "warmup_s": 5,
+  "measure_s": 20,
+  "rate_s": 20,
+  "generator_max": 0.8
+ }
+}

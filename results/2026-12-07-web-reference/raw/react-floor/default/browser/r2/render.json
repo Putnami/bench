@@ -1,0 +1,317 @@
+{
+ "browser": "159.0.8154.6",
+ "/": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 48,
+  "tbt_ms": 0,
+  "fcp_ms": 48,
+  "html_bytes": 672,
+  "html_gzip_bytes": 406,
+  "client_js_bytes": 214583,
+  "client_js_gzip_bytes": 66755,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 672,
+    "html_gzip_bytes": 406,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   }
+  ]
+ },
+ "/table/100": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 60,
+  "tbt_ms": 0,
+  "fcp_ms": 60,
+  "html_bytes": 10109,
+  "html_gzip_bytes": 1986,
+  "client_js_bytes": 214583,
+  "client_js_gzip_bytes": 66755,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 0,
+    "html_bytes": 10109,
+    "html_gzip_bytes": 1986,
+    "client_js_bytes": 214583,
+    "client_js_gzip_bytes": 66755,
+    "scripts": [
+     "/client.js"
+    ],
+    "hydrated": null
+   }
+  ]
+ }
+}

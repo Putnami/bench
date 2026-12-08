@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Table, { type Row } from '../../components/Table';
+
+const rows = Number(Astro.params.rows);
+if (!Number.isInteger(rows) || rows < 1 || rows > 5000) {
+  return Astro.rewrite('/404');
+}
+
+const items: Row[] = [];
+for (let i = 1; i <= rows; i++) items.push({ id: i, name: `Item ${i}`, price: (i * 1.5).toFixed(2) });
+---
+<Layout>
+  <Table rows={rows} items={items} />
+</Layout>

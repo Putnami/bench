@@ -1,0 +1,9 @@
+subject,profile,scenario,round,item,cause
+vike-bun,minimal,runtime,1,render:/stream,224 bodies of the wrong shape out of 224 sampled
+vike-bun,minimal,runtime,2,render:/stream,228 bodies of the wrong shape out of 228 sampled
+vike-bun,minimal,runtime,3,render:/stream,192 bodies of the wrong shape out of 192 sampled
+vike-bun,minimal,runtime,4,render:/stream,227 bodies of the wrong shape out of 227 sampled
+vike-bun,minimal,runtime,5,render:/stream,212 bodies of the wrong shape out of 212 sampled
+react-router-bun,minimal,fixed-rate,1,cache:/static,47.6 answers/s for a rate of 89
+react-router-bun,minimal,fixed-rate,2,cache:/static,48.1 answers/s for a rate of 89
+react-router-bun,minimal,fixed-rate,3,cache:/static,41.0 answers/s for a rate of 89

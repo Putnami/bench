@@ -1,0 +1,12 @@
+{
+ "subject": "react-router",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:828b8afd6c9d5b811d36ffd9efdfbab4d65e691c72537856a03d8fc657029abe",
+ "size_bytes": 70888280,
+ "build_seconds": 7,
+ "versions": {
+  "react-router": "8.5.3",
+  "runtime": "node v24.23.0"
+ }
+}

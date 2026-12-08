@@ -1,0 +1,781 @@
+subject,profile,scenario,round,item,valid,loadavg_before_1m,loadavg_after_1m,generator_share,service_cpu_usec,window_s,steal_max,memory_method,busy_cores
+astro,default,runtime,1,cache:/,True,1.3,1.34,0.037899518939078,20028045,20.030913881,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,cache:/isr,True,1.49,1.96,0.033586613619955026,20023165,20.02726466,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,cache:/static,True,1.39,1.68,0.07166282013729838,20020432,20.026277186,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:7% 9:8%
+astro,default,runtime,1,cache:/tagged,True,1.88,1.7,0.0321022875966325,20017101,20.021992142000002,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,cache:/user/cached,True,1.73,1.71,0.008239610456204421,18146303,20.032985889,0.0,memory.peak reset,2:91%
+astro,default,runtime,1,cache:/user/live,True,1.65,2.1,0.008372331502484185,17751191,20.03474181,0.0,memory.peak reset,2:89%
+astro,default,runtime,1,render:/health,True,0.72,0.87,0.021322899356775466,20023532,20.027224856,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,render:/,True,0.88,0.98,0.01165526329659486,20014742,20.020890482000002,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,render:/nested/a/b/c,True,1.55,1.52,0.007608489776638999,20026094,20.033410634,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,render:/stream,True,1.48,1.42,0.009873723811114059,15467205,20.026816,0.0,memory.peak reset,2:77%
+astro,default,runtime,1,render:/table/100,True,1.06,1.18,0.006230596410948214,20026601,20.03038582,0.0,memory.peak reset,2:100%
+astro,default,runtime,1,render:/table/1000,True,1.07,1.51,0.006449849728866719,20032414,20.042637493,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,cache:/,True,1.24,1.22,0.03896969838535524,20017974,20.021267352000002,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,cache:/isr,True,1.92,1.74,0.03246715887817539,20015252,20.023895606,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,cache:/static,True,1.29,2.0,0.07446263438990883,20020583,20.024845511,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:7% 9:7%
+astro,default,runtime,2,cache:/tagged,True,1.68,1.76,0.03412851977795185,20023749,20.033164475000003,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,cache:/user/cached,True,1.56,1.53,0.007966999140644348,17896520,20.030471597,0.0,memory.peak reset,2:89%
+astro,default,runtime,2,cache:/user/live,True,1.57,1.41,0.008065431783798056,17780792,20.027322074,0.0,memory.peak reset,2:89%
+astro,default,runtime,2,render:/health,True,0.68,0.77,0.021596566697129213,20017625,20.020624392000002,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,render:/,True,0.79,1.14,0.011444480813935107,20023328,20.026880531,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,render:/nested/a/b/c,True,1.52,1.74,0.007517195382453495,20022832,20.026351896,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,render:/stream,True,1.54,1.45,0.009875148085750888,15465488,20.026332596,0.0,memory.peak reset,2:77%
+astro,default,runtime,2,render:/table/100,True,1.04,1.24,0.005901023652093853,20025440,20.028940226,0.0,memory.peak reset,2:100%
+astro,default,runtime,2,render:/table/1000,True,1.38,1.48,0.005735496428357747,20028525,20.038195723,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,cache:/,True,1.01,1.3,0.038295945617968986,20014574,20.018104727,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,cache:/isr,True,1.61,1.44,0.02993291160925694,20022762,20.029357913,0.0,memory.peak reset,2:100% 8:5%
+astro,default,runtime,3,cache:/static,True,1.52,1.58,0.0688627408708895,20017320,20.020202254,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:7% 9:7%
+astro,default,runtime,3,cache:/tagged,True,1.4,1.58,0.0317210711785743,20023430,20.026357131,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,cache:/user/cached,True,1.86,1.68,0.00666027850197496,19361795,20.032720848,0.0,memory.peak reset,2:97%
+astro,default,runtime,3,cache:/user/live,True,1.63,1.54,0.006687819669641763,19188713,20.025323142,0.0,memory.peak reset,2:96%
+astro,default,runtime,3,render:/health,True,1.22,1.58,0.021049984375826603,20021463,20.024812963,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,render:/,True,1.86,1.9,0.011487735153260029,20002766,20.027729307,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,render:/nested/a/b/c,True,1.65,1.84,0.006626168242110577,20010154,20.025902625999997,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,render:/stream,True,1.63,1.8,0.009450647296404463,16555646,20.018073267000002,0.0,memory.peak reset,2:83%
+astro,default,runtime,3,render:/table/100,True,1.83,1.66,0.005886600317608567,20027654,20.030576842,0.0,memory.peak reset,2:100%
+astro,default,runtime,3,render:/table/1000,True,1.69,1.7,0.0063045415355227116,20037613,20.045708206999997,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,cache:/,True,2.06,1.9,0.03820341486816275,20016225,20.019957709,0.0,memory.peak reset,2:100% 7:5%
+astro,default,runtime,4,cache:/isr,True,1.94,1.96,0.0345202399696124,20032325,20.036339568,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,cache:/static,True,1.91,2.02,0.07485659935211482,20023035,20.026163530999998,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:7% 9:8%
+astro,default,runtime,4,cache:/tagged,True,1.97,2.54,0.03375714743698155,20024883,20.027951155,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,cache:/user/cached,True,2.6,2.29,0.00793736626939009,17824862,20.030542198,0.0,memory.peak reset,2:89%
+astro,default,runtime,4,cache:/user/live,True,2.18,1.78,0.008194464025497799,17638754,20.03715551,0.0,memory.peak reset,2:88%
+astro,default,runtime,4,render:/health,True,1.75,2.28,0.021375671360444343,20026288,20.029674988,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,render:/,True,2.5,2.62,0.011575926400696619,20018187,20.021766896000003,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,render:/nested/a/b/c,True,1.65,1.53,0.0075186729657961,20023322,20.030130408,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,render:/stream,True,1.4,1.9,0.009583411150703615,15135159,20.026559122000002,0.0,memory.peak reset,2:76%
+astro,default,runtime,4,render:/table/100,True,2.29,1.99,0.006293846679291258,20018342,20.03353536,0.0,memory.peak reset,2:100%
+astro,default,runtime,4,render:/table/1000,True,1.99,1.71,0.005815356734310207,20041261,20.044643059000002,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,cache:/,True,2.42,2.24,0.038303062589029505,20021643,20.024606341,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,cache:/isr,True,2.04,2.21,0.03270763789485752,20016214,20.023954408,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,cache:/static,True,2.14,1.95,0.07414981728517132,20023053,20.026256359999998,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:8% 9:8%
+astro,default,runtime,5,cache:/tagged,True,2.03,2.06,0.033592589604262875,20019876,20.023225596,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,cache:/user/cached,True,2.29,2.57,0.008109754824473875,17983237,20.027177579999996,0.0,memory.peak reset,2:90%
+astro,default,runtime,5,cache:/user/live,True,2.45,2.18,0.008335976320172562,17756546,20.028337844,0.0,memory.peak reset,2:89%
+astro,default,runtime,5,render:/health,True,1.24,1.75,0.021826831381464993,20021140,20.024551084,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,render:/,True,1.69,1.7,0.01165090954394505,20024013,20.026762642,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,render:/nested/a/b/c,True,1.7,1.57,0.007266327506064344,20023480,20.026932433,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,render:/stream,True,1.84,1.66,0.01001690723530782,15703784,20.022921774999997,0.0,memory.peak reset,2:78%
+astro,default,runtime,5,render:/table/100,True,1.51,1.37,0.006634475808420042,20032005,20.035418598,0.0,memory.peak reset,2:100%
+astro,default,runtime,5,render:/table/1000,True,1.34,1.59,0.006113783546922732,20061943,20.065070844999997,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,1,cache:/static,True,0.81,0.94,0.03212204365090673,20048590,20.053923312,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,1,cache:/user/live,True,1.02,1.68,0.0051750988277428685,20040408,20.043868427,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,2,cache:/static,True,1.3,1.27,0.030483042872050004,20038357,20.041576969999998,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,2,cache:/user/live,True,1.33,1.61,0.004682902160941858,20038605,20.041151144,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,3,cache:/static,True,0.77,0.9,0.032401245543388864,19985028,20.038635525,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,3,cache:/user/live,True,0.98,1.2,0.005297952783173055,20046781,20.049725686000002,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,4,cache:/static,True,1.52,1.59,0.03124027517633975,20004243,20.045189949999997,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,4,cache:/user/live,True,1.78,2.45,0.004973326568524225,20046211,20.049608370999998,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,5,cache:/static,True,1.08,1.05,0.03014437211361989,20009492,20.058619822,0.0,memory.peak reset,2:100%
+next-cc,default,runtime,5,cache:/user/live,True,1.12,1.15,0.005169870838030866,20035501,20.049098565,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,1,cache:/,True,1.17,1.2,0.016751358441858284,20019982,20.023555174,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,1,cache:/isr,True,1.26,1.56,0.005239036024755453,20128357,20.140823522,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,1,cache:/static,True,1.18,1.13,0.05416214941122499,20028033,20.030773553,0.0,memory.peak reset,2:100% 6:6% 8:7% 9:6%
+next-cc,minimal,runtime,1,cache:/tagged,True,1.52,1.44,0.05465142478710719,20039605,20.042725405000002,0.0,memory.peak reset,2:100% 6:6% 7:5% 9:6%
+next-cc,minimal,runtime,1,cache:/user/cached,True,1.37,1.91,0.004178375556047373,20045300,20.048760308,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,1,cache:/user/live,True,1.84,1.83,0.005099335706098066,20041735,20.045061924,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,2,cache:/,True,1.44,1.45,0.017162724751421575,20022807,20.025651811,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,2,cache:/isr,True,1.46,1.33,0.005092333297358321,20122103,20.124959231,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,2,cache:/static,True,1.41,1.38,0.0537828411879477,20035725,20.038324049,0.0,memory.peak reset,2:100% 6:6% 8:5% 9:7%
+next-cc,minimal,runtime,2,cache:/tagged,True,1.38,1.35,0.05421540352030679,20027193,20.030423633999998,0.0,memory.peak reset,2:100% 6:5% 8:5% 9:6%
+next-cc,minimal,runtime,2,cache:/user/cached,True,1.48,1.64,0.0036852811820968145,20046086,20.048877236000003,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,2,cache:/user/live,True,1.46,1.33,0.004752993144976479,20034457,20.038004915,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,3,cache:/,True,1.26,1.25,0.016601715140214437,20016337,20.019618286,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,3,cache:/isr,True,1.53,1.57,0.005240279926355957,20140187,20.142673957,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,3,cache:/static,True,1.13,1.23,0.0539617995954791,20037090,20.040255479,0.0,memory.peak reset,2:100% 6:6% 7:6% 8:9%
+next-cc,minimal,runtime,3,cache:/tagged,True,1.48,1.47,0.053161348535823244,20028006,20.030746573,0.0,memory.peak reset,2:100% 7:8% 8:7% 9:5%
+next-cc,minimal,runtime,3,cache:/user/cached,True,1.52,1.7,0.00428969149781843,20040215,20.04351596,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,3,cache:/user/live,True,1.64,1.61,0.004761873018009191,20038052,20.041798603,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,4,cache:/,True,2.14,2.11,0.017137374781115752,20022739,20.026244065,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,4,cache:/isr,True,1.82,2.02,0.005285018744741428,20124671,20.128121609,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,4,cache:/static,True,2.02,1.8,0.053969992473974764,20034265,20.037134534000003,0.0,memory.peak reset,2:100% 6:6% 8:6% 9:5%
+next-cc,minimal,runtime,4,cache:/tagged,True,1.93,1.74,0.05360587305956121,20034221,20.037067557999997,0.0,memory.peak reset,2:100% 6:8% 9:5%
+next-cc,minimal,runtime,4,cache:/user/cached,True,1.76,1.88,0.003914915878393063,20043654,20.046471607,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,4,cache:/user/live,True,1.81,1.87,0.0049102748250083985,20049046,20.052492682999997,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,5,cache:/,True,1.22,1.15,0.016823517349383137,20022201,20.024676945,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,5,cache:/isr,True,1.24,1.68,0.005471681808120617,20161053,20.164641123,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,5,cache:/static,True,1.13,1.17,0.0538480307911476,20036649,20.039966813,0.0,memory.peak reset,2:100% 8:7% 9:6%
+next-cc,minimal,runtime,5,cache:/tagged,True,1.65,1.93,0.05293826425797941,20032729,20.035635185,0.0,memory.peak reset,2:100% 7:5% 8:8% 9:6%
+next-cc,minimal,runtime,5,cache:/user/cached,True,1.94,2.03,0.0042099756200846255,20061138,20.064189825,0.0,memory.peak reset,2:100%
+next-cc,minimal,runtime,5,cache:/user/live,True,1.95,1.76,0.004637414249075507,20041961,20.04468331,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,1,cache:/static,True,1.47,1.33,0.019849464183357552,20027975,20.040289064,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,1,cache:/user/live,True,1.39,1.53,0.007253891251109167,20031478,20.034522846999998,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,1,render:/,True,1.26,1.39,0.006010784590235963,20030023,20.032492962000003,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,1,render:/table/1000,True,1.44,1.38,0.005930667890286402,20084924,20.089727195000002,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,2,cache:/static,True,1.56,1.6,0.01940633317207036,20041942,20.044603303,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,2,cache:/user/live,True,1.95,1.83,0.007099816082072191,20031647,20.034392209,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,2,render:/,True,1.15,1.38,0.006039236722630034,20046819,20.049719122000003,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,2,render:/table/1000,True,1.35,1.57,0.005731179268935669,20074280,20.085351478,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,3,cache:/static,True,1.5,1.36,0.02053870594099095,20029064,20.032311246,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,3,cache:/user/live,True,1.41,1.36,0.007375205934609186,20022907,20.033677881000003,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,3,render:/,True,0.67,1.12,0.005793321746774697,20002163,20.03371383,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,3,render:/table/1000,True,1.11,1.33,0.006434361413691647,20096454,20.100091009,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,4,cache:/static,True,1.72,1.51,0.01976567884469085,20027274,20.030604722,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,4,cache:/user/live,True,1.55,1.53,0.006730728477737856,20021396,20.023946954,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,4,render:/,True,1.23,1.56,0.006207013641548228,20029285,20.031935997,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,4,render:/table/1000,True,1.52,1.5,0.006302524549563707,20067797,20.084927715,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,5,cache:/static,True,1.8,1.64,0.01972090254185007,20034984,20.038154905000003,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,5,cache:/user/live,True,1.69,1.65,0.00632089050486856,20027541,20.030049548,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,5,render:/,True,1.3,1.78,0.005941891907160671,20037254,20.042311752,0.0,memory.peak reset,2:100%
+next-pages,default,runtime,5,render:/table/1000,True,1.88,1.78,0.006224791475920067,20082268,20.094769517,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,cache:/,True,1.32,1.29,0.021964027702712396,20025702,20.029750734,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,cache:/isr,True,1.31,1.22,0.03446960947006942,20025645,20.029622053,0.0,memory.peak reset,2:100% 9:5%
+next-pages,minimal,runtime,1,cache:/static,True,1.27,1.25,0.03584637274076463,20030961,20.033986568,0.0,memory.peak reset,2:100% 6:6%
+next-pages,minimal,runtime,1,cache:/tagged,True,1.29,1.2,0.045594001227353124,20018460,20.021608664000002,0.0,memory.peak reset,2:100% 6:7% 7:7%
+next-pages,minimal,runtime,1,cache:/user/cached,True,1.57,2.02,0.007314864583091168,20026028,20.034478879999998,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,cache:/user/live,True,2.02,2.05,0.007546010576693754,20022893,20.026310388,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,render:/health,True,0.96,0.97,0.015061942792290466,20027022,20.030732699,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,render:/,True,0.97,1.98,0.006032724495317586,20029341,20.032325377,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,render:/nested/a/b/c,True,1.68,1.81,0.006017787510510175,20028182,20.038884688,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,render:/stream,True,1.75,1.61,0.006801732352285043,19897034,20.022950469999998,0.0,memory.peak reset,2:99%
+next-pages,minimal,runtime,1,render:/table/100,True,1.98,2.03,0.005351641940006451,20025929,20.035813532000002,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,1,render:/table/1000,True,2.03,1.73,0.0072228613795002495,20082054,20.085530149,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,cache:/,True,1.91,2.21,0.02331245810614025,20022794,20.026116417,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,cache:/isr,True,1.72,1.72,0.04197130901209827,20020859,20.023910852,0.0,memory.peak reset,2:100% 6:5% 9:6%
+next-pages,minimal,runtime,2,cache:/static,True,2.11,1.86,0.032885410013455976,20031153,20.034606524,0.0,memory.peak reset,2:100% 8:5%
+next-pages,minimal,runtime,2,cache:/tagged,True,1.66,1.54,0.03937083977268527,20023130,20.026046042,0.0,memory.peak reset,2:100% 9:5%
+next-pages,minimal,runtime,2,cache:/user/cached,True,1.65,1.86,0.00701574175531604,20023166,20.030169995,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,cache:/user/live,True,1.79,1.63,0.007451820615540544,20018572,20.029769596,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/health,True,2.08,1.77,0.015063772449092676,20029876,20.034490100000003,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/,True,1.57,1.47,0.006176369884129511,20040099,20.04276012,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/nested/a/b/c,True,1.44,1.31,0.005970240006370236,20033982,20.036882918,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/stream,True,1.37,1.87,0.0069835826848568825,19940514,20.02346164,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/table/100,True,1.43,1.38,0.005089982219483278,20029576,20.03425466,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,2,render:/table/1000,True,1.51,1.61,0.006273624767429292,20076773,20.07989873,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,cache:/,True,1.05,1.47,0.022561885958979205,20010307,20.013231642999997,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,cache:/isr,True,1.37,1.48,0.045697992232131994,20019860,20.022690392,0.0,memory.peak reset,2:100% 9:6%
+next-pages,minimal,runtime,3,cache:/static,True,1.47,1.4,0.04675085218303617,20025738,20.0289718,0.0,memory.peak reset,2:100% 8:7%
+next-pages,minimal,runtime,3,cache:/tagged,True,1.44,1.39,0.04570927063938148,20024467,20.027879185,0.0,memory.peak reset,2:100% 6:6% 9:6%
+next-pages,minimal,runtime,3,cache:/user/cached,True,1.52,2.15,0.007400982058130622,20026068,20.0331522,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,cache:/user/live,True,2.12,2.03,0.007305906779821044,20026304,20.030367811999998,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,render:/health,True,1.3,1.29,0.014857935820611835,20014535,20.017753717,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,render:/,True,1.26,1.54,0.006220583729556297,20028367,20.032163446,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,render:/nested/a/b/c,True,1.77,1.55,0.006231736066471753,20026517,20.029651235,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,render:/stream,True,1.59,1.82,0.006684167579588251,19877153,20.02489441,0.0,memory.peak reset,2:99%
+next-pages,minimal,runtime,3,render:/table/100,True,1.58,1.41,0.0054269928790243544,20036808,20.039735158,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,3,render:/table/1000,True,1.46,1.48,0.00732713959231655,20068137,20.081608675000002,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,cache:/,True,1.46,1.68,0.02345277219209246,20018984,20.022345169,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,cache:/isr,True,1.99,1.85,0.03910409801147104,20022359,20.025394775,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,cache:/static,True,1.65,1.99,0.0387623961443775,20030331,20.034481282,0.0,memory.peak reset,2:100% 6:5% 7:5% 9:5%
+next-pages,minimal,runtime,4,cache:/tagged,True,1.78,1.85,0.039984149247879366,20020375,20.029868462,0.0,memory.peak reset,2:100% 8:7%
+next-pages,minimal,runtime,4,cache:/user/cached,True,1.78,1.71,0.007300746209689309,20011070,20.025418745,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,cache:/user/live,True,1.99,1.77,0.007711606240769414,20007555,20.023260418000003,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,render:/health,True,1.64,1.61,0.014829800955460857,20020127,20.023717843,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,render:/,True,1.66,1.72,0.005901435926687146,20018179,20.027964629,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,render:/nested/a/b/c,True,1.59,1.5,0.005964994040374715,20030185,20.033507023,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,render:/stream,True,1.46,1.5,0.00663108648003945,19786974,20.019117590999997,0.0,memory.peak reset,2:99%
+next-pages,minimal,runtime,4,render:/table/100,True,1.99,2.1,0.0052528839504852294,20033791,20.043275464,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,4,render:/table/1000,True,2.01,1.79,0.007144607387864325,20087427,20.090432155000002,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,cache:/,True,1.38,1.27,0.022658979521921366,20030792,20.033503696,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,cache:/isr,True,1.68,1.56,0.03949011696213886,20033867,20.037215912999997,0.0,memory.peak reset,2:100% 8:6%
+next-pages,minimal,runtime,5,cache:/static,True,1.25,1.81,0.04636647276071858,20029064,20.032443589000003,0.0,memory.peak reset,2:100% 6:7% 8:5% 9:6%
+next-pages,minimal,runtime,5,cache:/tagged,True,1.59,1.78,0.043145134998253606,20029166,20.032733703,0.0,memory.peak reset,2:100% 9:7%
+next-pages,minimal,runtime,5,cache:/user/cached,True,1.8,1.57,0.007283623467028539,20011022,20.024614213,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,cache:/user/live,True,1.4,1.65,0.00767894858123411,20009637,20.023183952,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,render:/health,True,1.6,1.58,0.014787484814644711,20022286,20.027780499000002,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,render:/,True,1.62,1.44,0.006246146192993855,20029055,20.032232057,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,render:/nested/a/b/c,True,1.41,1.65,0.0059905442447648095,20021003,20.035742179,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,render:/stream,True,1.55,1.33,0.00693340443428247,19834639,20.026489340999998,0.0,memory.peak reset,2:99%
+next-pages,minimal,runtime,5,render:/table/100,True,1.52,1.44,0.005366073590760088,20026642,20.040304737,0.0,memory.peak reset,2:100%
+next-pages,minimal,runtime,5,render:/table/1000,True,1.41,1.36,0.007053481797767502,20071035,20.079374139,0.0,memory.peak reset,2:100%
+next,default,runtime,1,cache:/static,True,1.64,1.46,0.03252803240099336,19972403,20.045287153,0.0,memory.peak reset,2:100%
+next,default,runtime,1,cache:/user/live,True,1.68,2.14,0.003967610779194653,20052477,20.055268631,0.0,memory.peak reset,2:100%
+next,default,runtime,1,render:/,True,0.83,0.88,0.004790056936144447,20016956,20.033008225000003,0.0,memory.peak reset,2:100%
+next,default,runtime,1,render:/table/1000,True,1.19,1.7,0.00530248631067346,20112742,20.116176403,0.0,memory.peak reset,2:100%
+next,default,runtime,2,cache:/static,True,1.89,1.63,0.031060817495550067,20048749,20.052120331,0.0,memory.peak reset,2:100%
+next,default,runtime,2,cache:/user/live,True,1.9,2.12,0.0037385648361171926,20029754,20.038638698,0.0,memory.peak reset,2:100%
+next,default,runtime,2,render:/,True,0.53,0.94,0.00464589934136736,20027935,20.039500032000003,0.0,memory.peak reset,2:100%
+next,default,runtime,2,render:/table/1000,True,1.27,1.7,0.00532307995976798,20107957,20.116126530000003,0.0,memory.peak reset,2:100%
+next,default,runtime,3,cache:/static,True,1.31,1.22,0.031990637682729896,20011870,20.04649005,0.0,memory.peak reset,2:100%
+next,default,runtime,3,cache:/user/live,True,1.53,1.44,0.0037334327032369887,20041584,20.044421835999998,0.0,memory.peak reset,2:100%
+next,default,runtime,3,render:/,True,0.87,0.91,0.00483518045265729,20029992,20.03332677,0.0,memory.peak reset,2:100%
+next,default,runtime,3,render:/table/1000,True,1.24,1.46,0.005342990459334912,20118946,20.121643641,0.0,memory.peak reset,2:100%
+next,default,runtime,4,cache:/static,True,2.57,2.18,0.030688524899251793,20027047,20.053505407000003,0.0,memory.peak reset,2:100%
+next,default,runtime,4,cache:/user/live,True,2.08,2.2,0.0037697644741029285,20041846,20.045018865,0.0,memory.peak reset,2:100%
+next,default,runtime,4,render:/,True,2.27,2.36,0.00465063404611118,20033501,20.03710657,0.0,memory.peak reset,2:100%
+next,default,runtime,4,render:/table/1000,True,2.62,2.7,0.005274785885970458,20109930,20.115934996,0.0,memory.peak reset,2:100%
+next,default,runtime,5,cache:/static,True,1.77,1.62,0.03153282797995216,20021239,20.045641019,0.0,memory.peak reset,2:100%
+next,default,runtime,5,cache:/user/live,True,1.57,1.48,0.0037443355369509396,20044512,20.04728189,0.0,memory.peak reset,2:100%
+next,default,runtime,5,render:/,True,1.9,1.74,0.004991785814391303,20030849,20.042576689,0.0,memory.peak reset,2:100%
+next,default,runtime,5,render:/table/1000,True,1.76,2.01,0.005485947930332996,20105212,20.118947792,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,cache:/,True,1.73,1.6,0.017217496413657468,20024817,20.030365723000003,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,cache:/isr,True,1.8,1.64,0.05360647073079381,20043122,20.046926898,0.0,memory.peak reset,2:100% 6:7% 7:6% 9:6%
+next,minimal,runtime,1,cache:/static,True,1.63,2.05,0.05424646445949957,20036705,20.03939355,0.0,memory.peak reset,2:100% 6:6% 9:7%
+next,minimal,runtime,1,cache:/tagged,True,1.59,1.56,0.05413160517493195,19970629,20.030705657000002,0.0,memory.peak reset,2:100% 6:7% 7:6% 9:5%
+next,minimal,runtime,1,cache:/user/cached,True,1.84,2.29,0.004014727363173401,20046079,20.049057561999998,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,cache:/user/live,True,2.19,2.36,0.003874282148756625,20031797,20.050230473000003,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/health,True,1.3,1.29,0.011516325908099366,19997653,20.027871896,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/,True,1.47,1.88,0.005016620939229663,20030792,20.033853707,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/nested/a/b/c,True,1.96,1.94,0.004514373678232565,20036808,20.043644246,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/stream,True,2.18,1.98,0.004761945473237397,20019771,20.032096238,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/table/100,True,2.13,1.96,0.003915317018319681,20031129,20.040650510000003,0.0,memory.peak reset,2:100%
+next,minimal,runtime,1,render:/table/1000,True,1.96,1.96,0.005179093972855354,20120567,20.126782898,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,cache:/,True,1.72,1.85,0.01658384653404624,20003458,20.022526096,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,cache:/isr,True,1.87,1.62,0.05456158631823609,20041374,20.044422712000003,0.0,memory.peak reset,2:100% 6:6% 7:6% 8:5%
+next,minimal,runtime,2,cache:/static,True,1.94,1.94,0.05440309879909456,20038921,20.041840889,0.0,memory.peak reset,2:100% 7:6% 8:6% 9:6%
+next,minimal,runtime,2,cache:/tagged,True,1.57,1.55,0.05436646307858482,20039210,20.042916870000003,0.0,memory.peak reset,2:100% 6:6% 7:5% 8:5% 9:5%
+next,minimal,runtime,2,cache:/user/cached,True,1.59,1.77,0.0036131977146791755,20042038,20.044848281,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,cache:/user/live,True,1.72,2.27,0.0034465603168300136,20045091,20.048466774999998,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/health,True,2.02,1.98,0.011995622333218218,20038428,20.040936045000002,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/,True,2.22,2.14,0.004875772992317247,20022716,20.025593922,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/nested/a/b/c,True,2.49,2.68,0.004296948545645345,20026394,20.029562627,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/stream,True,2.63,2.55,0.00487834533065399,20032264,20.036045703000003,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/table/100,True,2.04,2.47,0.003765155630503184,20044692,20.047710482,0.0,memory.peak reset,2:100%
+next,minimal,runtime,2,render:/table/1000,True,2.32,2.27,0.005152583493010234,20104861,20.108213703,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,cache:/,True,1.64,1.6,0.017175632503921987,20017521,20.022712405,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,cache:/isr,True,1.39,1.34,0.05449731016737826,20040774,20.043837882,0.0,memory.peak reset,2:100% 6:7% 7:5% 9:7%
+next,minimal,runtime,3,cache:/static,True,1.55,1.46,0.05541163082131207,20037844,20.041609199,0.0,memory.peak reset,2:100% 6:6% 9:8%
+next,minimal,runtime,3,cache:/tagged,True,1.39,1.28,0.05543527315344172,20011026,20.035091140000002,0.0,memory.peak reset,2:100% 6:6% 9:8%
+next,minimal,runtime,3,cache:/user/cached,True,1.34,1.63,0.0038284399416535506,20045818,20.049289311,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,cache:/user/live,True,1.75,2.26,0.0036565582327609783,20029863,20.036122861000003,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/health,True,1.41,1.37,0.011457796547920325,20021986,20.024530811,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/,True,1.23,1.23,0.005020937415217733,20030341,20.033659391,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/nested/a/b/c,True,2.31,2.56,0.0046107579445409455,20031712,20.037106938,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/stream,True,2.51,2.56,0.0049910921099429765,20027524,20.030235427,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/table/100,True,1.3,1.84,0.003932703664170939,20048408,20.051027673,0.0,memory.peak reset,2:100%
+next,minimal,runtime,3,render:/table/1000,True,2.09,2.43,0.00532463026411017,20123917,20.130646577,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,cache:/,True,2.28,1.98,0.01745473762670491,20030176,20.033801566,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,cache:/isr,True,1.86,2.02,0.05410911161992104,20024743,20.034938988,0.0,memory.peak reset,2:100% 6:6% 8:5% 9:7%
+next,minimal,runtime,4,cache:/static,True,2.2,1.93,0.0544648166817919,20029983,20.033180436000002,0.0,memory.peak reset,2:100% 6:7% 7:7%
+next,minimal,runtime,4,cache:/tagged,True,2.02,1.73,0.054665850389285474,20033670,20.036992788,0.0,memory.peak reset,2:100% 6:6% 7:5% 9:8%
+next,minimal,runtime,4,cache:/user/cached,True,1.69,1.71,0.0036240930117119085,20050067,20.053155304,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,cache:/user/live,True,1.81,1.98,0.0033849466685297257,20036512,20.041896267000002,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/health,True,2.1,1.92,0.011813059845873473,20025326,20.030839011,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/,True,2.01,2.21,0.004703553213425288,20026509,20.029751068,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/nested/a/b/c,True,2.38,2.46,0.004579497681798536,20033668,20.037678011,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/stream,True,2.34,2.31,0.004736221303336877,20031109,20.033692246,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/table/100,True,2.4,2.75,0.003787585345573676,20035643,20.045290884,0.0,memory.peak reset,2:100%
+next,minimal,runtime,4,render:/table/1000,True,2.6,2.63,0.0052141932250705045,20122598,20.129048822999998,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,cache:/,True,1.92,1.8,0.017303467714451095,20021011,20.023890917,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,cache:/isr,True,2.03,1.74,0.05262265224690876,20037412,20.040309733,0.0,memory.peak reset,2:100% 6:7% 9:6%
+next,minimal,runtime,5,cache:/static,True,1.82,1.78,0.05382115514018637,20037006,20.039861596999998,0.0,memory.peak reset,2:100% 7:7% 8:6% 9:6%
+next,minimal,runtime,5,cache:/tagged,True,1.68,1.48,0.0544491042521717,20037027,20.040297539999997,0.0,memory.peak reset,2:100% 7:8% 8:6%
+next,minimal,runtime,5,cache:/user/cached,True,1.45,1.38,0.004090909370714863,20039627,20.044748629,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,cache:/user/live,True,1.24,1.55,0.0034900131472224817,20046472,20.04920814,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/health,True,1.94,1.87,0.011851125800942747,20014630,20.028266005,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/,True,2.12,2.07,0.004697923640222208,20027113,20.032466938000002,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/nested/a/b/c,True,2.61,2.3,0.00424891580277526,20027155,20.031227718,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/stream,True,2.02,2.0,0.004785123044364545,20038816,20.041961118,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/table/100,True,2.36,2.37,0.00376778814191587,20038625,20.04538131,0.0,memory.peak reset,2:100%
+next,minimal,runtime,5,render:/table/1000,True,2.34,2.41,0.005256912938300359,20107537,20.110139019000002,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,1,cache:/static,True,1.07,1.48,0.2908724005338684,20087716,20.105254879,0.0,memory.peak reset,2:100% 6:29% 7:29% 8:29% 9:29%
+putnami-web,bare,runtime,1,cache:/user/live,True,1.52,1.23,0.015779105380678584,17251537,20.017722322,0.0,memory.peak reset,2:86%
+putnami-web,bare,runtime,1,render:/,True,0.85,0.9,0.039607647943087076,20023235,20.026675179999998,0.0,memory.peak reset,2:100% 9:5%
+putnami-web,bare,runtime,1,render:/table/1000,True,0.99,0.99,0.008549256888144811,19994190,20.030688309000002,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,2,cache:/static,True,1.69,1.85,0.2911962026336836,20055798,20.104865541000002,0.0,memory.peak reset,2:100% 6:32% 7:29% 8:29% 9:26%
+putnami-web,bare,runtime,2,cache:/user/live,True,1.71,1.66,0.016195902719324164,17414321,20.022131870000003,0.0,memory.peak reset,2:87%
+putnami-web,bare,runtime,2,render:/,True,2.15,1.82,0.03986827842053763,20019382,20.022792095,0.0,memory.peak reset,2:100% 8:6%
+putnami-web,bare,runtime,2,render:/table/1000,True,1.84,1.66,0.007539734340452032,20023667,20.034558670000003,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,3,cache:/static,True,1.29,1.56,0.2922063160028022,20076933,20.105344848,0.0,memory.peak reset,2:100% 6:29% 7:29% 8:30% 9:29%
+putnami-web,bare,runtime,3,cache:/user/live,True,1.43,1.43,0.015453790441232683,17195974,20.021479596000002,0.0,memory.peak reset,2:86%
+putnami-web,bare,runtime,3,render:/,True,1.3,1.29,0.041127655208259055,20017418,20.021029544,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,3,render:/table/1000,True,1.31,1.22,0.008528604177838012,19945410,20.038800774,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,4,cache:/static,True,1.47,1.69,0.27914839802453634,20007040,20.023087324000002,0.0,memory.peak reset,2:100% 6:25% 7:33% 8:28% 9:25%
+putnami-web,bare,runtime,4,cache:/user/live,True,1.63,1.44,0.015480965118669343,17445131,20.025156546999998,0.0,memory.peak reset,2:87%
+putnami-web,bare,runtime,4,render:/,True,1.44,1.38,0.03986225663206443,19935871,20.021966076000002,0.0,memory.peak reset,2:100% 8:5%
+putnami-web,bare,runtime,4,render:/table/1000,True,1.47,1.33,0.008516080927689774,20032358,20.036828142999997,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,5,cache:/static,True,1.43,1.72,0.29195630997696687,20007295,20.024087681,0.0,memory.peak reset,2:100% 6:29% 7:29% 8:29% 9:30%
+putnami-web,bare,runtime,5,cache:/user/live,True,1.74,1.6,0.015920102950017057,17298005,20.024305182,0.0,memory.peak reset,2:86%
+putnami-web,bare,runtime,5,render:/,True,1.32,1.23,0.04108521880013186,19964897,20.026648853999998,0.0,memory.peak reset,2:100%
+putnami-web,bare,runtime,5,render:/table/1000,True,1.21,1.15,0.007767620168445297,20003550,20.027273042,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,1,cache:/static,True,1.47,1.69,0.2490003233687836,20004014,20.020472996,0.0,memory.peak reset,2:100% 6:25% 7:27% 8:20% 9:28%
+putnami-web,default,runtime,1,cache:/user/live,True,1.64,1.53,0.016017711307978553,17829647,20.024864590999996,0.0,memory.peak reset,2:89%
+putnami-web,default,runtime,1,render:/,True,1.66,1.47,0.036222020334948035,20013145,20.022343958,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,1,render:/table/1000,True,1.43,1.38,0.008852519603495344,20029463,20.033025392000003,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,2,cache:/static,True,1.14,1.38,0.2484727593689467,20090655,20.10474111,0.0,memory.peak reset,2:100% 6:36% 7:35% 9:27%
+putnami-web,default,runtime,2,cache:/user/live,True,1.27,1.05,0.017111936387919458,18019907,20.028373308,0.0,memory.peak reset,2:90%
+putnami-web,default,runtime,2,render:/,True,0.86,0.9,0.036079975665945015,19949084,20.020170098999998,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,2,render:/table/1000,True,0.99,1.06,0.007986808985889608,20028577,20.036099559,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,3,cache:/static,True,0.93,1.31,0.24858607389887874,20090510,20.104476978999998,0.0,memory.peak reset,2:100% 6:26% 7:22% 8:21% 9:30%
+putnami-web,default,runtime,3,cache:/user/live,True,1.2,1.15,0.01638172403839212,17978066,20.017612263,0.0,memory.peak reset,2:90%
+putnami-web,default,runtime,3,render:/,True,0.85,0.89,0.03600336099223448,20009360,20.018415785,0.0,memory.peak reset,2:100% 9:5%
+putnami-web,default,runtime,3,render:/table/1000,True,0.9,1.01,0.008962642719276452,19994097,20.026989318,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,4,cache:/static,True,1.58,1.7,0.24990369019090916,20005378,20.018295833,0.0,memory.peak reset,2:100% 6:30% 7:18% 8:29% 9:23%
+putnami-web,default,runtime,4,cache:/user/live,True,1.64,1.39,0.015476326830641693,17598917,20.02248359,0.0,memory.peak reset,2:88%
+putnami-web,default,runtime,4,render:/,True,1.53,1.44,0.03494124665406756,20014753,20.018518713,0.0,memory.peak reset,2:100% 6:5%
+putnami-web,default,runtime,4,render:/table/1000,True,1.49,1.41,0.008794189607724523,20031116,20.035700600000002,0.0,memory.peak reset,2:100%
+putnami-web,default,runtime,5,cache:/static,True,1.19,1.35,0.24465790934745563,20009402,20.023405386999997,0.0,memory.peak reset,2:100% 6:25% 7:28% 8:27% 9:18%
+putnami-web,default,runtime,5,cache:/user/live,True,1.48,1.35,0.016575327661877696,17974436,20.024310033,0.0,memory.peak reset,2:90%
+putnami-web,default,runtime,5,render:/,True,1.29,1.21,0.0367065735652553,20004065,20.0275231,0.0,memory.peak reset,2:100% 6:5%
+putnami-web,default,runtime,5,render:/table/1000,True,1.19,1.14,0.008466578494058147,20017921,20.027925107999998,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime-quota,1,render:/,True,0.98,0.99,0.040062964307353496,20018592,20.021689954,0.0,memory.peak reset,4:100% 9:5%
+putnami-web,minimal,runtime-quota,1,render:/table/1000,True,0.91,0.94,0.008386513283963372,20035884,20.033325449,0.0,memory.peak reset,4:98%
+putnami-web,minimal,runtime-quota,2,render:/,True,2.53,2.16,0.03914445332810951,20016361,20.023449898,0.0,memory.peak reset,4:100% 7:5%
+putnami-web,minimal,runtime-quota,2,render:/table/1000,True,2.07,1.7,0.007451703162799834,20030943,20.033507339,0.0,memory.peak reset,4:98%
+putnami-web,minimal,runtime-quota,3,render:/,True,1.15,1.11,0.038633578819988294,20012331,20.021967253,0.0,memory.peak reset,4:100%
+putnami-web,minimal,runtime-quota,3,render:/table/1000,True,1.1,1.07,0.008241775245581616,20020908,20.028785678,0.0,memory.peak reset,4:98%
+putnami-web,minimal,runtime-quota,4,render:/,True,1.07,1.05,0.03818275794267758,20011734,20.021635188,0.0,memory.peak reset,4:100% 7:6%
+putnami-web,minimal,runtime-quota,4,render:/table/1000,True,1.04,1.03,0.008437450112950983,20029918,20.032829556000003,0.0,memory.peak reset,4:98%
+putnami-web,minimal,runtime-quota,5,render:/,True,1.25,1.25,0.040561687051654895,20017627,20.022989896000002,0.0,memory.peak reset,4:100% 8:6%
+putnami-web,minimal,runtime-quota,5,render:/table/1000,True,1.23,1.16,0.008099267771371663,20034201,20.035823556,0.0,memory.peak reset,4:98%
+putnami-web,minimal,runtime,1,cache:/,True,0.76,0.89,0.15439345062291063,20099820,20.104285431,0.0,memory.peak reset,2:100% 6:19% 7:24% 8:14%
+putnami-web,minimal,runtime,1,cache:/isr,True,1.19,1.35,0.19856314261032915,19973747,20.104646298,0.0,memory.peak reset,2:100% 6:20% 7:19% 8:21% 9:20%
+putnami-web,minimal,runtime,1,cache:/static,True,0.98,1.12,0.2856255001428496,20001739,20.019324245,0.0,memory.peak reset,2:100% 6:27% 7:7% 8:49% 9:31%
+putnami-web,minimal,runtime,1,cache:/tagged,True,1.49,1.5,0.3056331449057536,20075703,20.104624129999998,0.0,memory.peak reset,2:100% 6:22% 7:35% 8:35% 9:29%
+putnami-web,minimal,runtime,1,cache:/user/cached,True,1.27,1.26,0.1788847891518788,20100625,20.105137318,0.0,memory.peak reset,2:100% 6:30% 8:18% 9:19%
+putnami-web,minimal,runtime,1,cache:/user/live,True,1.32,1.17,0.016301417827040268,16831684,20.030496946,0.0,memory.peak reset,2:84%
+putnami-web,minimal,runtime,1,render:/health,True,0.66,1.12,0.2349005833921731,20099614,20.104460499,0.0,memory.peak reset,2:100% 6:23% 7:46% 8:11% 9:12%
+putnami-web,minimal,runtime,1,render:/,True,1.11,1.08,0.03945291247331979,20016148,20.019466256999998,0.0,memory.peak reset,2:100% 9:6%
+putnami-web,minimal,runtime,1,render:/nested/a/b/c,True,1.14,1.1,0.025325070326886388,20005736,20.025225733,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,1,render:/stream,True,1.09,0.98,0.014588551887479225,10823397,20.02481139,0.0,memory.peak reset,2:54%
+putnami-web,minimal,runtime,1,render:/table/100,True,1.07,1.11,0.01344502997792873,20018100,20.021747846,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,1,render:/table/1000,True,1.1,1.07,0.008602796734227855,19998057,20.032613268,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,2,cache:/,True,0.95,1.17,0.15576196222391864,20100271,20.104303421,0.0,memory.peak reset,2:100% 6:14% 7:19% 8:22% 9:6%
+putnami-web,minimal,runtime,2,cache:/isr,True,1.6,1.64,0.19812124225171207,19925360,20.017497644000002,0.0,memory.peak reset,2:100% 6:19% 7:17% 8:24% 9:20%
+putnami-web,minimal,runtime,2,cache:/static,True,1.39,1.57,0.2877155716294572,20088082,20.104637428,0.0,memory.peak reset,2:100% 6:23% 7:29% 8:29% 9:33%
+putnami-web,minimal,runtime,2,cache:/tagged,True,1.67,1.76,0.2901936398707016,20001377,20.02019928,0.0,memory.peak reset,2:100% 6:27% 7:24% 8:34% 9:30%
+putnami-web,minimal,runtime,2,cache:/user/cached,True,1.8,1.72,0.1822174518918156,20099488,20.103706928,0.0,memory.peak reset,2:100% 6:17% 7:14% 8:23% 9:18%
+putnami-web,minimal,runtime,2,cache:/user/live,True,1.66,1.54,0.016846297865268395,16915601,20.020125649999997,0.0,memory.peak reset,2:85%
+putnami-web,minimal,runtime,2,render:/health,True,1.68,1.77,0.2292806391311857,20100541,20.104506065000002,0.0,memory.peak reset,2:100% 6:45% 7:15% 8:9% 9:22%
+putnami-web,minimal,runtime,2,render:/,True,1.71,1.51,0.040054871017438244,19936181,20.013327459,0.0,memory.peak reset,2:100% 8:6%
+putnami-web,minimal,runtime,2,render:/nested/a/b/c,True,1.21,1.15,0.025480644513523033,20019457,20.027024816,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,2,render:/stream,True,1.14,0.9,0.014863856106171806,10143920,20.028567814,0.0,memory.peak reset,2:51%
+putnami-web,minimal,runtime,2,render:/table/100,True,1.35,1.25,0.013295694679285895,20021857,20.029528838,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,2,render:/table/1000,True,1.23,1.23,0.007547865102866859,20019132,20.025795101,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,3,cache:/,True,0.72,0.94,0.14719053184297717,20100793,20.104436833999998,0.0,memory.peak reset,2:100% 6:8% 7:5% 8:15% 9:28%
+putnami-web,minimal,runtime,3,cache:/isr,True,1.35,1.31,0.19858825848646405,20016644,20.105253354,0.0,memory.peak reset,2:100% 6:16% 7:18% 8:21% 9:23%
+putnami-web,minimal,runtime,3,cache:/static,True,1.02,1.3,0.28383976729964894,20009347,20.020874996,0.0,memory.peak reset,2:100% 6:34% 7:29% 8:29% 9:21%
+putnami-web,minimal,runtime,3,cache:/tagged,True,1.57,1.76,0.29872304500982044,20073760,20.104606425,0.0,memory.peak reset,2:100% 6:28% 7:30% 8:31% 9:30%
+putnami-web,minimal,runtime,3,cache:/user/cached,True,1.7,1.79,0.17716414060559982,20100607,20.104761256,0.0,memory.peak reset,2:100% 6:15% 7:8% 8:21% 9:24%
+putnami-web,minimal,runtime,3,cache:/user/live,True,1.81,1.43,0.016346978396666594,17075074,20.029756696,0.0,memory.peak reset,2:85%
+putnami-web,minimal,runtime,3,render:/health,True,2.48,2.28,0.24032505767728046,20100177,20.104761637,0.0,memory.peak reset,2:100% 6:39% 7:11% 8:8% 9:37%
+putnami-web,minimal,runtime,3,render:/,True,2.25,1.9,0.03933794729852295,20020198,20.022994438999998,0.0,memory.peak reset,2:100% 8:5%
+putnami-web,minimal,runtime,3,render:/nested/a/b/c,True,1.39,1.28,0.02563755083859247,19952749,20.018478100000003,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,3,render:/stream,True,1.23,1.16,0.014941264199223587,10860649,20.027237723000002,0.0,memory.peak reset,2:54%
+putnami-web,minimal,runtime,3,render:/table/100,True,1.75,1.54,0.013493431119629369,20010084,20.022538938,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,3,render:/table/1000,True,1.49,1.43,0.008469859275509719,20031639,20.036401371,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,4,cache:/,True,1.11,1.29,0.14736065286330075,20012026,20.015797587,0.0,memory.peak reset,2:100% 6:8% 7:14% 8:23% 9:12%
+putnami-web,minimal,runtime,4,cache:/isr,True,1.76,1.91,0.20154432581601214,19935120,20.019565094,0.0,memory.peak reset,2:100% 6:25% 7:9% 8:21% 9:26%
+putnami-web,minimal,runtime,4,cache:/static,True,1.33,1.65,0.2850857043427206,20004018,20.019966498,0.0,memory.peak reset,2:100% 6:27% 7:29% 8:29% 9:29%
+putnami-web,minimal,runtime,4,cache:/tagged,True,2.0,1.98,0.29445066664073416,19995380,20.014103949000003,0.0,memory.peak reset,2:100% 6:30% 7:37% 8:29% 9:22%
+putnami-web,minimal,runtime,4,cache:/user/cached,True,1.9,1.86,0.17086098972419997,20099730,20.104432589,0.0,memory.peak reset,2:100% 6:25% 7:20% 8:5% 9:16%
+putnami-web,minimal,runtime,4,cache:/user/live,True,1.8,1.5,0.016241449329603665,17563627,20.027030432999997,0.0,memory.peak reset,2:88%
+putnami-web,minimal,runtime,4,render:/health,True,1.67,1.7,0.2146832416557036,20100601,20.104689899,0.0,memory.peak reset,2:100% 6:24% 8:29% 9:28%
+putnami-web,minimal,runtime,4,render:/,True,1.73,1.52,0.03849482268103853,20023063,20.025959241,0.0,memory.peak reset,2:100% 9:5%
+putnami-web,minimal,runtime,4,render:/nested/a/b/c,True,1.14,1.1,0.02505535660567956,20021523,20.029818689,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,4,render:/stream,True,1.09,1.0,0.015043582551504736,11570736,20.027991934,0.0,memory.peak reset,2:58%
+putnami-web,minimal,runtime,4,render:/table/100,True,1.48,1.34,0.01318906107781506,20016129,20.028093618,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,4,render:/table/1000,True,1.21,1.15,0.00858871856967869,19971937,20.031480669,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,5,cache:/,True,1.36,1.47,0.15499763511997908,20099572,20.103909957,0.0,memory.peak reset,2:100% 6:16% 7:26% 8:7% 9:11%
+putnami-web,minimal,runtime,5,cache:/isr,True,1.69,1.78,0.20256162818769471,19934200,20.019573975,0.0,memory.peak reset,2:100% 6:19% 7:20% 8:22% 9:20%
+putnami-web,minimal,runtime,5,cache:/static,True,1.51,1.66,0.2838027315986514,20078565,20.104595956,0.0,memory.peak reset,2:100% 6:28% 7:28% 8:28% 9:29%
+putnami-web,minimal,runtime,5,cache:/tagged,True,1.8,1.92,0.3012762677545518,20076047,20.104305079,0.0,memory.peak reset,2:100% 6:30% 7:30% 8:31% 9:30%
+putnami-web,minimal,runtime,5,cache:/user/cached,True,2.01,1.86,0.180253508004896,20100331,20.104316083,0.0,memory.peak reset,2:100% 6:20% 7:12% 8:21% 9:18%
+putnami-web,minimal,runtime,5,cache:/user/live,True,1.79,1.44,0.016160687049709063,16747401,20.024674632,0.0,memory.peak reset,2:84%
+putnami-web,minimal,runtime,5,render:/health,True,1.63,1.6,0.23910473555570957,20099686,20.103856324000002,0.0,memory.peak reset,2:100% 6:32% 7:38% 8:16% 9:9%
+putnami-web,minimal,runtime,5,render:/,True,1.72,1.52,0.04022752870950171,19999943,20.021904796,0.0,memory.peak reset,2:100% 9:6%
+putnami-web,minimal,runtime,5,render:/nested/a/b/c,True,1.2,1.21,0.025500872416566255,20015373,20.019383715999997,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,5,render:/stream,True,1.25,1.19,0.01501144714902587,10488086,20.02824891,0.0,memory.peak reset,2:52%
+putnami-web,minimal,runtime,5,render:/table/100,True,1.48,1.34,0.013145930066704926,20021415,20.026331241999998,0.0,memory.peak reset,2:100%
+putnami-web,minimal,runtime,5,render:/table/1000,True,1.31,1.22,0.008187550624225801,20028325,20.031937209,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,1,cache:/,True,0.91,1.15,0.20034838159916346,20101152,20.105254746,0.0,memory.peak reset,2:100% 6:19% 7:26% 8:31%
+react-floor-node,default,runtime,1,cache:/isr,True,1.22,1.37,0.11686975374776713,20014207,20.022894504,0.0,memory.peak reset,2:100% 6:12% 8:11% 9:18%
+react-floor-node,default,runtime,1,cache:/static,True,1.14,1.24,0.12017305320440358,20014011,20.021012913,0.0,memory.peak reset,2:100% 6:14% 7:11% 9:18%
+react-floor-node,default,runtime,1,cache:/tagged,True,1.34,1.31,0.11598155996282755,20018122,20.021600854,0.0,memory.peak reset,2:100% 6:15% 7:13% 8:12% 9:5%
+react-floor-node,default,runtime,1,cache:/user/cached,True,1.37,1.48,0.21188825864391767,20100638,20.104378493000002,0.0,memory.peak reset,2:100% 6:18% 7:31% 8:20% 9:14%
+react-floor-node,default,runtime,1,cache:/user/live,True,1.33,1.09,0.012020157405097872,14208171,20.030311741000002,0.0,memory.peak reset,2:71%
+react-floor-node,default,runtime,1,render:/health,True,0.59,0.91,0.19900124068428626,20100394,20.104487722,0.0,memory.peak reset,2:100% 6:18% 7:32% 9:22%
+react-floor-node,default,runtime,1,render:/,True,1.07,1.05,0.06276360457136378,20017619,20.021722916999998,0.0,memory.peak reset,2:100% 6:6% 9:11%
+react-floor-node,default,runtime,1,render:/nested/a/b/c,True,1.12,1.29,0.04694361508677348,20013440,20.017376128,0.0,memory.peak reset,2:100% 8:6% 9:7%
+react-floor-node,default,runtime,1,render:/stream,True,1.17,0.84,0.01488624367511274,6872417,20.022059057,0.0,memory.peak reset,2:34%
+react-floor-node,default,runtime,1,render:/table/100,True,1.05,1.1,0.015440844674104927,20026484,20.0308828,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,1,render:/table/1000,True,1.09,1.13,0.010082214274669519,20048912,20.052192355,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,2,cache:/,True,0.93,1.24,0.18808489452191987,20101034,20.104729886,0.0,memory.peak reset,2:100% 6:29% 7:7% 8:9% 9:28%
+react-floor-node,default,runtime,2,cache:/isr,True,1.34,1.46,0.12278100938365853,20008255,20.016014792,0.0,memory.peak reset,2:100% 6:16% 7:8% 8:9% 9:16%
+react-floor-node,default,runtime,2,cache:/static,True,1.22,1.29,0.1179025157811094,20022111,20.029536557,0.0,memory.peak reset,2:100% 6:12% 7:10% 8:14% 9:12%
+react-floor-node,default,runtime,2,cache:/tagged,True,1.46,1.4,0.11686752715425328,20017712,20.021128255,0.0,memory.peak reset,2:100% 6:14% 7:16% 8:9% 9:6%
+react-floor-node,default,runtime,2,cache:/user/cached,True,1.45,1.53,0.21438873462985958,20100579,20.104421566,0.0,memory.peak reset,2:100% 6:20% 7:21% 8:42%
+react-floor-node,default,runtime,2,cache:/user/live,True,1.41,1.75,0.012840842017850653,13757726,20.024387780999998,0.0,memory.peak reset,2:69%
+react-floor-node,default,runtime,2,render:/health,True,1.11,1.36,0.20155961757952906,20100843,20.104578976,0.0,memory.peak reset,2:100% 6:22% 7:33% 8:7% 9:16%
+react-floor-node,default,runtime,2,render:/,True,1.34,1.38,0.061736817516928826,20012564,20.016516070999998,0.0,memory.peak reset,2:100% 7:11% 8:6%
+react-floor-node,default,runtime,2,render:/nested/a/b/c,True,1.29,1.2,0.047191695486251725,20014655,20.018008259,0.0,memory.peak reset,2:100% 6:6%
+react-floor-node,default,runtime,2,render:/stream,True,1.11,0.99,0.015149211045577853,6369908,20.026554458,0.0,memory.peak reset,2:32%
+react-floor-node,default,runtime,2,render:/table/100,True,1.35,1.32,0.01646166700020514,20023516,20.026480307,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,2,render:/table/1000,True,1.35,1.31,0.009609196807273977,20033645,20.048033552,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,3,cache:/,True,0.89,1.13,0.19422881162965397,20101099,20.104902137,0.0,memory.peak reset,2:100% 6:26% 7:23% 9:24%
+react-floor-node,default,runtime,3,cache:/isr,True,1.27,1.25,0.11691124807834871,20010697,20.027360827,0.0,memory.peak reset,2:100% 6:5% 7:10% 8:16% 9:13%
+react-floor-node,default,runtime,3,cache:/static,True,1.19,1.2,0.11796326073478498,20010148,20.019998050999998,0.0,memory.peak reset,2:100% 6:12% 7:11% 8:9% 9:16%
+react-floor-node,default,runtime,3,cache:/tagged,True,1.31,1.3,0.11801006123489907,20010854,20.014306198,0.0,memory.peak reset,2:100% 7:21% 8:13% 9:10%
+react-floor-node,default,runtime,3,cache:/user/cached,True,1.28,1.4,0.21049254206814677,20100708,20.104877391,0.0,memory.peak reset,2:100% 6:33% 7:11% 8:20% 9:18%
+react-floor-node,default,runtime,3,cache:/user/live,True,1.37,1.78,0.011585734059387398,14117219,20.025381975000002,0.0,memory.peak reset,2:71%
+react-floor-node,default,runtime,3,render:/health,True,0.67,1.05,0.2000854455227196,20100758,20.10441209,0.0,memory.peak reset,2:100% 6:36% 7:22% 8:18%
+react-floor-node,default,runtime,3,render:/,True,1.04,1.03,0.06265889632590689,20018544,20.02147458,0.0,memory.peak reset,2:100% 6:6% 9:11%
+react-floor-node,default,runtime,3,render:/nested/a/b/c,True,1.55,1.46,0.047491901093280386,20021600,20.025582849,0.0,memory.peak reset,2:100% 6:5% 9:7%
+react-floor-node,default,runtime,3,render:/stream,True,1.43,1.02,0.015421570073948954,6784246,20.028975553,0.0,memory.peak reset,2:34%
+react-floor-node,default,runtime,3,render:/table/100,True,1.17,1.61,0.01773045667293497,20016167,20.019196716,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,3,render:/table/1000,True,1.56,1.59,0.0099998208279148,20048977,20.051784272,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,4,cache:/,True,1.26,1.32,0.18877423073924054,20100968,20.104658804000003,0.0,memory.peak reset,2:100% 6:18% 7:13% 8:25% 9:18%
+react-floor-node,default,runtime,4,cache:/isr,True,1.54,1.52,0.11442737977597411,20013115,20.022152954,0.0,memory.peak reset,2:100% 6:13% 8:13% 9:16%
+react-floor-node,default,runtime,4,cache:/static,True,1.3,1.5,0.1177724374027399,20015348,20.022288763,0.0,memory.peak reset,2:100% 6:15% 7:10% 8:8% 9:16%
+react-floor-node,default,runtime,4,cache:/tagged,True,1.55,1.38,0.1130108349232521,20017020,20.024933906,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:15% 9:15%
+react-floor-node,default,runtime,4,cache:/user/cached,True,1.43,1.59,0.20252681074827641,20100763,20.105108479,0.0,memory.peak reset,2:100% 7:20% 8:20% 9:36%
+react-floor-node,default,runtime,4,cache:/user/live,True,1.86,2.18,0.011667523263223014,14352677,20.037135965,0.0,memory.peak reset,2:72%
+react-floor-node,default,runtime,4,render:/health,True,1.32,1.45,0.19651855211180086,20100781,20.104367793999998,0.0,memory.peak reset,2:100% 6:25% 7:19% 9:29%
+react-floor-node,default,runtime,4,render:/,True,1.38,1.34,0.06002155181643833,20025428,20.029238892000002,0.0,memory.peak reset,2:100% 6:5% 8:8% 9:9%
+react-floor-node,default,runtime,4,render:/nested/a/b/c,True,1.23,1.31,0.04532408767209726,20019711,20.02360768,0.0,memory.peak reset,2:100% 9:7%
+react-floor-node,default,runtime,4,render:/stream,True,1.26,1.19,0.01460624481424094,8212085,20.035865051,0.0,memory.peak reset,2:41%
+react-floor-node,default,runtime,4,render:/table/100,True,1.32,1.3,0.017024063628259277,20034021,20.036828894000003,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,4,render:/table/1000,True,1.36,1.25,0.009856898600212757,20065678,20.068482798,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,5,cache:/,True,1.06,1.38,0.19860822314793844,20101071,20.104818354,0.0,memory.peak reset,2:100% 6:10% 7:16% 8:37% 9:14%
+react-floor-node,default,runtime,5,cache:/isr,True,1.36,1.39,0.11857031074924876,20011580,20.021445377,0.0,memory.peak reset,2:100% 6:9% 7:7% 8:16% 9:13%
+react-floor-node,default,runtime,5,cache:/static,True,1.43,1.39,0.12428567976063518,20019608,20.024780850000003,0.0,memory.peak reset,2:100% 6:13% 8:11% 9:24%
+react-floor-node,default,runtime,5,cache:/tagged,True,1.36,1.41,0.12579458038556046,20014306,20.017084538,0.0,memory.peak reset,2:100% 6:10% 7:8% 8:16% 9:13%
+react-floor-node,default,runtime,5,cache:/user/cached,True,1.3,1.35,0.20793390751016333,20099568,20.104105675,0.0,memory.peak reset,2:100% 6:20% 8:38% 9:24%
+react-floor-node,default,runtime,5,cache:/user/live,True,1.45,1.53,0.01313410430838102,14012215,20.028050168,0.0,memory.peak reset,2:70%
+react-floor-node,default,runtime,5,render:/health,True,1.42,1.38,0.2027041311826848,20101038,20.104624786,0.0,memory.peak reset,2:100% 6:29% 7:28% 8:15% 9:7%
+react-floor-node,default,runtime,5,render:/,True,1.43,1.44,0.0642305734253938,20009850,20.013634963,0.0,memory.peak reset,2:100% 8:10% 9:6%
+react-floor-node,default,runtime,5,render:/nested/a/b/c,True,1.31,1.29,0.04813618315074721,20016445,20.019991967,0.0,memory.peak reset,2:100% 9:7%
+react-floor-node,default,runtime,5,render:/stream,True,1.18,1.07,0.015383458542966341,6311662,20.031516263999997,0.0,memory.peak reset,2:32%
+react-floor-node,default,runtime,5,render:/table/100,True,1.41,1.36,0.01800891332439349,20019897,20.025014475000003,0.0,memory.peak reset,2:100%
+react-floor-node,default,runtime,5,render:/table/1000,True,1.38,1.34,0.00944291480958884,20053512,20.056492494,0.0,memory.peak reset,2:100%
+react-floor,default,runtime-quota,1,render:/,True,1.0,1.08,0.08853024978674873,20015844,20.025016921,0.0,memory.peak reset,3:100% 6:7% 7:7% 8:11% 9:8%
+react-floor,default,runtime-quota,1,render:/table/1000,True,0.98,1.06,0.012015811652926716,20019749,20.025821555,0.0,memory.peak reset,3:100%
+react-floor,default,runtime-quota,2,render:/,True,1.16,1.26,0.08992091780075094,20012239,20.016007331999997,0.0,memory.peak reset,4:100% 6:7% 8:13% 9:10%
+react-floor,default,runtime-quota,2,render:/table/1000,True,1.14,1.1,0.01075893800136358,20031311,20.031833065,0.0,memory.peak reset,4:100%
+react-floor,default,runtime-quota,3,render:/,True,0.81,1.09,0.09116629265409788,20099472,20.10420405,0.0,memory.peak reset,4:100% 6:10% 8:6% 9:12%
+react-floor,default,runtime-quota,3,render:/table/1000,True,1.08,1.06,0.012247100533319982,20023273,20.024004811,0.0,memory.peak reset,4:100%
+react-floor,default,runtime-quota,4,render:/,True,1.04,1.11,0.08926597889697827,20007821,20.023140642,0.0,memory.peak reset,4:100% 6:9% 7:6% 8:8% 9:11%
+react-floor,default,runtime-quota,4,render:/table/1000,True,1.09,1.06,0.010387995273678967,20026165,20.039959059999997,0.0,memory.peak reset,4:100%
+react-floor,default,runtime-quota,5,render:/,True,1.24,1.39,0.09127608569904515,20019883,20.024891909,0.0,memory.peak reset,4:100% 6:10% 7:7% 8:11% 9:6%
+react-floor,default,runtime-quota,5,render:/table/1000,True,1.36,1.26,0.010362558543873558,20025710,20.028523759,0.0,memory.peak reset,4:100%
+react-floor,default,runtime,1,cache:/,True,1.08,1.34,0.2461261651693149,20100239,20.104306044,0.0,memory.peak reset,2:100% 6:11% 7:20% 8:46% 9:20%
+react-floor,default,runtime,1,cache:/isr,True,1.9,1.97,0.425336139911062,20084958,20.104228039000002,0.0,memory.peak reset,2:100% 6:43% 7:42% 8:42% 9:43%
+react-floor,default,runtime,1,cache:/static,True,1.36,1.81,0.4450592196369603,20088334,20.104407695,0.0,memory.peak reset,2:100% 6:44% 7:46% 8:44% 9:44%
+react-floor,default,runtime,1,cache:/tagged,True,2.06,2.23,0.43868972880367124,20086812,20.105077509,0.0,memory.peak reset,2:100% 6:44% 7:43% 8:43% 9:44%
+react-floor,default,runtime,1,cache:/user/cached,True,2.29,2.27,0.3025890931285391,20100488,20.10412929,0.0,memory.peak reset,2:100% 6:30% 7:30% 8:27% 9:33%
+react-floor,default,runtime,1,cache:/user/live,True,2.17,1.84,0.015521825059737654,12267921,20.023241391,0.0,memory.peak reset,2:61%
+react-floor,default,runtime,1,render:/health,True,0.97,1.26,0.2836999570312528,20100308,20.104414395,0.0,memory.peak reset,2:100% 6:13% 7:38% 8:31% 9:30%
+react-floor,default,runtime,1,render:/,True,1.32,1.23,0.09242814779038527,20013847,20.017835954,0.0,memory.peak reset,2:100% 7:7% 8:9% 9:13%
+react-floor,default,runtime,1,render:/nested/a/b/c,True,1.17,1.12,0.058329041574021245,20017722,20.02096586,0.0,memory.peak reset,2:100% 6:5% 9:8%
+react-floor,default,runtime,1,render:/stream,True,1.11,1.01,0.014500507993495436,5455811,20.026143231,0.0,memory.peak reset,2:27%
+react-floor,default,runtime,1,render:/table/100,True,1.21,1.22,0.019330698950931063,20023967,20.027573808,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,1,render:/table/1000,True,1.21,1.21,0.011681556433922402,20024363,20.037398383000003,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,2,cache:/,True,0.84,1.17,0.2519442285891468,20100671,20.104383928,0.0,memory.peak reset,2:100% 6:25% 7:23% 8:5% 9:48%
+react-floor,default,runtime,2,cache:/isr,True,1.75,2.11,0.4392348729769129,20087305,20.104256386,0.0,memory.peak reset,2:100% 6:44% 7:44% 8:43% 9:44%
+react-floor,default,runtime,2,cache:/static,True,1.21,1.64,0.43827212958504097,20086651,20.10441437,0.0,memory.peak reset,2:100% 6:44% 7:43% 8:44% 9:44%
+react-floor,default,runtime,2,cache:/tagged,True,2.18,2.41,0.43853357561829215,20085895,20.104617959,0.0,memory.peak reset,2:100% 6:43% 7:44% 8:44% 9:44%
+react-floor,default,runtime,2,cache:/user/cached,True,2.38,2.27,0.2778327789107986,20100437,20.103944437,0.0,memory.peak reset,2:100% 6:28% 7:29% 8:23% 9:29%
+react-floor,default,runtime,2,cache:/user/live,True,2.17,1.7,0.01520721618276773,12096811,20.021383029,0.0,memory.peak reset,2:60%
+react-floor,default,runtime,2,render:/health,True,0.98,1.2,0.24879029466940858,20100397,20.104286048,0.0,memory.peak reset,2:100% 6:47% 8:14% 9:36%
+react-floor,default,runtime,2,render:/,True,1.19,1.42,0.09263666798822343,20010403,20.014269622,0.0,memory.peak reset,2:100% 6:9% 7:7% 8:8% 9:10%
+react-floor,default,runtime,2,render:/nested/a/b/c,True,1.26,1.31,0.058580161484512304,20018660,20.021867818,0.0,memory.peak reset,2:100% 6:6% 7:6% 9:8%
+react-floor,default,runtime,2,render:/stream,True,1.21,1.09,0.014300183907269984,5176344,20.025529172,0.0,memory.peak reset,2:26%
+react-floor,default,runtime,2,render:/table/100,True,1.38,1.34,0.01951065472520962,20025209,20.029043386999998,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,2,render:/table/1000,True,1.31,1.22,0.010444388184118795,20019487,20.033126528,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,3,cache:/,True,0.89,1.27,0.25983444689414786,20100043,20.104241614,0.0,memory.peak reset,2:100% 6:28% 7:20% 8:11% 9:44%
+react-floor,default,runtime,3,cache:/isr,True,1.9,1.94,0.4519566053751021,20088114,20.104312321,0.0,memory.peak reset,2:100% 6:45% 7:44% 8:46% 9:45%
+react-floor,default,runtime,3,cache:/static,True,1.41,1.8,0.4440269462879046,20089801,20.105672807999998,0.0,memory.peak reset,2:100% 6:45% 7:45% 8:44% 9:44%
+react-floor,default,runtime,3,cache:/tagged,True,2.11,2.21,0.436382511009933,20085607,20.104206238000003,0.0,memory.peak reset,2:100% 6:44% 7:43% 8:44% 9:43%
+react-floor,default,runtime,3,cache:/user/cached,True,2.19,2.2,0.2932491143937546,20099959,20.104150228,0.0,memory.peak reset,2:100% 6:28% 7:29% 8:29% 9:29%
+react-floor,default,runtime,3,cache:/user/live,True,2.27,1.69,0.015532146459211917,12173697,20.018160453,0.0,memory.peak reset,2:61%
+react-floor,default,runtime,3,render:/health,True,0.93,1.17,0.25490019580340023,20100048,20.103855683,0.0,memory.peak reset,2:100% 6:46% 8:27% 9:25%
+react-floor,default,runtime,3,render:/,True,1.16,1.11,0.09377850941050286,20015598,20.019711998,0.0,memory.peak reset,2:100% 6:8% 7:8% 8:8% 9:9%
+react-floor,default,runtime,3,render:/nested/a/b/c,True,1.07,1.12,0.059543596514090705,20012071,20.015766929999998,0.0,memory.peak reset,2:100% 6:9% 7:6%
+react-floor,default,runtime,3,render:/stream,True,1.02,0.8,0.014530959384205393,5485808,20.031592017,0.0,memory.peak reset,2:27%
+react-floor,default,runtime,3,render:/table/100,True,1.17,1.12,0.018922129860958925,20024570,20.028295059,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,3,render:/table/1000,True,1.11,1.08,0.012436853691178236,20026196,20.028759378,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,4,cache:/,True,1.14,1.38,0.25894660757607013,20100661,20.104478482,0.0,memory.peak reset,2:100% 6:26% 7:51% 8:18% 9:8%
+react-floor,default,runtime,4,cache:/isr,True,1.81,2.15,0.4315871310843728,20087049,20.104852242,0.0,memory.peak reset,2:100% 6:44% 7:43% 8:43% 9:42%
+react-floor,default,runtime,4,cache:/static,True,1.51,1.79,0.4494067372700963,20088949,20.104410995000002,0.0,memory.peak reset,2:100% 6:42% 7:45% 8:46% 9:46%
+react-floor,default,runtime,4,cache:/tagged,True,2.72,2.8,0.44140288495745555,20050474,20.104469300999998,0.0,memory.peak reset,2:100% 6:44% 7:44% 8:44% 9:43%
+react-floor,default,runtime,4,cache:/user/cached,True,2.74,2.6,0.29260989393305686,20099765,20.103925472,0.0,memory.peak reset,2:100% 6:29% 7:28% 8:28% 9:29%
+react-floor,default,runtime,4,cache:/user/live,True,2.39,1.86,0.015405287501641147,12060212,20.015205815999998,0.0,memory.peak reset,2:60%
+react-floor,default,runtime,4,render:/health,True,1.55,1.68,0.25746832675749665,20100644,20.104349592000002,0.0,memory.peak reset,2:100% 6:24% 7:33% 8:19% 9:27%
+react-floor,default,runtime,4,render:/,True,1.62,1.67,0.09188125805554671,20014484,20.017956206999997,0.0,memory.peak reset,2:100% 6:9% 7:9% 8:7% 9:9%
+react-floor,default,runtime,4,render:/nested/a/b/c,True,1.19,1.2,0.05840922456788347,20014753,20.017638629,0.0,memory.peak reset,2:100% 6:7% 8:7% 9:5%
+react-floor,default,runtime,4,render:/stream,True,1.26,1.04,0.013514670262941217,5218405,20.024998371,0.0,memory.peak reset,2:26%
+react-floor,default,runtime,4,render:/table/100,True,1.61,1.44,0.018939411651235617,20017622,20.020632477000003,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,4,render:/table/1000,True,1.29,1.21,0.010444586985187703,20015509,20.027814436,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,5,cache:/,True,1.29,1.49,0.268105556225404,20100677,20.104480772,0.0,memory.peak reset,2:100% 6:37% 7:11% 8:19% 9:40%
+react-floor,default,runtime,5,cache:/isr,True,2.03,2.17,0.4376445451467421,20087163,20.104581098,0.0,memory.peak reset,2:100% 6:43% 7:44% 8:44% 9:44%
+react-floor,default,runtime,5,cache:/static,True,1.61,1.95,0.4537323056490539,20089499,20.104646807,0.0,memory.peak reset,2:100% 6:45% 7:46% 8:45% 9:45%
+react-floor,default,runtime,5,cache:/tagged,True,2.16,2.46,0.4395871147052146,20086933,20.104516157000003,0.0,memory.peak reset,2:100% 6:44% 7:43% 8:44% 9:45%
+react-floor,default,runtime,5,cache:/user/cached,True,2.27,2.27,0.2849638523386567,20100087,20.104020924,0.0,memory.peak reset,2:100% 6:21% 7:34% 8:30% 9:26%
+react-floor,default,runtime,5,cache:/user/live,True,2.08,1.63,0.015432053641084895,12055749,20.021492744,0.0,memory.peak reset,2:60%
+react-floor,default,runtime,5,render:/health,True,1.69,1.72,0.26583055339548,20100637,20.104333124,0.0,memory.peak reset,2:100% 6:21% 7:16% 8:39% 9:30%
+react-floor,default,runtime,5,render:/,True,1.68,1.62,0.09506972065264757,20100464,20.104387463,0.0,memory.peak reset,2:100% 7:17% 8:9% 9:7%
+react-floor,default,runtime,5,render:/nested/a/b/c,True,1.25,1.24,0.06023242181670129,20027311,20.030727864,0.0,memory.peak reset,2:100% 8:10% 9:6%
+react-floor,default,runtime,5,render:/stream,True,1.35,1.17,0.014325454550289923,5211507,20.019120440000002,0.0,memory.peak reset,2:26%
+react-floor,default,runtime,5,render:/table/100,True,1.57,1.41,0.018929945031859106,20021748,20.025441138999998,0.0,memory.peak reset,2:100%
+react-floor,default,runtime,5,render:/table/1000,True,1.37,1.27,0.010508088866388536,20003837,20.039681114,0.0,memory.peak reset,2:100%
+react-router,default,runtime,1,cache:/static,True,1.56,1.61,0.008329328364036352,19761599,20.038890617,0.0,memory.peak reset,2:99%
+react-router,default,runtime,1,cache:/user/live,True,1.56,1.65,0.006406208728085836,17990503,20.035602249,0.0,memory.peak reset,2:90%
+react-router,default,runtime,1,render:/,True,2.43,2.1,0.00742694861346705,20030944,20.036458813,0.0,memory.peak reset,2:100%
+react-router,default,runtime,1,render:/table/1000,True,1.85,1.61,0.007183681997985889,20056744,20.059664395,0.0,memory.peak reset,2:100%
+react-router,default,runtime,2,cache:/static,True,1.68,1.49,0.007618020413617544,19647739,20.031647556000003,0.0,memory.peak reset,2:98%
+react-router,default,runtime,2,cache:/user/live,True,1.33,1.69,0.005896199098572295,17867263,20.024467971,0.0,memory.peak reset,2:89%
+react-router,default,runtime,2,render:/,True,0.89,1.05,0.007383999642052374,20021774,20.024784286,0.0,memory.peak reset,2:100%
+react-router,default,runtime,2,render:/table/1000,True,1.41,1.74,0.007749258200582713,20051626,20.054758272,0.0,memory.peak reset,2:100%
+react-router,default,runtime,3,cache:/static,True,1.39,1.28,0.008630822455133854,19799602,20.034822973,0.0,memory.peak reset,2:99%
+react-router,default,runtime,3,cache:/user/live,True,1.18,1.22,0.006239968348577714,18253921,20.025862796,0.0,memory.peak reset,2:91%
+react-router,default,runtime,3,render:/,True,0.88,1.39,0.0071705542841044865,20021195,20.032865565,0.0,memory.peak reset,2:100%
+react-router,default,runtime,3,render:/table/1000,True,1.25,1.43,0.008238290088433726,20063435,20.067695872,0.0,memory.peak reset,2:100%
+react-router,default,runtime,4,cache:/static,True,1.26,1.52,0.008149648192039645,20005591,20.036478404,0.0,memory.peak reset,2:100%
+react-router,default,runtime,4,cache:/user/live,True,1.47,1.72,0.006127062258887867,18021260,20.031337175,0.0,memory.peak reset,2:90%
+react-router,default,runtime,4,render:/,True,1.35,1.39,0.00715826071165517,20019667,20.027560573,0.0,memory.peak reset,2:100%
+react-router,default,runtime,4,render:/table/1000,True,1.36,1.4,0.007904676459866188,20041550,20.057240901,0.0,memory.peak reset,2:100%
+react-router,default,runtime,5,cache:/static,True,1.35,1.5,0.00806688851409856,19888986,20.038953026,0.0,memory.peak reset,2:99%
+react-router,default,runtime,5,cache:/user/live,True,1.46,1.55,0.006200684413846476,18244621,20.030651733,0.0,memory.peak reset,2:91%
+react-router,default,runtime,5,render:/,True,1.32,1.36,0.0075558525360021065,20028588,20.037183002,0.0,memory.peak reset,2:100%
+react-router,default,runtime,5,render:/table/1000,True,1.31,1.38,0.0077845429124095995,20050084,20.059784082,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,cache:/,True,1.66,1.54,0.039758885277953154,20019560,20.022656431,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,cache:/isr,True,1.51,1.43,0.007359241994690391,20024213,20.03453618,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,cache:/static,True,1.67,1.55,0.007532814420705171,19962096,20.033913166,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,cache:/tagged,True,1.4,1.66,0.007163135435873989,19759143,20.037384646000003,0.0,memory.peak reset,2:99%
+react-router,minimal,runtime,1,cache:/user/cached,True,1.48,1.34,0.006963284681060696,19158550,20.02826344,0.0,memory.peak reset,2:96%
+react-router,minimal,runtime,1,cache:/user/live,True,1.31,1.79,0.006960831748875831,19091527,20.019949486999998,0.0,memory.peak reset,2:95%
+react-router,minimal,runtime,1,render:/health,True,1.51,1.51,0.025339990426166848,20027301,20.030631088,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,render:/,True,1.47,1.72,0.0082689291981487,20000437,20.023602335,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,render:/nested/a/b/c,True,1.89,1.86,0.008686869507250705,20012616,20.027870783,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,render:/stream,True,1.87,1.77,0.009313936746662886,20023903,20.027540993000002,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,render:/table/100,True,1.66,1.8,0.006527367009010541,20031990,20.035069243000002,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,1,render:/table/1000,True,1.99,1.71,0.008338108754069892,20071752,20.074456323,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,cache:/,True,1.23,1.23,0.04052905524656795,20018835,20.021383303,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,cache:/isr,True,1.48,1.71,0.0072538343549010155,19841292,20.044226665,0.0,memory.peak reset,2:99%
+react-router,minimal,runtime,2,cache:/static,True,1.19,1.52,0.007511665607367581,19938215,20.036135508,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,cache:/tagged,True,1.73,1.85,0.006862339964146319,19865032,20.04447473,0.0,memory.peak reset,2:99%
+react-router,minimal,runtime,2,cache:/user/cached,True,1.8,1.8,0.006578162684605665,18932829,20.027476716,0.0,memory.peak reset,2:95%
+react-router,minimal,runtime,2,cache:/user/live,True,1.89,1.71,0.006565266861971485,18676982,20.022224955,0.0,memory.peak reset,2:93%
+react-router,minimal,runtime,2,render:/health,True,1.64,1.53,0.025002854877506,20029544,20.032952335,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,render:/,True,1.49,1.42,0.00840299128521272,20016697,20.028403492,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,render:/nested/a/b/c,True,1.57,1.63,0.00838064505848759,20022980,20.026203094,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,render:/stream,True,1.66,1.62,0.009255287984670565,20022049,20.025308808,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,render:/table/100,True,1.39,1.28,0.0066226062933085715,20035995,20.039202712999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,2,render:/table/1000,True,1.38,1.62,0.0071438333923514565,20066682,20.06937202,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,cache:/,True,1.49,1.48,0.04025894708099561,20015651,20.018643269000002,0.0,memory.peak reset,2:100% 8:5%
+react-router,minimal,runtime,3,cache:/isr,True,1.29,1.35,0.007752011306078437,20021973,20.042217931000003,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,cache:/static,True,1.44,1.31,0.007344594949433916,19954648,20.03704779,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,cache:/tagged,True,1.41,1.44,0.007436395153169276,20012729,20.041599045,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,cache:/user/cached,True,1.52,1.94,0.00692987193719981,19255944,20.020932747,0.0,memory.peak reset,2:96%
+react-router,minimal,runtime,3,cache:/user/live,True,1.87,1.62,0.0071424147868825874,19219935,20.023095027,0.0,memory.peak reset,2:96%
+react-router,minimal,runtime,3,render:/health,True,1.57,1.63,0.02590901125418359,20019075,20.02210717,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,render:/,True,1.66,1.54,0.008231154554010562,20027535,20.030391717,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,render:/nested/a/b/c,True,2.43,2.73,0.008280752895515437,20018965,20.021820732000002,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,render:/stream,True,2.59,2.14,0.009402574951646663,20018917,20.023929717999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,render:/table/100,True,1.58,1.94,0.006212965846290718,20022487,20.025822300999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,3,render:/table/1000,True,2.9,2.56,0.007805172085014835,20050685,20.065540938,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,cache:/,True,1.54,1.46,0.04064392540121714,20016738,20.019922829,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,cache:/isr,True,1.31,1.22,0.00713173285059294,19722840,20.036855416999998,0.0,memory.peak reset,2:98%
+react-router,minimal,runtime,4,cache:/static,True,1.42,1.36,0.007575695646152624,20001516,20.034232774,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,cache:/tagged,True,1.28,1.6,0.006721417736058951,19901844,20.039150264,0.0,memory.peak reset,2:99%
+react-router,minimal,runtime,4,cache:/user/cached,True,1.55,1.47,0.00653773875098692,18986333,20.026916796000002,0.0,memory.peak reset,2:95%
+react-router,minimal,runtime,4,cache:/user/live,True,1.75,1.54,0.00661576370562466,18860934,20.028375543000003,0.0,memory.peak reset,2:94%
+react-router,minimal,runtime,4,render:/health,True,1.98,1.85,0.025935940332391105,20018918,20.021975041,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,render:/,True,2.1,1.94,0.008232296351576946,19998550,20.023604953000003,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,render:/nested/a/b/c,True,1.99,1.79,0.008496131985759844,20023858,20.027819752,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,render:/stream,True,1.58,1.42,0.00892573311482345,20020476,20.023565314,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,render:/table/100,True,1.95,1.76,0.006296654668471275,20038845,20.043063602,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,4,render:/table/1000,True,1.7,1.98,0.007856680221423797,20067733,20.071009072,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,cache:/,True,1.96,1.77,0.03924452687637611,20015354,20.018141701,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,cache:/isr,True,1.59,1.5,0.007500742348567381,20026283,20.047782340999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,cache:/static,True,1.71,1.64,0.008218050459687171,19973769,20.038511664999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,cache:/tagged,True,1.34,1.63,0.0071588312865927695,19918363,20.045939659000002,0.0,memory.peak reset,2:99%
+react-router,minimal,runtime,5,cache:/user/cached,True,1.58,1.56,0.006840873471717515,19296635,20.031287022999997,0.0,memory.peak reset,2:96%
+react-router,minimal,runtime,5,cache:/user/live,True,1.67,1.47,0.00709313021778639,19416446,20.02828732,0.0,memory.peak reset,2:97%
+react-router,minimal,runtime,5,render:/health,True,1.62,1.51,0.025902967291967255,20016482,20.020042265999997,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,render:/,True,1.55,1.73,0.008606421690205524,20026818,20.030014355,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,render:/nested/a/b/c,True,1.66,1.54,0.00832647705481359,20024988,20.027827964,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,render:/stream,True,1.57,1.7,0.009318896200833935,20019699,20.022999074,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,render:/table/100,True,1.67,1.56,0.006882562759305781,20033130,20.036032335999998,0.0,memory.peak reset,2:100%
+react-router,minimal,runtime,5,render:/table/1000,True,1.55,1.72,0.007944046146941943,20064686,20.067859256000002,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/,True,1.74,1.75,0.009476137495824785,20012257,20.03477156,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/isr,True,2.04,1.75,0.006836960001556917,20018117,20.031892825,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/static,True,1.55,1.78,0.007077395569163163,20019125,20.027353087,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/tagged,True,1.77,1.62,0.007080280899590478,20022917,20.028018946,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/user/cached,True,1.57,1.72,0.008288324346490227,19947554,20.032637848,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,cache:/user/live,True,1.84,2.23,0.009216896872092114,19961936,20.021841685,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,render:/health,True,1.29,1.28,0.07093767604110264,20013111,20.017842834,0.0,memory.peak reset,2:100% 6:12% 7:7% 9:5%
+tanstack-start,default,runtime,1,render:/,True,1.58,1.49,0.009399862847583854,20022783,20.025957086,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,render:/nested/a/b/c,True,1.39,1.28,0.00845571991038763,20026313,20.035313586,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,render:/stream,True,1.25,1.81,0.013106663471885997,20017786,20.02178133,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,render:/table/100,True,1.45,1.4,0.008339141221146814,20026184,20.035156567,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,1,render:/table/1000,True,1.48,1.42,0.0071778138291753455,20069430,20.072441753,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,cache:/,True,0.78,0.91,0.00924745221090445,20033764,20.036816171,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,cache:/isr,True,1.0,1.07,0.006199583090450705,20020755,20.03860553,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,cache:/static,True,0.91,1.0,0.006000809448609096,20026256,20.041504572,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,cache:/tagged,True,1.07,1.12,0.006171724758343373,20010592,20.02479126,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,cache:/user/cached,True,1.11,1.22,0.008587915176040644,19886028,20.025174501,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,2,cache:/user/live,True,1.18,1.13,0.008923153799033329,19841413,20.026859788,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,2,render:/health,True,0.62,1.09,0.07000949798274894,20018735,20.022929608,0.0,memory.peak reset,2:100% 6:7% 8:6% 9:13%
+tanstack-start,default,runtime,2,render:/,True,1.16,1.39,0.009363920660501717,20027566,20.031219486,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,render:/nested/a/b/c,True,1.41,1.29,0.00811652866483971,20022206,20.025124867,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,render:/stream,True,1.35,1.58,0.013591764326178769,20014283,20.022014322,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,render:/table/100,True,1.36,1.25,0.008536420844883987,20030207,20.034157536,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,2,render:/table/1000,True,1.23,1.5,0.006751642679953397,20067810,20.073300147,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/,True,2.83,2.39,0.009595680515614763,20017185,20.031044144000003,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/isr,True,2.18,1.98,0.006712003566735636,20014662,20.031798056000003,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/static,True,2.28,2.2,0.006947786697903283,20016786,20.02738513,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/tagged,True,1.9,1.91,0.007242070135349846,20012230,20.029873681,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/user/cached,True,1.84,2.17,0.008620205506540178,19988588,20.02608869,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,cache:/user/live,True,2.23,2.15,0.008989248570680458,19988753,20.029232542,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,render:/health,True,0.96,1.05,0.06724651639137359,20008623,20.013189117,0.0,memory.peak reset,2:100% 6:10% 7:5% 9:10%
+tanstack-start,default,runtime,3,render:/,True,1.05,1.18,0.008583944404058758,20021792,20.024914178,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,render:/nested/a/b/c,True,1.61,1.76,0.007630859355182333,20020983,20.023760482,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,render:/stream,True,1.56,1.76,0.011271745905744564,20020190,20.027199147999998,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,render:/table/100,True,1.22,1.29,0.007372074425224496,20027621,20.030250846999998,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,3,render:/table/1000,True,1.35,1.31,0.006345631787250119,20078520,20.084052191,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,cache:/,True,1.65,2.08,0.009570548288947494,20024714,20.027744932999997,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,cache:/isr,True,1.93,2.11,0.0056740592189730545,20010729,20.032087367,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,cache:/static,True,2.14,2.02,0.006500730732723372,20016658,20.032017223,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,cache:/tagged,True,2.02,2.62,0.006361443562907658,20016504,20.039476691,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,cache:/user/cached,True,2.29,2.07,0.008149905234557078,19855591,20.021214395,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,4,cache:/user/live,True,1.98,1.78,0.00867838313769434,19878194,20.026253421,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,4,render:/health,True,1.11,1.15,0.06872547645465335,20021946,20.025572335,0.0,memory.peak reset,2:100% 6:6% 8:10% 9:7%
+tanstack-start,default,runtime,4,render:/,True,1.14,1.1,0.00905232898863519,20024672,20.027636006999998,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,render:/nested/a/b/c,True,1.75,1.54,0.008353307778330375,20026489,20.033471104,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,render:/stream,True,1.49,1.62,0.013366732952519477,20024970,20.027949309,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,render:/table/100,True,1.17,1.31,0.008119530477867612,20020786,20.035610488000003,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,4,render:/table/1000,True,1.29,1.27,0.006717598340410989,20074285,20.077115833,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,cache:/,True,1.58,1.41,0.009105867099117046,20009317,20.027115267,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,cache:/isr,True,1.36,1.55,0.006472708111376328,20036267,20.043194868,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,cache:/static,True,1.42,1.3,0.00674527782886522,20038129,20.041242693,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,cache:/tagged,True,1.51,1.44,0.006378923809199763,20010810,20.034022011,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,cache:/user/cached,True,1.29,1.66,0.008385126984453296,19903070,20.023787393,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,5,cache:/user/live,True,1.6,1.79,0.008908980936448591,19864647,20.027655382,0.0,memory.peak reset,2:99%
+tanstack-start,default,runtime,5,render:/health,True,0.97,1.14,0.07305995283136434,20017302,20.021505535,0.0,memory.peak reset,2:100% 8:11% 9:8%
+tanstack-start,default,runtime,5,render:/,True,1.26,1.4,0.009818207495216072,20021665,20.025294850999998,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,render:/nested/a/b/c,True,1.53,1.51,0.009236154404814569,20021243,20.024757263,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,render:/stream,True,1.47,1.63,0.01393901425495975,20018566,20.021896448,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,render:/table/100,True,1.69,1.56,0.008525063922843317,20045437,20.048090143,0.0,memory.peak reset,2:100%
+tanstack-start,default,runtime,5,render:/table/1000,True,1.59,1.63,0.007823645535254985,20067323,20.071557344000002,0.0,memory.peak reset,2:100%
+vike,default,runtime,1,cache:/static,True,1.48,1.71,0.03033717072221308,20029087,20.03166365,0.0,memory.peak reset,2:100%
+vike,default,runtime,1,cache:/user/live,True,1.65,1.8,0.005286320433519789,20025727,20.028770736000002,0.0,memory.peak reset,2:100%
+vike,default,runtime,1,render:/,True,0.84,0.89,0.005793323624512143,20028872,20.032412743000002,0.0,memory.peak reset,2:100%
+vike,default,runtime,1,render:/table/1000,True,0.9,1.43,0.006044656341768901,20034515,20.046424999000003,0.0,memory.peak reset,2:100%
+vike,default,runtime,2,cache:/static,True,0.94,1.16,0.03159798950861393,20024282,20.02692291,0.0,memory.peak reset,2:100%
+vike,default,runtime,2,cache:/user/live,True,1.05,1.24,0.004957349409505054,20028983,20.032126404,0.0,memory.peak reset,2:100%
+vike,default,runtime,2,render:/,True,0.51,0.65,0.0049296370106185925,20028423,20.032965873,0.0,memory.peak reset,2:100%
+vike,default,runtime,2,render:/table/1000,True,0.68,0.85,0.005649868729778372,20039499,20.046350706000002,0.0,memory.peak reset,2:100%
+vike,default,runtime,3,cache:/static,True,1.13,1.53,0.029838042019589044,20029336,20.031793628,0.0,memory.peak reset,2:100%
+vike,default,runtime,3,cache:/user/live,True,1.49,1.68,0.005565453440254906,20025256,20.028332138,0.0,memory.peak reset,2:100%
+vike,default,runtime,3,render:/,True,0.84,1.03,0.005613263801427166,20026099,20.028855578,0.0,memory.peak reset,2:100%
+vike,default,runtime,3,render:/table/1000,True,1.03,1.17,0.006211196844118765,20037018,20.048269782000002,0.0,memory.peak reset,2:100%
+vike,default,runtime,4,cache:/static,True,1.4,1.99,0.028589454244927363,20028293,20.030777611,0.0,memory.peak reset,2:100%
+vike,default,runtime,4,cache:/user/live,True,1.91,2.07,0.004909844553232199,20029010,20.032202432,0.0,memory.peak reset,2:100%
+vike,default,runtime,4,render:/,True,1.48,1.61,0.0056814847704789,20032166,20.034595638,0.0,memory.peak reset,2:100%
+vike,default,runtime,4,render:/table/1000,True,1.52,1.44,0.005526908682483731,20039275,20.041764096999998,0.0,memory.peak reset,2:100%
+vike,default,runtime,5,cache:/static,True,1.49,1.75,0.02889758353634103,20022117,20.024762599,0.0,memory.peak reset,2:100%
+vike,default,runtime,5,cache:/user/live,True,1.85,2.07,0.004960609872382509,20026088,20.02959365,0.0,memory.peak reset,2:100%
+vike,default,runtime,5,render:/,True,1.36,1.58,0.005627250807004739,20024546,20.032295319,0.0,memory.peak reset,2:100%
+vike,default,runtime,5,render:/table/1000,True,1.54,1.53,0.006227735167829168,20046940,20.049463671,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/,True,1.99,2.35,0.014182445754862416,20026541,20.029055983,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/isr,True,2.39,2.13,0.0049855676620993465,20038380,20.041599427,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/static,True,2.52,2.42,0.03761316358450558,20020968,20.023681292,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/tagged,True,2.04,1.75,0.005419611643856705,20044024,20.051252219000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/user/cached,True,1.55,1.96,0.005097498553553818,20027850,20.030854139,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,cache:/user/live,True,1.88,1.91,0.005499814129778617,20025925,20.028767773,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/health,True,1.2,1.35,0.024487163659423782,20016807,20.020550637,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/,True,1.32,1.23,0.0056017302111202065,20037345,20.040772363000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/nested/a/b/c,True,1.29,1.21,0.005466412298582366,20028882,20.031922954,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/stream,False,1.19,1.21,0.004886828779621587,20024685,20.028684125,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/table/100,True,1.21,1.15,0.005463324769988971,20028700,20.037615300000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,1,render:/table/1000,True,1.13,1.23,0.0059302172831866935,20046336,20.049138897,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/,True,1.2,2.38,0.014525752480393696,20019503,20.021992002999998,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/isr,True,2.25,2.03,0.004918759222433478,20042190,20.046671435,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/static,True,2.67,2.27,0.041101877551873674,20019520,20.02197464,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/tagged,True,1.79,2.23,0.005052098010498419,20037311,20.040881984000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/user/cached,True,2.13,2.04,0.004780093756470144,20025179,20.028059046,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,cache:/user/live,True,2.12,2.16,0.005012823744790296,20026429,20.029180181,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/health,True,1.38,1.35,0.025559046707681398,20013509,20.016435114,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/,True,1.32,1.23,0.005427430522722404,20026634,20.031117771999998,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/nested/a/b/c,True,1.05,1.1,0.005300849362335666,20024090,20.027026377000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/stream,False,1.09,1.27,0.004812814138914912,20022226,20.025809686000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/table/100,True,1.11,1.08,0.005139179078163878,20031612,20.034668657,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,2,render:/table/1000,True,1.07,1.05,0.005778356885892206,20034120,20.046485928,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/,True,1.36,1.48,0.014105640285387529,20021849,20.024542969,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/isr,True,1.52,1.59,0.005148400059601216,20034996,20.040886257,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/static,True,1.52,1.53,0.04113097682159537,20018624,20.021473197000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/tagged,True,1.62,1.92,0.005695343484433388,20043071,20.045805896,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/user/cached,True,1.85,1.75,0.0052328615312449926,20024520,20.027378782000003,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,cache:/user/live,True,1.69,2.21,0.00542655645629744,20023198,20.026558440000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/health,True,1.87,1.69,0.02521595577657014,20013759,20.017375287,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/,True,1.57,1.73,0.005913003711403374,20014551,20.025397544,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/nested/a/b/c,True,1.5,1.44,0.005399368829748192,20023906,20.027387165,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/stream,False,1.52,1.84,0.004890470937819724,20028933,20.032222100000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/table/100,True,1.67,1.63,0.005278666224003706,20030435,20.035743029,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,3,render:/table/1000,True,1.66,1.55,0.006081950228614738,20028287,20.037569434,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/,True,1.87,2.34,0.013797523485138932,20018145,20.020694315,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/isr,True,2.05,1.75,0.0048391066863284204,20038723,20.041457295,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/static,True,2.32,2.15,0.04478184292190329,20021263,20.024008425999998,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/tagged,True,2.01,2.0,0.005001236108214107,20043211,20.047443838,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/user/cached,True,2.07,2.31,0.004936499667573568,20026383,20.030741752,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,cache:/user/live,True,2.2,2.15,0.0052325472798618565,20019244,20.021749331,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/health,True,1.83,1.73,0.025147172386676082,20021784,20.025203719,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/,True,1.67,1.55,0.005693563064572967,20032685,20.035871862,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/nested/a/b/c,True,1.19,1.4,0.0053706281413789655,20032625,20.037181344,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/stream,False,1.36,1.33,0.0045397022313158585,20023446,20.026698969999998,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/table/100,True,1.51,1.44,0.005209105162648049,20024530,20.027960032000003,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,4,render:/table/1000,True,1.29,1.21,0.006118603602504811,20042505,20.04493312,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/,True,2.54,2.46,0.014127650032339897,20022123,20.024544022,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/isr,True,2.51,2.21,0.0049703877813570725,20051894,20.055728926,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/static,True,2.5,2.3,0.035412128577012654,20024961,20.028243952,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/tagged,True,2.4,2.08,0.0053725816814956555,20036910,20.046321561,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/user/cached,True,2.16,2.03,0.0053994117903293426,20026707,20.030839321,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,cache:/user/live,True,2.03,1.99,0.005353645491837152,20034994,20.037841535000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/health,True,1.98,1.86,0.025496670848400117,20035923,20.039645687,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/,True,1.95,1.83,0.005708148213540605,20035055,20.038328670000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/nested/a/b/c,True,1.48,1.82,0.005302639203094556,20028272,20.031251596,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/stream,False,1.76,1.68,0.004704151199481584,20011084,20.022368756000002,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/table/100,True,1.77,1.7,0.005339046641083462,20020049,20.032743145,0.0,memory.peak reset,2:100%
+vike,minimal,runtime,5,render:/table/1000,True,1.73,1.52,0.006094820016553927,20041358,20.044070156,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,cache:/,True,1.06,1.18,0.03056663091839433,20031876,20.034780792,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,cache:/isr,True,1.57,1.66,0.0054404452217334835,20150475,20.155151928,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,cache:/static,True,1.25,1.32,0.06819768820859182,20011738,20.01481701,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:7% 9:7%
+waku,default,runtime,1,cache:/tagged,True,1.61,1.5,0.005310042998786904,20139453,20.151437573,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,cache:/user/cached,True,1.42,1.5,0.004865509986789961,20021674,20.048720537999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,cache:/user/live,True,1.54,1.53,0.005033233571532483,20040855,20.043625746,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/health,True,0.86,1.33,0.03275712343103657,20023745,20.027994869,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/,True,1.3,1.49,0.007101599844063289,20031419,20.034112471,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/nested/a/b/c,True,1.52,1.44,0.006608994003827158,20009703,20.035613578000003,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/stream,True,1.4,1.35,0.008234132906661315,20018678,20.022296442000002,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/table/100,True,1.53,1.45,0.004969816093365127,20057092,20.060651768,0.0,memory.peak reset,2:100%
+waku,default,runtime,1,render:/table/1000,True,1.5,1.43,0.0053409410223461285,20145561,20.148649750999997,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,cache:/,True,1.41,1.45,0.0314766505670335,20020813,20.023938019000003,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,cache:/isr,True,1.71,1.51,0.0053153940740053845,20148941,20.151939537999997,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,cache:/static,True,1.49,1.84,0.06545270653280909,20013021,20.016101234,0.0,memory.peak reset,2:100% 6:6% 7:6% 8:6% 9:7%
+waku,default,runtime,2,cache:/tagged,True,1.47,1.62,0.005016792699207889,20143018,20.15386245,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,cache:/user/cached,True,1.82,1.83,0.004575814945038568,20030336,20.0476311,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,cache:/user/live,True,1.77,1.69,0.004834127339310383,20030025,20.033191763999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,render:/health,True,0.63,0.86,0.03520580981473677,20015936,20.020211258,0.0,memory.peak reset,2:100% 8:6%
+waku,default,runtime,2,render:/,True,1.18,1.45,0.006607715538471952,20024316,20.032490689,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,render:/nested/a/b/c,True,1.59,1.42,0.0059160341904428634,20028589,20.032549877999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,render:/stream,True,1.55,1.39,0.008104367261508063,20024764,20.027288345,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,render:/table/100,True,1.49,1.35,0.004250021153837373,20068790,20.071488331999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,2,render:/table/1000,True,1.41,1.61,0.005364948366025101,20152111,20.155692585,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,cache:/,True,1.19,1.52,0.030552326318866944,20028383,20.030806938,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,cache:/isr,True,1.92,2.23,0.005423312865951164,20133364,20.147648255,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,cache:/static,True,1.47,2.18,0.06615036344266077,20016823,20.019674588,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:6% 9:7%
+waku,default,runtime,3,cache:/tagged,True,2.14,1.81,0.005038143298253977,20142796,20.147749675,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,cache:/user/cached,True,1.83,1.87,0.004859815481762032,20038955,20.048292032000003,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,cache:/user/live,True,2.12,2.48,0.005210893792693958,20032675,20.035526371,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/health,True,1.39,1.35,0.03302810165071409,20012955,20.016326006,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/,True,1.29,1.35,0.006608595699614356,20034397,20.037766875,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/nested/a/b/c,True,1.4,1.51,0.006199861872798938,20018090,20.03508345,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/stream,True,1.63,1.74,0.00798077072921137,20027350,20.030803468,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/table/100,True,1.32,1.75,0.004624836309144448,20054199,20.057466642999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,3,render:/table/1000,True,1.69,1.57,0.005213993461646715,20147276,20.15043762,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,cache:/,True,2.49,2.86,0.031074090654827854,20025557,20.028421971,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,cache:/isr,True,2.09,2.14,0.005387661769615488,20152925,20.160554734999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,cache:/static,True,2.65,2.18,0.07502017520233248,20019121,20.022500559999997,0.0,memory.peak reset,2:100% 6:8% 7:7% 8:8% 9:8%
+waku,default,runtime,4,cache:/tagged,True,2.04,1.81,0.00494421033195799,20135711,20.139919888999998,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,cache:/user/cached,True,1.74,1.88,0.004493665094455843,20027424,20.052673732000002,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,cache:/user/live,True,1.74,1.81,0.004669277554813418,20022201,20.024992925,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,render:/health,True,1.44,1.39,0.03417812294877188,20014636,20.019977429,0.0,memory.peak reset,2:100% 7:5%
+waku,default,runtime,4,render:/,True,1.32,1.29,0.006905514360687013,20044351,20.047565289,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,render:/nested/a/b/c,True,1.69,1.49,0.0061570595046386515,20025286,20.032330353,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,render:/stream,True,1.69,2.36,0.008005191218503576,20023366,20.032719472,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,render:/table/100,True,1.43,1.58,0.004394240277523007,20037816,20.054604308,0.0,memory.peak reset,2:100%
+waku,default,runtime,4,render:/table/1000,True,1.53,1.44,0.005366017442739319,20150511,20.152981453000002,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,cache:/,True,1.84,1.73,0.03111142491442962,20021922,20.02499891,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,cache:/isr,True,1.89,2.02,0.005335668161944499,20140830,20.150615956,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,cache:/static,True,1.75,1.96,0.06597558584333202,20023604,20.026138958999997,0.0,memory.peak reset,2:100% 6:7% 7:7% 8:6% 9:7%
+waku,default,runtime,5,cache:/tagged,True,2.18,2.3,0.004950277770475094,20143037,20.145788706,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,cache:/user/cached,True,2.18,2.04,0.004564209444768232,20030270,20.054787386,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,cache:/user/live,True,1.95,2.06,0.004808669335108792,20025436,20.036728102,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,render:/health,True,1.41,1.3,0.03420774430886406,20015915,20.019881867,0.0,memory.peak reset,2:100% 8:6%
+waku,default,runtime,5,render:/,True,1.35,1.46,0.007223040229558593,20029322,20.040453244,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,render:/nested/a/b/c,True,1.61,1.44,0.006453206281372867,20026486,20.029694443999997,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,render:/stream,True,1.4,1.61,0.008137355150344451,20023161,20.025886420000003,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,render:/table/100,True,1.5,1.51,0.004519700691654229,20029173,20.052710607,0.0,memory.peak reset,2:100%
+waku,default,runtime,5,render:/table/1000,True,1.5,1.67,0.005465235805439811,20134596,20.151326296,0.0,memory.peak reset,2:100%

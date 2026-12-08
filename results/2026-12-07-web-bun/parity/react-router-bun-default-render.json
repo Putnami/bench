@@ -1,0 +1,135 @@
+{
+ "part": "render",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 5068,
+   "html_gzip_bytes": 1914,
+   "scripts": 6,
+   "client_js_gzip_bytes": 115308,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.1
+  },
+  "/table/100": {
+   "status": 200,
+   "html_bytes": 18194,
+   "html_gzip_bytes": 4705,
+   "scripts": 6,
+   "client_js_gzip_bytes": 115369,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.17
+  },
+  "/table/1000": {
+   "status": 200,
+   "html_bytes": 138277,
+   "html_gzip_bytes": 28510,
+   "scripts": 6,
+   "client_js_gzip_bytes": 115369,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.68
+  },
+  "/nested/a/b/c": {
+   "status": 200,
+   "html_bytes": 8247,
+   "html_gzip_bytes": 2178,
+   "scripts": 9,
+   "client_js_gzip_bytes": 116001,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/stream": {
+   "status": 200,
+   "html_bytes": 7470,
+   "html_gzip_bytes": 2314,
+   "scripts": 6,
+   "client_js_gzip_bytes": 115391,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/0": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/5001": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": null
+  },
+  "compressed": {
+   "/": "br",
+   "/nested/a/b/c": "br",
+   "/stream": "br",
+   "/table/100": "br",
+   "/table/1000": "br"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 54,
+ "log_lines": 36,
+ "log_lines_per_request": 0.67
+}

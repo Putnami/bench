@@ -1,0 +1,3 @@
+# The minimal profile: its own image, built with PROFILE=minimal. next.config.ts then turns off the ETag,
+# the X-Powered-By header and the compression (web/SPEC.md, "Pairs").
+--build-arg PROFILE=minimal

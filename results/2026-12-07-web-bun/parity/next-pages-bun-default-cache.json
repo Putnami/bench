@@ -1,0 +1,223 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 1828,
+   "html_gzip_bytes": 766,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118603,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-length": "1828",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"99j45mwbcy1es\"",
+    "vary": "Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 101041,
+   "html_gzip_bytes": 16841,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118809,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "101041",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"7f0g5cyzes25yp\"",
+    "vary": "Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 101127,
+   "html_gzip_bytes": 16917,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118862,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=5, stale-while-revalidate=31535995",
+    "connection": "close",
+    "content-length": "101127",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"b768x5tqfu2613\"",
+    "vary": "Accept-Encoding",
+    "x-nextjs-cache": "STALE",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.1
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 101103,
+   "html_gzip_bytes": 16893,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118861,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "101103",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"8829y6lgjr260f\"",
+    "vary": "Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 12721,
+   "html_gzip_bytes": 2503,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "12721",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"ty43z691gj9td\"",
+    "vary": "Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.12
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 12719,
+   "html_gzip_bytes": 2506,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "12719",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"u8ymhbki259tb\"",
+    "vary": "Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 1998,
+   "html_gzip_bytes": 851,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "1998",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"kcucvmg6qv1ji\"",
+    "vary": "Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 1996,
+   "html_gzip_bytes": 854,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "1996",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"13avq54q06g1jg\"",
+    "vary": "Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged",
+   "/user/cached",
+   "/user/cached#guest",
+   "/user/live",
+   "/user/live#guest"
+  ],
+  "x_powered_by": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged",
+   "/user/cached",
+   "/user/cached#guest",
+   "/user/live",
+   "/user/live#guest"
+  ],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": "GET"
+  },
+  "compressed": {
+   "/": "gzip",
+   "/isr": "gzip",
+   "/static": "gzip",
+   "/tagged": "gzip",
+   "/user/cached": "gzip",
+   "/user/cached#guest": "gzip",
+   "/user/live": "gzip",
+   "/user/live#guest": "gzip"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 84,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

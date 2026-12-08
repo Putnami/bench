@@ -1,0 +1,12 @@
+{
+ "subject": "react-router-bun",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:079de52ca0755f41151d56646ad48700037de296345013613b963b0366737f72",
+ "size_bytes": 65440077,
+ "build_seconds": 7,
+ "versions": {
+  "react-router": "8.5.3",
+  "runtime": "bun 1.4.5"
+ }
+}

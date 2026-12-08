@@ -1,0 +1,124 @@
+{
+ "part": "render",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 1552,
+   "html_gzip_bytes": 657,
+   "scripts": 5,
+   "client_js_gzip_bytes": 97750,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.12
+  },
+  "/table/100": {
+   "status": 200,
+   "html_bytes": 10971,
+   "html_gzip_bytes": 2259,
+   "scripts": 5,
+   "client_js_gzip_bytes": 97834,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/table/1000": {
+   "status": 200,
+   "html_bytes": 100746,
+   "html_gzip_bytes": 16707,
+   "scripts": 5,
+   "client_js_gzip_bytes": 97834,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.09
+  },
+  "/nested/a/b/c": {
+   "status": 200,
+   "html_bytes": 2046,
+   "html_gzip_bytes": 739,
+   "scripts": 5,
+   "client_js_gzip_bytes": 97872,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/stream": {
+   "status": 200,
+   "html_bytes": 3978,
+   "html_gzip_bytes": 1490,
+   "scripts": 5,
+   "client_js_gzip_bytes": 100499,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/0": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/5001": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 200,
+   "allow": null
+  },
+  "compressed": {},
+  "scripts_encoded_unasked": []
+ },
+ "requests": 46,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

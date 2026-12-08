@@ -1,0 +1,14 @@
+{
+  "$schema": "https://putnami.dev/schemas/putnami-workspace.json",
+  "name": "web-putnami-cache",
+  "extensions": ["@putnami/typescript"],
+  "templates": ["typescript-web"],
+  "registries": {
+    "npm": {
+      "scopes": {
+        "@putnami": "https://npm.putnami.dev"
+      }
+    }
+  },
+  "includes": ["web"]
+}

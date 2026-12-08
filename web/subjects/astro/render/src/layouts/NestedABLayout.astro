@@ -1,0 +1,8 @@
+---
+// Layout of /nested/a/b (level 3), inside the /nested/a layout.
+import NestedALayout from './NestedALayout.astro';
+import Section from '../components/Section';
+---
+<NestedALayout>
+  <Section n={3}><slot /></Section>
+</NestedALayout>

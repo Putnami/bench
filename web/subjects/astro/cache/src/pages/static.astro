@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Counter from '../components/Counter';
+import Rows from '../components/Rows';
+import { fetchRows } from '../lib/content';
+
+// Static: rendered to HTML at build (the 20 ms fetch runs once, at build), served as a file.
+export const prerender = true;
+
+const items = await fetchRows(1000);
+---
+<Layout>
+  <h1>Static</h1>
+  <Counter client:load />
+  <Rows items={items} />
+</Layout>

@@ -1,0 +1,12 @@
+{
+ "subject": "next-pages-bun",
+ "part": "render",
+ "profile": "minimal",
+ "image": "sha256:aeefbea6b87552cfb8e7b210eb08728ebcbb0fa5211da408cf08e1c49e7975b6",
+ "size_bytes": 77354258,
+ "build_seconds": 7,
+ "versions": {
+  "next": "16.5.0",
+  "runtime": "bun 1.4.5"
+ }
+}

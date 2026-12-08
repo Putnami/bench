@@ -1,0 +1,202 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 4682,
+   "html_gzip_bytes": 1562,
+   "scripts": 6,
+   "client_js_gzip_bytes": 176316,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "4682",
+    "content-type": "text/html; charset=utf-8",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 248210,
+   "html_gzip_bytes": 29475,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=2592000, stale-while-revalidate=28944000",
+    "connection": "close",
+    "content-length": "248210",
+    "content-type": "text/html; charset=utf-8",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 246836,
+   "html_gzip_bytes": 30022,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-postponed": "1",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.43
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 248375,
+   "html_gzip_bytes": 29549,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=2592000, stale-while-revalidate=28944000",
+    "connection": "close",
+    "content-length": "248375",
+    "content-type": "text/html; charset=utf-8",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 31370,
+   "html_gzip_bytes": 4859,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-postponed": "1",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.1
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 31452,
+   "html_gzip_bytes": 4886,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-postponed": "1",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.13
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 7234,
+   "html_gzip_bytes": 2247,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-postponed": "1",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 7230,
+   "html_gzip_bytes": 2248,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176580,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-nextjs-postponed": "1",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": "GET"
+  },
+  "compressed": {},
+  "scripts_encoded_unasked": []
+ },
+ "requests": 83,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

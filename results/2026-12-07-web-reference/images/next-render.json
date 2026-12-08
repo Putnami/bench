@@ -1,0 +1,12 @@
+{
+ "subject": "next",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:5452cc227fb3f93c6bbabbad7c38edfa62ec974debb3c31416d49cee446728e4",
+ "size_bytes": 73974828,
+ "build_seconds": 15,
+ "versions": {
+  "next": "16.5.0",
+  "runtime": "node v24.23.0"
+ }
+}

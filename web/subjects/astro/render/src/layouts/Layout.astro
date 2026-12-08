@@ -1,0 +1,22 @@
+---
+// Root layout: the page shell around every page except /health.
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SSR bench</title>
+  </head>
+  <body>
+    <header style="display: flex; gap: 1rem; padding: 0.5rem 1rem; border-bottom: 1px solid #ddd">
+      <strong>SSR bench</strong>
+      <nav style="display: flex; gap: 1rem">
+        <a href="/">Home</a>
+        <a href="/table/100">Table</a>
+        <a href="/nested/a/b/c">Nested</a>
+      </nav>
+    </header>
+    <main style="padding: 1rem"><slot /></main>
+    <footer style="padding: 1rem; color: #666">Rendered on the server</footer>
+  </body>
+</html>

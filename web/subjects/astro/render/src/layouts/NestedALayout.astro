@@ -1,0 +1,8 @@
+---
+// Layout of /nested/a (level 2), inside the /nested layout.
+import NestedLayout from './NestedLayout.astro';
+import Section from '../components/Section';
+---
+<NestedLayout>
+  <Section n={2}><slot /></Section>
+</NestedLayout>

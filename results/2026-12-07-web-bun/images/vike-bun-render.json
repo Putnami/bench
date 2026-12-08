@@ -1,0 +1,12 @@
+{
+ "subject": "vike-bun",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:2e986aed78563e52a8339fd6a54608c66b34eaa608f14f895822af0157c9f769",
+ "size_bytes": 92031910,
+ "build_seconds": 12,
+ "versions": {
+  "vike": "0.4.271",
+  "runtime": "bun 1.4.5"
+ }
+}

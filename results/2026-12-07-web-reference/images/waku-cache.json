@@ -1,0 +1,12 @@
+{
+ "subject": "waku",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:f48d2576311aa10f907c915d181239e5ff8f7e46c3e0a9fdd3181d36ab2118be",
+ "size_bytes": 63162388,
+ "build_seconds": 5,
+ "versions": {
+  "waku": "1.0.0-rc.5",
+  "runtime": "node v24.23.0"
+ }
+}

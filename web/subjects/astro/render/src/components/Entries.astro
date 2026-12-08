@@ -1,0 +1,12 @@
+---
+// Waits 20 ms on the server, then renders the list. Astro streams the page in order:
+// everything above this component (the <h1>) is sent before the wait ends.
+import EntryList from './EntryList';
+
+function entries(): Promise<number[]> {
+  return new Promise((resolve) => setTimeout(() => resolve(Array.from({ length: 50 }, (_, i) => i + 1)), 20));
+}
+
+const list = await entries();
+---
+<EntryList list={list} />

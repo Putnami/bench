@@ -1,0 +1,12 @@
+{
+ "subject": "vike",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:66f89d5a3e868447ba3309e1c494ebf9a6208d035802907d7ceb995514898ee3",
+ "size_bytes": 97480964,
+ "build_seconds": 12,
+ "versions": {
+  "vike": "0.4.271",
+  "runtime": "node v24.23.0"
+ }
+}

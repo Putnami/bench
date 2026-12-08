@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Counter from '../components/Counter';
+import Rows from '../components/Rows';
+import { fetchRows } from '../lib/content';
+
+// ISR on time: the route cache keeps the page 5 s, then serves the stale page while a new
+// one renders in the background (stale-while-revalidate, one year).
+Astro.cache.set({ maxAge: 5, swr: 31536000 });
+
+const generatedAt = Date.now();
+const items = await fetchRows(1000);
+---
+<Layout>
+  <h1>ISR</h1>
+  <p>Generated at <span id="generated-at">{generatedAt}</span></p>
+  <Counter client:load />
+  <Rows items={items} />
+</Layout>

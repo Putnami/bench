@@ -1,0 +1,524 @@
+{
+ "browser": "159.0.8154.6",
+ "/": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 52,
+  "tbt_ms": 0,
+  "fcp_ms": 52,
+  "html_bytes": 1739,
+  "html_gzip_bytes": 901,
+  "client_js_bytes": 347418,
+  "client_js_gzip_bytes": 111523,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 36,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 31,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 900,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 31,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 0,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 0,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 0,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 0,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 31,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 27,
+    "html_bytes": 1739,
+    "html_gzip_bytes": 901,
+    "client_js_bytes": 347418,
+    "client_js_gzip_bytes": 111523,
+    "scripts": [
+     "/assets/routes-CA8QsQjL.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": null
+   }
+  ]
+ },
+ "/static": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 216,
+  "tbt_ms": 31,
+  "fcp_ms": 216,
+  "html_bytes": 103107,
+  "html_gzip_bytes": 19835,
+  "client_js_bytes": 348110,
+  "client_js_gzip_bytes": 111862,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 208,
+    "lcp_ms": 208,
+    "tbt_ms": 35,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 216,
+    "lcp_ms": 216,
+    "tbt_ms": 0,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 228,
+    "lcp_ms": 228,
+    "tbt_ms": 33,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 208,
+    "lcp_ms": 208,
+    "tbt_ms": 0,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19834,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 216,
+    "lcp_ms": 216,
+    "tbt_ms": 0,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 220,
+    "lcp_ms": 220,
+    "tbt_ms": 0,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 220,
+    "lcp_ms": 220,
+    "tbt_ms": 35,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19837,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 212,
+    "lcp_ms": 212,
+    "tbt_ms": 38,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19834,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 232,
+    "lcp_ms": 232,
+    "tbt_ms": 31,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 228,
+    "lcp_ms": 228,
+    "tbt_ms": 31,
+    "html_bytes": 103107,
+    "html_gzip_bytes": 19835,
+    "client_js_bytes": 348110,
+    "client_js_gzip_bytes": 111862,
+    "scripts": [
+     "/assets/static-Dkj0io9a.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ },
+ "/user/cached": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 108,
+  "tbt_ms": 0,
+  "fcp_ms": 108,
+  "html_bytes": 12869,
+  "html_gzip_bytes": 2935,
+  "client_js_bytes": 348136,
+  "client_js_gzip_bytes": 111878,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 112,
+    "lcp_ms": 112,
+    "tbt_ms": 34,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2934,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/index-C77tSsIS.js",
+     "/assets/rows-B5vvULAA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 108,
+    "lcp_ms": 108,
+    "tbt_ms": 0,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 96,
+    "lcp_ms": 96,
+    "tbt_ms": 33,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2934,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 92,
+    "lcp_ms": 92,
+    "tbt_ms": 0,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/rows-B5vvULAA.js",
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 96,
+    "lcp_ms": 96,
+    "tbt_ms": 0,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 108,
+    "lcp_ms": 108,
+    "tbt_ms": 32,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 112,
+    "lcp_ms": 112,
+    "tbt_ms": 0,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 108,
+    "lcp_ms": 108,
+    "tbt_ms": 33,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/index-C77tSsIS.js",
+     "/assets/rows-B5vvULAA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 112,
+    "lcp_ms": 112,
+    "tbt_ms": 25,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 100,
+    "lcp_ms": 100,
+    "tbt_ms": 0,
+    "html_bytes": 12869,
+    "html_gzip_bytes": 2935,
+    "client_js_bytes": 348136,
+    "client_js_gzip_bytes": 111878,
+    "scripts": [
+     "/assets/cached-DhkPVKEr.js",
+     "/assets/rows-B5vvULAA.js",
+     "/assets/index-C77tSsIS.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ }
+}

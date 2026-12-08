@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Counter from '../../components/Counter';
+import Rows from '../../components/Rows';
+import { fetchRows, uidFromCookie } from '../../lib/content';
+
+// The same page with no cache: the reference the cache is measured against.
+const uid = uidFromCookie(Astro.request.headers.get('cookie'));
+const items = uid ? await fetchRows(100, `User ${uid} item`) : [];
+---
+<Layout>
+  <h1>{uid ? `Hello user ${uid}` : 'Hello guest'}</h1>
+  <Counter client:load />
+  <Rows items={items} />
+</Layout>

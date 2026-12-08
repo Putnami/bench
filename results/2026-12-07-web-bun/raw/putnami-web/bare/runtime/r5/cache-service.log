@@ -1,0 +1,3 @@
+{"severity":"WARNING","message":"⚠️  security middleware disabled (secure: false) — origin guard, security headers, and auto HEAD/OPTIONS are off","timestamp":"2026-12-07T22:55:19.963Z","logger":"putnami"}
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-07T22:55:19.964Z","logger":"putnami","durationMs":1,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":1}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-07T22:55:19.965Z","logger":"putnami","durationMs":5,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":5}}

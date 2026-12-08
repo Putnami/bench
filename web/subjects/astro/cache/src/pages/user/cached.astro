@@ -1,0 +1,19 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Counter from '../../components/Counter';
+import Rows from '../../components/Rows';
+import { fetchRows, uidFromCookie } from '../../lib/content';
+
+// Per-user page: Astro's route cache keys an entry on the URL only, and its memory provider
+// does not cache a response that varies on the cookie. The docs opt a personalized page out
+// of the cache, so this page renders for every request, like /user/live.
+Astro.cache.set(false);
+
+const uid = uidFromCookie(Astro.request.headers.get('cookie'));
+const items = uid ? await fetchRows(100, `User ${uid} item`) : [];
+---
+<Layout>
+  <h1>{uid ? `Hello user ${uid}` : 'Hello guest'}</h1>
+  <Counter client:load />
+  <Rows items={items} />
+</Layout>

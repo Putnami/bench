@@ -1,0 +1,437 @@
+{
+ "browser": "159.0.8154.6",
+ "/": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 64,
+  "tbt_ms": 0,
+  "fcp_ms": 64,
+  "html_bytes": 1876,
+  "html_gzip_bytes": 795,
+  "client_js_bytes": 378613,
+  "client_js_gzip_bytes": 118743,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 53,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 48,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 38,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 48,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 0,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 48,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 80,
+    "lcp_ms": 80,
+    "tbt_ms": 0,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 164,
+    "lcp_ms": 164,
+    "tbt_ms": 0,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/2hd33lh3k012d.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 76,
+    "lcp_ms": 76,
+    "tbt_ms": 0,
+    "html_bytes": 1876,
+    "html_gzip_bytes": 795,
+    "client_js_bytes": 378613,
+    "client_js_gzip_bytes": 118743,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/2hd33lh3k012d.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/1obhye6_-5hm_.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js"
+    ],
+    "hydrated": null
+   }
+  ]
+ },
+ "/table/100": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 72,
+  "tbt_ms": 0,
+  "fcp_ms": 72,
+  "html_bytes": 11284,
+  "html_gzip_bytes": 2409,
+  "client_js_bytes": 378937,
+  "client_js_gzip_bytes": 118804,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 72,
+    "lcp_ms": 72,
+    "tbt_ms": 45,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 184,
+    "lcp_ms": 184,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/2hd33lh3k012d.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 72,
+    "lcp_ms": 72,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 72,
+    "lcp_ms": 72,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 76,
+    "lcp_ms": 76,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 49,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 80,
+    "lcp_ms": 80,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 72,
+    "lcp_ms": 72,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 176,
+    "lcp_ms": 176,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/chunks/2hd33lh3k012d.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js"
+    ],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 72,
+    "lcp_ms": 72,
+    "tbt_ms": 0,
+    "html_bytes": 11284,
+    "html_gzip_bytes": 2409,
+    "client_js_bytes": 378937,
+    "client_js_gzip_bytes": 118804,
+    "scripts": [
+     "/_next/static/chunks/2s902r5qm5xhw.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_clientMiddlewareManifest.js",
+     "/_next/static/chunks/02p8bmb7v78sb.js",
+     "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_buildManifest.js",
+     "/_next/static/H6k5PXAknTMCheP2Rz3Uz/_ssgManifest.js",
+     "/_next/static/chunks/2hd33lh3k012d.js"
+    ],
+    "hydrated": null
+   }
+  ]
+ }
+}

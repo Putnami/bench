@@ -1,0 +1,172 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 1828,
+   "html_gzip_bytes": 765,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118603,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-length": "1828",
+    "content-type": "text/html; charset=utf-8"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 101041,
+   "html_gzip_bytes": 16847,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118809,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "101041",
+    "content-type": "text/html; charset=utf-8",
+    "x-nextjs-cache": "HIT"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 101127,
+   "html_gzip_bytes": 16918,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118862,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=5, stale-while-revalidate=31535995",
+    "connection": "close",
+    "content-length": "101127",
+    "content-type": "text/html; charset=utf-8",
+    "x-nextjs-cache": "STALE"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 101103,
+   "html_gzip_bytes": 16902,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118861,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "101103",
+    "content-type": "text/html; charset=utf-8",
+    "x-nextjs-cache": "HIT"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 12721,
+   "html_gzip_bytes": 2504,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "12721",
+    "content-type": "text/html; charset=utf-8"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 12719,
+   "html_gzip_bytes": 2508,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "12719",
+    "content-type": "text/html; charset=utf-8"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.09
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 1998,
+   "html_gzip_bytes": 850,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "1998",
+    "content-type": "text/html; charset=utf-8"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 1996,
+   "html_gzip_bytes": 853,
+   "scripts": 7,
+   "client_js_gzip_bytes": 118841,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-length": "1996",
+    "content-type": "text/html; charset=utf-8"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": "GET"
+  },
+  "compressed": {},
+  "scripts_encoded_unasked": []
+ },
+ "requests": 84,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

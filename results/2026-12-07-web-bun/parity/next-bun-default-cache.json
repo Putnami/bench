@@ -1,0 +1,225 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 4495,
+   "html_gzip_bytes": 1482,
+   "scripts": 6,
+   "client_js_gzip_bytes": 175909,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "4495",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"n3rrzn5rqy3gv\"",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 247211,
+   "html_gzip_bytes": 29406,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "247211",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"isefr6clbk5aqz\"",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.07
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 247392,
+   "html_gzip_bytes": 29475,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=5, stale-while-revalidate=31535995",
+    "connection": "close",
+    "content-length": "247392",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"o6c4fnt68v5aw0\"",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-nextjs-cache": "STALE",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.34
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 247376,
+   "html_gzip_bytes": 29463,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "close",
+    "content-length": "247376",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "\"acrvyjpaza5avk\"",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1 | 1",
+    "x-nextjs-stale-time": "300",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.06
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 30126,
+   "html_gzip_bytes": 4266,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.11
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 30122,
+   "html_gzip_bytes": 4255,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.12
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 5990,
+   "html_gzip_bytes": 1685,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 5986,
+   "html_gzip_bytes": 1685,
+   "scripts": 7,
+   "client_js_gzip_bytes": 176173,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-powered-by": "Next.js"
+   },
+   "encoding": "gzip",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged"
+  ],
+  "x_powered_by": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged",
+   "/user/cached",
+   "/user/cached#guest",
+   "/user/live",
+   "/user/live#guest"
+  ],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": "GET"
+  },
+  "compressed": {
+   "/": "gzip",
+   "/isr": "gzip",
+   "/static": "gzip",
+   "/tagged": "gzip",
+   "/user/cached": "gzip",
+   "/user/cached#guest": "gzip",
+   "/user/live": "gzip",
+   "/user/live#guest": "gzip"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 83,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

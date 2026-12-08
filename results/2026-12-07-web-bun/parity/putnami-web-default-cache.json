@@ -1,0 +1,243 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 529,
+   "html_gzip_bytes": 321,
+   "scripts": 0,
+   "client_js_gzip_bytes": 0,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "content-length": "529",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "etag": "\"cf286a712c3f3a00\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=6f325074acb80fba395cc38a9a493bdf1fa7fd3a26a8d2d5d724be621a2ceb2f; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.01
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 53944,
+   "html_gzip_bytes": 7830,
+   "scripts": 1,
+   "client_js_gzip_bytes": 86233,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "content-length": "53944",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "etag": "\"b025e7a2f009fb5d\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=64fb6ac9ad0139d094c8b3ca055d90fc1351f7e44e6dd56f7b980222ad963b3c; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 54005,
+   "html_gzip_bytes": 7881,
+   "scripts": 1,
+   "client_js_gzip_bytes": 86233,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=5, stale-while-revalidate=31535995",
+    "content-length": "54005",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "etag": "\"7f0c39cfcb8ff2b1\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=6f99d3e7c24dc252779c89be920ecb7324e49c4d2dbcbf014d43eb2bb81ca3d4; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 53994,
+   "html_gzip_bytes": 7875,
+   "scripts": 1,
+   "client_js_gzip_bytes": 86233,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=31536000",
+    "content-length": "53994",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "etag": "\"ff6c4961b19e1898\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=a7f02ff571f56558d5ef9b5e2962cbd70bacd2f3369911fb8d58e06293bb9058; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 11767,
+   "html_gzip_bytes": 2259,
+   "scripts": 1,
+   "client_js_gzip_bytes": 110320,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache",
+    "content-length": "11767",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-weFhmnc6UjpUaFVeyVLz/w=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=353b9d790cd4104e2ee779dede35e0bcb6a901e545976b7df3d4a534eefda35c; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 11765,
+   "html_gzip_bytes": 2258,
+   "scripts": 1,
+   "client_js_gzip_bytes": 110320,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-1kdnkWCX28uTv8CdC/MMQw=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=aaef1898dcfa3feb15f2ee39b2b445a3843295812e416b3be57ba5d9ec596234; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.1
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 962,
+   "html_gzip_bytes": 558,
+   "scripts": 1,
+   "client_js_gzip_bytes": 110320,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, no-cache",
+    "content-length": "962",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-UiIu4PhMs0odalhsBSxDvA=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=50ea98a5a431b2c7d9337b1b3f47c2e87d80ac3fe644476206b38e2d69678033; Path=/; SameSite=Strict; Secure",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 960,
+   "html_gzip_bytes": 560,
+   "scripts": 1,
+   "client_js_gzip_bytes": 110320,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-fsyB4Myy3pIDJ1VtbkkrEw=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=f7159e4b4ed00e7e5242077bdeb9d48f5da21cfe4102003925deb37224a44696; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged"
+  ],
+  "x_powered_by": [],
+  "set_cookie": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged",
+   "/user/cached",
+   "/user/cached#guest",
+   "/user/live",
+   "/user/live#guest"
+  ],
+  "security_headers": [
+   "/",
+   "/isr",
+   "/static",
+   "/tagged",
+   "/user/cached",
+   "/user/cached#guest",
+   "/user/live",
+   "/user/live#guest"
+  ],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 204,
+   "allow": "GET, HEAD, OPTIONS"
+  },
+  "compressed": {},
+  "scripts_encoded_unasked": []
+ },
+ "requests": 35,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

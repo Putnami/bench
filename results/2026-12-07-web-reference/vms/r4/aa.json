@@ -1,0 +1,13 @@
+{
+ "subject": "react-floor",
+ "route": "/",
+ "passes": 10,
+ "valid_passes": 10,
+ "median_us": 28.017433982412687,
+ "median_a_us": 27.931757808794067,
+ "median_b_us": 28.287232395674422,
+ "gap": 0.012687621111322907,
+ "bound": 0.03,
+ "passed": true,
+ "spread": 0.0597482739351503
+}

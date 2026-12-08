@@ -1,0 +1,12 @@
+{
+ "subject": "astro",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:79f9b5e6d42dff7f5ab239b466c92a5af99a57b28547e5b5e42fc8d1a29d71c9",
+ "size_bytes": 127463652,
+ "build_seconds": 19,
+ "versions": {
+  "astro": "7.4.14",
+  "runtime": "node v24.23.0"
+ }
+}

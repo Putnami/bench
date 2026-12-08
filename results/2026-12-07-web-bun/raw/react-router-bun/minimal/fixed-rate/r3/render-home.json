@@ -1,0 +1,30 @@
+{
+ "rate": 284.0,
+ "url": "http://10.77.43.10:8080/",
+ "users": 0,
+ "pattern": "Hello SSR",
+ "after": {
+  "status": 200,
+  "body_bytes": 5068
+ },
+ "latency_p50_ms": 1.056849,
+ "latency_p99_ms": 3.173234,
+ "achieved_rps": 283.97747406902334,
+ "statuses": {
+  "200": 5680
+ },
+ "errors": {},
+ "summary": {
+  "successRate": 1.0,
+  "total": 20.001586459,
+  "slowest": 0.009475438,
+  "fastest": 0.000941406,
+  "average": 0.0011959103237676094,
+  "requestsPerSec": 283.97747406902334,
+  "totalData": 28786240,
+  "sizePerRequest": 5068,
+  "sizePerSec": 1439197.8385818102
+ },
+ "valid": true,
+ "invalid": []
+}

@@ -1,0 +1,265 @@
+➜ Listening on: http://localhost:8080/ (all interfaces)
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 60 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 48 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 64 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 57 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 50 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 58 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 69 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 65 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 67 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 51 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 45 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 62 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 49 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 44 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 68 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 66 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 63 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 61 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 70 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 47 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 46 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+
+114 | }
+115 | var fileHandleRegistry;
+116 | function onFileHandleCollected(held) {
+117 |   try {
+118 |     fs.closeSync(held.fd);
+119 |   let suffix = held.path !== @undefined ? ` (${held.path})` : "", err = Error(`A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: ${held.fd}${suffix}`);
+                                                                                   ^
+error: A FileHandle object was closed during garbage collection. This used to be allowed with a deprecation warning but is now considered an error. Please close FileHandle objects explicitly. File descriptor: 59 (/app/dist/client/static/index.html)
+ code: "ERR_INVALID_STATE"
+
+      at onFileHandleCollected (node:fs/promises:119:78)
+

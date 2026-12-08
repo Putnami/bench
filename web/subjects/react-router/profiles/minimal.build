@@ -1,0 +1,3 @@
+# The minimal profile: its own image, the Dockerfile's `minimal` target, which starts server.js instead of
+# react-router-serve (web/SPEC.md, "Pairs").
+--target minimal

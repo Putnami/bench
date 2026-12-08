@@ -1,0 +1,12 @@
+{
+ "subject": "next-cc-bun",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:d07d2349a50bfb455d188ca0ebd79e2cb9047a101557d12af894d94f32d4f0ee",
+ "size_bytes": 68876699,
+ "build_seconds": 13,
+ "versions": {
+  "next": "16.5.0",
+  "runtime": "bun 1.4.5"
+ }
+}

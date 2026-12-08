@@ -1,0 +1,18 @@
+{
+  "name": "web-putnami-cache",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/bun": "^1.4.0",
+    "typescript": "^6.0.2"
+  },
+  "catalog": {
+    "@putnami/application": "0.6.2",
+    "@putnami/runtime": "0.6.2",
+    "@putnami/web": "0.6.2"
+  },
+  "packageManager": "bun@1.4.5"
+}

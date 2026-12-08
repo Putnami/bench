@@ -1,0 +1,494 @@
+{
+ "browser": "159.0.8154.6",
+ "/": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 40,
+  "tbt_ms": 0,
+  "fcp_ms": 40,
+  "html_bytes": 595,
+  "html_gzip_bytes": 362,
+  "client_js_bytes": 0,
+  "client_js_gzip_bytes": 0,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 36,
+    "lcp_ms": 36,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 48,
+    "lcp_ms": 48,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 595,
+    "html_gzip_bytes": 362,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   }
+  ]
+ },
+ "/static": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 168,
+  "tbt_ms": 4,
+  "fcp_ms": 168,
+  "html_bytes": 59211,
+  "html_gzip_bytes": 10443,
+  "client_js_bytes": 220757,
+  "client_js_gzip_bytes": 69074,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 176,
+    "lcp_ms": 176,
+    "tbt_ms": 0,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 172,
+    "lcp_ms": 172,
+    "tbt_ms": 0,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 180,
+    "lcp_ms": 180,
+    "tbt_ms": 5,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 168,
+    "lcp_ms": 168,
+    "tbt_ms": 11,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 168,
+    "lcp_ms": 168,
+    "tbt_ms": 4,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 164,
+    "lcp_ms": 164,
+    "tbt_ms": 3,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 168,
+    "lcp_ms": 168,
+    "tbt_ms": 12,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 172,
+    "lcp_ms": 172,
+    "tbt_ms": 4,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 168,
+    "lcp_ms": 168,
+    "tbt_ms": 3,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 168,
+    "lcp_ms": 168,
+    "tbt_ms": 9,
+    "html_bytes": 59211,
+    "html_gzip_bytes": 10443,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ },
+ "/user/cached": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 100,
+  "tbt_ms": 5,
+  "fcp_ms": 100,
+  "html_bytes": 11881,
+  "html_gzip_bytes": 3433,
+  "client_js_bytes": 220757,
+  "client_js_gzip_bytes": 69074,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 100,
+    "lcp_ms": 100,
+    "tbt_ms": 10,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 100,
+    "lcp_ms": 100,
+    "tbt_ms": 11,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 96,
+    "lcp_ms": 96,
+    "tbt_ms": 0,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 108,
+    "lcp_ms": 108,
+    "tbt_ms": 0,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 88,
+    "lcp_ms": 88,
+    "tbt_ms": 12,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 92,
+    "lcp_ms": 92,
+    "tbt_ms": 5,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 104,
+    "lcp_ms": 104,
+    "tbt_ms": 10,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 96,
+    "lcp_ms": 96,
+    "tbt_ms": 10,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 112,
+    "lcp_ms": 112,
+    "tbt_ms": 0,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 108,
+    "lcp_ms": 108,
+    "tbt_ms": 0,
+    "html_bytes": 11881,
+    "html_gzip_bytes": 3433,
+    "client_js_bytes": 220757,
+    "client_js_gzip_bytes": 69074,
+    "scripts": [
+     "/_astro/Counter.BdlWXcpG.js",
+     "/_astro/client.9eYJzKoD.js",
+     "/_astro/react.LiK99acA.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ }
+}

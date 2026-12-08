@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Counter from '../components/Counter';
+import Rows from '../components/Rows';
+import { contentVersion, fetchRows } from '../lib/content';
+
+// ISR on demand: the route cache keeps the page under the tag `content` (one year) until
+// POST /publish invalidates the tag.
+Astro.cache.set({ maxAge: 31536000, tags: ['content'] });
+
+const version = contentVersion();
+const items = await fetchRows(1000);
+---
+<Layout>
+  <h1>Tagged</h1>
+  <p>Content version <span id="version">{version}</span></p>
+  <Counter client:load />
+  <Rows items={items} />
+</Layout>

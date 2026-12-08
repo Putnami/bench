@@ -1,0 +1,6 @@
+subject,profile,scenario,round,item,cause
+vike,minimal,runtime,1,render:/stream,118 bodies of the wrong shape out of 118 sampled
+vike,minimal,runtime,2,render:/stream,126 bodies of the wrong shape out of 126 sampled
+vike,minimal,runtime,3,render:/stream,118 bodies of the wrong shape out of 118 sampled
+vike,minimal,runtime,4,render:/stream,127 bodies of the wrong shape out of 127 sampled
+vike,minimal,runtime,5,render:/stream,123 bodies of the wrong shape out of 123 sampled

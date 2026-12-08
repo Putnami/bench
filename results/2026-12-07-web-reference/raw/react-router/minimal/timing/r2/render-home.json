@@ -1,0 +1,12 @@
+{
+ "n": 50,
+ "statuses": [
+  200
+ ],
+ "ttfb_ms": 1.897,
+ "first_content_ms": 1.897,
+ "last_byte_ms": 2.011,
+ "body_bytes": 5037,
+ "valid": true,
+ "invalid": []
+}

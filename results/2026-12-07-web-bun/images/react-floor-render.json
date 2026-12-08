@@ -1,0 +1,12 @@
+{
+ "subject": "react-floor",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:c3ad322568505b778d2eab598f1b007fb78375c49d4d403ee0969e8dd2dba3c6",
+ "size_bytes": 58863423,
+ "build_seconds": 2,
+ "versions": {
+  "react": "19.3.1",
+  "runtime": "bun 1.4.5"
+ }
+}

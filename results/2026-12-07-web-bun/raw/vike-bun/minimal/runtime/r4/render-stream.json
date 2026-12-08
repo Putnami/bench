@@ -1,0 +1,144 @@
+{
+ "wrk_output": "Running 20s test @ http://10.77.43.10:8080/stream\n  4 threads and 64 connections\n  Thread Stats   Avg      Stdev     Max   +/- Stdev\n    Latency    56.92ms    9.29ms 162.93ms   84.50%\n    Req/Sec   281.97     59.06   363.00     78.25%\n  Latency Distribution\n     50%   53.91ms\n     75%   59.60ms\n     90%   68.46ms\n     99%   93.22ms\n  22466 requests in 20.02s, 35.86MB read\nRequests/sec:   1122.09\nTransfer/sec:      1.79MB\nBENCH {\"requests\":22466,\"duration_us\":20021568,\"bytes\":37605272,\"errors\":{\"connect\":0,\"read\":0,\"write\":0,\"status\":0,\"timeout\":0},\"statuses\":{\"200\":22466},\"sampled\":227,\"bad_shape\":227,\"latency_us\":{\"p50\":53912,\"p90\":68457,\"p99\":93223,\"max\":162930}}\n",
+ "prime": {
+  "status": 200,
+  "seconds": 0.047
+ },
+ "warmup": {
+  "requests": 4615,
+  "duration_us": 5011306,
+  "bytes": 10268785,
+  "errors": {
+   "connect": 0,
+   "read": 0,
+   "write": 0,
+   "status": 0,
+   "timeout": 0
+  },
+  "statuses": {
+   "200": 4615
+  },
+  "sampled": 48,
+  "bad_shape": 36,
+  "latency_us": {
+   "p50": 63647,
+   "p90": 92504,
+   "p99": 179134,
+   "max": 193862
+  }
+ },
+ "idle_wait_s": 1.0,
+ "memory_method": "memory.peak reset",
+ "wrk": {
+  "requests": 22466,
+  "duration_us": 20021568,
+  "bytes": 37605272,
+  "errors": {
+   "connect": 0,
+   "read": 0,
+   "write": 0,
+   "status": 0,
+   "timeout": 0
+  },
+  "statuses": {
+   "200": 22466
+  },
+  "sampled": 227,
+  "bad_shape": 227,
+  "latency_us": {
+   "p50": 53912,
+   "p90": 68457,
+   "p99": 93223,
+   "max": 162930
+  }
+ },
+ "expected_answers": 22466,
+ "cpu_per_request_us": 890.3653075758924,
+ "peak_rps": 1122.0899382106338,
+ "memory_under_load_mib": 121.515625,
+ "service_cpu_usec": 20002947,
+ "generator_cpu_usec": 493740,
+ "window_us": 20026704.221,
+ "generator_share": 0.006163520399455746,
+ "loadavg_before": [
+  1.24,
+  1.37,
+  1.22
+ ],
+ "loadavg_after": [
+  1.17,
+  1.35,
+  1.21
+ ],
+ "cores": {
+  "cpu0": {
+   "busy": 0.0005,
+   "steal": 0.0
+  },
+  "cpu1": {
+   "busy": 0.0005,
+   "steal": 0.0
+  },
+  "cpu2": {
+   "busy": 0.9995,
+   "steal": 0.0
+  },
+  "cpu3": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu4": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu5": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu6": {
+   "busy": 0.006,
+   "steal": 0.0
+  },
+  "cpu7": {
+   "busy": 0.0025,
+   "steal": 0.0
+  },
+  "cpu8": {
+   "busy": 0.005,
+   "steal": 0.0
+  },
+  "cpu9": {
+   "busy": 0.008,
+   "steal": 0.0
+  },
+  "cpu10": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu11": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu12": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu13": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu14": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu15": {
+   "busy": 0.0,
+   "steal": 0.0
+  }
+ },
+ "steal_max": 0.0,
+ "valid": false,
+ "invalid": [
+  "227 bodies of the wrong shape out of 227 sampled"
+ ]
+}

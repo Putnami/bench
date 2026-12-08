@@ -1,0 +1,8 @@
+{
+  "$schema": "https://putnami.dev/schemas/putnami-decision.json",
+  "protocolVersion": 1,
+  "id": "one-shared-runtime-campaign",
+  "statement": "a campaign runs every subject on its framework's first runtime, or every subject on one shared runtime it names; a variant on the shared runtime follows the framework's docs for that runtime, then the runtime's guide, then the framework's deployment started by that runtime, and a framework that does not run there is reported as not running, never filled from another campaign",
+  "settled": "2026-12-07",
+  "reviewOnly": true
+}

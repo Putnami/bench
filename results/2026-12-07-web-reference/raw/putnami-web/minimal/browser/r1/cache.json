@@ -1,0 +1,504 @@
+{
+ "browser": "159.0.8154.6",
+ "/": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 40,
+  "tbt_ms": 0,
+  "fcp_ms": 40,
+  "html_bytes": 529,
+  "html_gzip_bytes": 322,
+  "client_js_bytes": 0,
+  "client_js_gzip_bytes": 0,
+  "hydrated": null,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 36,
+    "lcp_ms": 36,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 52,
+    "lcp_ms": 52,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 40,
+    "lcp_ms": 40,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   },
+   {
+    "status": 200,
+    "fcp_ms": 44,
+    "lcp_ms": 44,
+    "tbt_ms": 0,
+    "html_bytes": 529,
+    "html_gzip_bytes": 322,
+    "client_js_bytes": 0,
+    "client_js_gzip_bytes": 0,
+    "scripts": [],
+    "hydrated": null
+   }
+  ]
+ },
+ "/static": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 160,
+  "tbt_ms": 0,
+  "fcp_ms": 160,
+  "html_bytes": 53944,
+  "html_gzip_bytes": 7840,
+  "client_js_bytes": 267990,
+  "client_js_gzip_bytes": 86521,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 160,
+    "lcp_ms": 160,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 156,
+    "lcp_ms": 156,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 160,
+    "lcp_ms": 160,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 160,
+    "lcp_ms": 160,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 160,
+    "lcp_ms": 160,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 188,
+    "lcp_ms": 188,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 160,
+    "lcp_ms": 160,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 156,
+    "lcp_ms": 156,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 148,
+    "lcp_ms": 148,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 152,
+    "lcp_ms": 152,
+    "tbt_ms": 0,
+    "html_bytes": 53944,
+    "html_gzip_bytes": 7840,
+    "client_js_bytes": 267990,
+    "client_js_gzip_bytes": 86521,
+    "scripts": [
+     "/react-islands/islands.8vkses3r.js",
+     "/react-islands/chunk.txaf9yvz.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ },
+ "/user/cached": {
+  "loads": 10,
+  "statuses": [
+   200
+  ],
+  "lcp_ms": 64,
+  "tbt_ms": 0,
+  "fcp_ms": 64,
+  "html_bytes": 11767,
+  "html_gzip_bytes": 2262,
+  "client_js_bytes": 343867,
+  "client_js_gzip_bytes": 111811,
+  "hydrated": true,
+  "valid": true,
+  "runs": [
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2262,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2261,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2262,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2260,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 60,
+    "lcp_ms": 60,
+    "tbt_ms": 1,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2262,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 124,
+    "lcp_ms": 124,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2264,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2263,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.shmpsks6.js",
+     "/react/chunk.rseh9r6w.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 68,
+    "lcp_ms": 68,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2261,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 56,
+    "lcp_ms": 56,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2264,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   },
+   {
+    "status": 200,
+    "fcp_ms": 64,
+    "lcp_ms": 64,
+    "tbt_ms": 0,
+    "html_bytes": 11767,
+    "html_gzip_bytes": 2262,
+    "client_js_bytes": 343867,
+    "client_js_gzip_bytes": 111811,
+    "scripts": [
+     "/react/hydrate.main.frmmdgmk.js",
+     "/react/chunk.0nzjbr21.js",
+     "/react/chunk.5vz6ec0r.js",
+     "/react/chunk.rseh9r6w.js",
+     "/react/chunk.shmpsks6.js"
+    ],
+    "hydrated": true
+   }
+  ]
+ }
+}

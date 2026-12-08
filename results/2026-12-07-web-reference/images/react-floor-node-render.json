@@ -1,0 +1,12 @@
+{
+ "subject": "react-floor-node",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:b13dc01c6565ae943cf190a6b7610998756605daa7eedeeab2b7b0e0700f5950",
+ "size_bytes": 64308433,
+ "build_seconds": 2,
+ "versions": {
+  "react": "19.3.1",
+  "runtime": "node v24.23.0"
+ }
+}
