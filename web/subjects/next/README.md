@@ -5,7 +5,7 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with the App Router
 | Item | Value |
 |---|---|
 | Framework | `next` 16.5.0; React from the canary Next.js vendors for the App Router |
-| Runtime | Subject `next`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Runtime | Subject `next`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-bun`: built with npm on Node.js 24.23.0, run on Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)). Its label in a result: Node.js/npm build, Bun runtime |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 | Review request | [vercel/next.js#103063](https://github.com/vercel/next.js/discussions/103063), opened on 2026-12-08 |

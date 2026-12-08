@@ -5,7 +5,7 @@ Part B of the `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with Cach
 | Item | Value |
 |---|---|
 | Framework | `next` 16.5.0; React from the canary Next.js vendors for the App Router |
-| Runtime | Subject `next-cc`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-cc-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Runtime | Subject `next-cc`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-cc-bun`: built with npm on Node.js 24.23.0, run on Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)). Its label in a result: Node.js/npm build, Bun runtime |
 | Parts | B ([cache/](cache/README.md)); C on `/user/cached` only |
 | Reviewer | none yet |
 | Review request | [vercel/next.js#103063](https://github.com/vercel/next.js/discussions/103063), opened on 2026-12-08 |
