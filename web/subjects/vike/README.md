@@ -8,6 +8,7 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Vike with `vike-react`, beh
 | Runtime | Subject `vike`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `vike-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
+| Review request | [vikejs/vike#3863](https://github.com/vikejs/vike/issues/3863), opened on 2026-12-08 |
 
 ## Profiles
 

@@ -8,6 +8,7 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Waku, the minimal React Ser
 | Runtime | Subject `waku`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `waku-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
+| Review request | [wakujs/waku#2499](https://github.com/wakujs/waku/discussions/2499), opened on 2026-12-08 |
 
 Waku 1.0 is a release candidate: no stable 1.0 exists yet.
 

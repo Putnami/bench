@@ -8,6 +8,7 @@ Part B of the `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with Cach
 | Runtime | Subject `next-cc`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-cc-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | B ([cache/](cache/README.md)); C on `/user/cached` only |
 | Reviewer | none yet |
+| Review request | [vercel/next.js#103063](https://github.com/vercel/next.js/discussions/103063), opened on 2026-12-08 |
 
 ## Profiles
 
