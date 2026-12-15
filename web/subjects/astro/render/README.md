@@ -12,11 +12,11 @@ docker build -t web-astro-render .                                              
 
 | Package | Version |
 |---|---|
-| `astro` | 7.4.14 (Vite 8.4.0) |
-| `@astrojs/react` | 7.1.9 (`@astrojs/react-renderer` 0.1.3, `@vitejs/plugin-react` 6.3.0) |
-| `@astrojs/node` | 11.1.15 |
+| `astro` | 7.5.2 (Vite 8.4.4) |
+| `@astrojs/react` | 7.1.10 (`@astrojs/react-renderer` 0.1.5, `@vitejs/plugin-react` 6.3.1) |
+| `@astrojs/node` | 11.2.1 |
 | `react`, `react-dom` | 19.3.1 (the installed copy: Astro does not vendor React) |
-| Node.js | 24.23.0 (`node:24.23.0-alpine`) |
+| Node.js | 24.24.0 (`node:24.24.0-alpine`) |
 
 ## How it renders
 
@@ -61,7 +61,7 @@ byte stays comparable (first bytes before the wait, last byte after it).
 ## Deployment
 
 The image follows Astro's multi-stage SSR Docker recipe (production dependencies in `node_modules`, `dist/`,
-`CMD ["node", "./dist/server/entry.mjs"]`) on `node:24.23.0-alpine`, with `HOST=0.0.0.0` and `PORT=8080`.
+`CMD ["node", "./dist/server/entry.mjs"]`) on `node:24.24.0-alpine`, with `HOST=0.0.0.0` and `PORT=8080`.
 
 ## Notes for a fair comparison
 

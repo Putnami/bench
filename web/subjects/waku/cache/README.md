@@ -1,6 +1,6 @@
 # waku (cache)
 
-The part B app of the `waku` subject (`../../../SPEC.md`): Waku 1.0.0-rc.5, the same versions, Dockerfile and
+The part B app of the `waku` subject (`../../../SPEC.md`): Waku 1.0.0-rc.6, the same versions, Dockerfile and
 deployment as part A (`../render/`). Waku has two render modes and no cache in its core: a `static` page renders
 once at build, a `dynamic` page renders on every request. For a cache, the Waku docs point to `waku-cache`, a
 separate package of the Waku organization: this app adds `waku-cache` 0.0.2 with its in-memory store. `/` and
@@ -51,5 +51,5 @@ npm ci && npm run build && npm run start          # on the host (waku build, wak
 docker build -t web-waku-cache .                              # the bench image (web/harness/build.sh)
 ```
 
-The image is part A's: `waku build`, then `node dist/serve-node.js` on `node:24.23.0-alpine` with `NODE_ENV=production`,
+The image is part A's: `waku build`, then `node dist/serve-node.js` on `node:24.24.0-alpine` with `NODE_ENV=production`,
 `PORT=8080`, `HOST=0.0.0.0`. Docs: https://waku.gg/guides/docker.

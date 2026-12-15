@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Vike with `vike-react`, beh
 
 | Item | Value |
 |---|---|
-| Framework | `vike` 0.4.271, `vike-react` 0.6.33, `@vikejs/hono` 0.4.1, `hono` 4.13.23; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `vike`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `vike-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `vike` 0.5.1, `vike-react` 0.6.35, `@vikejs/hono` 0.4.4, `hono` 5.0.3; `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `vike`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `vike-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 

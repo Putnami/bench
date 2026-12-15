@@ -2,7 +2,7 @@
 
 Part B of the `tanstack-start` subject (`../../../SPEC.md`, "Part B: the cache against the cache"), with the versions,
 the build and the deployment of part A (`../render/`): TanStack Start 1.170.1, the Nitro Vite plugin
-3.0.261103-rc, `node .output/server/index.mjs`. TanStack Start has no server cache. Its documentation offers static
+3.0.261211-rc, `node .output/server/index.mjs`. TanStack Start has no server cache. Its documentation offers static
 prerendering at build and, for ISR, `Cache-Control` headers that a CDN acts on, with on-demand revalidation through
 the CDN's purge API. So `/` and `/static` are prerendered at build, and the other pages send the headers the ISR guide
 shows for their mode. Each page reads its data through a server function (`createServerFn`) that a route `loader`

@@ -4,8 +4,8 @@ Part B of the `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with Cach
 
 | Item | Value |
 |---|---|
-| Framework | `next` 16.5.0; React from the canary Next.js vendors for the App Router |
-| Runtime | Subject `next-cc`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-cc-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `next` 16.5.2; React from the canary Next.js vendors for the App Router |
+| Runtime | Subject `next-cc`: Node.js 24.24.0 (`node:24.24.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-cc-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | B ([cache/](cache/README.md)); C on `/user/cached` only |
 | Reviewer | none yet |
 

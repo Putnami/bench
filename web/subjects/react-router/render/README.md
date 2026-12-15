@@ -6,11 +6,11 @@ server rendering on, routes in `app/routes.ts`, served by `react-router-serve` o
 
 | Package | Version |
 |---|---|
-| `react-router`, `@react-router/node`, `@react-router/serve`, `@react-router/dev` | 8.5.3 |
+| `react-router`, `@react-router/node`, `@react-router/serve`, `@react-router/dev` | 8.5.4 |
 | `react`, `react-dom` | 19.3.1 |
-| `vite` | 8.4.1 |
+| `vite` | 8.4.4 |
 | `isbot` | 5.2.5 |
-| Runtime | Node.js 24.23.0 (`node:24.23.0-alpine`) |
+| Runtime | Node.js 24.24.0 (`node:24.24.0-alpine`) |
 
 React Router 8 is the current major (the template installs `react-router@*`); v7 is still patched (7.18.x), but new
 projects get v8. The framework-mode APIs used here are the same as v7's.
@@ -42,7 +42,7 @@ docker build -t web-react-router-render .                              # the ben
 ## Deployment
 
 The official template's Dockerfile (`react-router build`, then `react-router-serve ./build/server/index.js` on
-`node:24.23.0-alpine` with production dependencies only). `react-router-serve` is Express 5 with `compression()`,
+`node:24.24.0-alpine` with production dependencies only). `react-router-serve` is Express 5 with `compression()`,
 `express.static` for the assets and `morgan("tiny")` logging each request to stdout; it sets `NODE_ENV=production`
 when unset. One change from the template: `CMD` runs `react-router-serve` directly instead of `npm run start` (the
 same command), so the container is one Node.js process, not npm plus Node.js.

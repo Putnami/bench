@@ -12,11 +12,11 @@ docker build -t web-waku-render .                              # the bench image
 
 | Package | Version |
 |---|---|
-| `waku` | 1.0.0-rc.5 (npm `latest` dist-tag on 2026-11-28; there is no stable 1.0 yet, and `create-waku` scaffolds this one) |
+| `waku` | 1.0.0-rc.6 (npm `latest` dist-tag on 2026-12-15; there is no stable 1.0 yet, and `create-waku` scaffolds this one) |
 | `react`, `react-dom`, `react-server-dom-webpack` | 19.3.1 (the installed copies, bundled by the build) |
 | `vite` / `@vitejs/plugin-rsc` / `@vitejs/plugin-react` | 8.4.0 / 0.5.39 / 6.3.0 (Waku's own dependencies) |
 | `hono` / `@hono/node-server` | 4.13.23 / 2.1.11 (Waku's server) |
-| Node.js | 24.23.0 (`node:24.23.0-alpine`) |
+| Node.js | 24.24.0 (`node:24.24.0-alpine`) |
 
 ## How it renders
 
@@ -30,7 +30,7 @@ docker build -t web-waku-render .                              # the bench image
 
 ## Deployment
 
-Waku's documented Node.js deployment: `waku build`, then copy `dist` (the only folder needed, the server bundle includes React) and run `node dist/serve-node.js`, which is what `waku start` imports. The image does that on `node:24.23.0-alpine` with `NODE_ENV=production`, `PORT=8080`, `HOST=0.0.0.0`.
+Waku's documented Node.js deployment: `waku build`, then copy `dist` (the only folder needed, the server bundle includes React) and run `node dist/serve-node.js`, which is what `waku start` imports. The image does that on `node:24.24.0-alpine` with `NODE_ENV=production`, `PORT=8080`, `HOST=0.0.0.0`.
 
 ## Notes and deviations
 
