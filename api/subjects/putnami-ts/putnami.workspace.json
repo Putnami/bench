@@ -1,0 +1,14 @@
+{
+  "$schema": "https://putnami.dev/schemas/putnami-workspace.json",
+  "name": "putnami-ts",
+  "extensions": ["@putnami/typescript"],
+  "templates": ["typescript-server"],
+  "registries": {
+    "npm": {
+      "scopes": {
+        "@putnami": "https://npm.putnami.dev"
+      }
+    }
+  },
+  "includes": ["tasks-api"]
+}

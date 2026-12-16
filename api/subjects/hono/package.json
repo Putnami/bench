@@ -1,0 +1,23 @@
+{
+  "name": "tasks-api-hono",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@hono/zod-validator": "0.9.1",
+    "hono": "5.0.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@types/bun": "^1.4.5",
+    "typescript": "^7"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "lint": "biome check . && tsc --noEmit",
+    "test": "bun test",
+    "build": "bun build src/index.ts --target bun --outdir dist --minify-whitespace --minify-syntax --sourcemap=linked",
+    "package": "docker build -t api-hono ."
+  }
+}
