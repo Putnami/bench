@@ -1,0 +1,169 @@
+[
+ {
+  "vm": "r1",
+  "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+  "exit": "0",
+  "rounds": [
+   "r1"
+  ],
+  "scenarios": [
+   "browser",
+   "cache-behavior",
+   "fixed-rate",
+   "runtime",
+   "runtime-quota",
+   "startup",
+   "timing"
+  ],
+  "zone": "us-central1-a",
+  "machine_type": "c4-highcpu-32",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "docker": "29.1.3",
+  "aa": {
+   "subject": "react-floor",
+   "route": "/",
+   "passes": 10,
+   "valid_passes": 10,
+   "median_us": 26.232149169146506,
+   "median_a_us": 26.227756645522764,
+   "median_b_us": 26.254819245500812,
+   "gap": 0.0010316577495632245,
+   "bound": 0.03,
+   "passed": true,
+   "spread": 0.018523952837094237
+  }
+ },
+ {
+  "vm": "r2",
+  "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+  "exit": "0",
+  "rounds": [
+   "r2"
+  ],
+  "scenarios": [
+   "browser",
+   "cache-behavior",
+   "fixed-rate",
+   "runtime",
+   "runtime-quota",
+   "startup",
+   "timing"
+  ],
+  "zone": "us-central1-a",
+  "machine_type": "c4-highcpu-32",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "docker": "29.1.3",
+  "aa": {
+   "subject": "react-floor",
+   "route": "/",
+   "passes": 10,
+   "valid_passes": 10,
+   "median_us": 26.313680778362333,
+   "median_a_us": 26.32087917002057,
+   "median_b_us": 26.30648238670409,
+   "gap": 0.000547121607111688,
+   "bound": 0.03,
+   "passed": true,
+   "spread": 0.012839777969984704
+  }
+ },
+ {
+  "vm": "r3",
+  "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+  "exit": "0",
+  "rounds": [
+   "r3"
+  ],
+  "scenarios": [
+   "browser",
+   "cache-behavior",
+   "fixed-rate",
+   "runtime",
+   "runtime-quota",
+   "startup",
+   "timing"
+  ],
+  "zone": "us-central1-a",
+  "machine_type": "c4-highcpu-32",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "docker": "29.1.3",
+  "aa": {
+   "subject": "react-floor",
+   "route": "/",
+   "passes": 10,
+   "valid_passes": 10,
+   "median_us": 28.407637497195967,
+   "median_a_us": 28.400761523898662,
+   "median_b_us": 28.414513470493272,
+   "gap": 0.00048409328639058036,
+   "bound": 0.03,
+   "passed": true,
+   "spread": 0.034829247351977954
+  }
+ },
+ {
+  "vm": "r4",
+  "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+  "exit": "0",
+  "rounds": [
+   "r4"
+  ],
+  "scenarios": [
+   "runtime",
+   "runtime-quota",
+   "startup"
+  ],
+  "zone": "us-central1-a",
+  "machine_type": "c4-highcpu-32",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "docker": "29.1.3",
+  "aa": {
+   "subject": "react-floor",
+   "route": "/",
+   "passes": 10,
+   "valid_passes": 10,
+   "median_us": 28.788514637777553,
+   "median_a_us": 28.67791422471234,
+   "median_b_us": 28.841832400631368,
+   "gap": 0.005693874032108927,
+   "bound": 0.03,
+   "passed": true,
+   "spread": 0.03796059588430226
+  }
+ },
+ {
+  "vm": "r5",
+  "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+  "exit": "0",
+  "rounds": [
+   "r5"
+  ],
+  "scenarios": [
+   "runtime",
+   "runtime-quota",
+   "startup"
+  ],
+  "zone": "us-central1-a",
+  "machine_type": "c4-highcpu-32",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "docker": "29.1.3",
+  "aa": {
+   "subject": "react-floor",
+   "route": "/",
+   "passes": 10,
+   "valid_passes": 10,
+   "median_us": 28.121141495376285,
+   "median_a_us": 28.080071251744474,
+   "median_b_us": 28.131735894641697,
+   "gap": 0.0018372171309517093,
+   "bound": 0.03,
+   "passed": true,
+   "spread": 0.03291571872259695
+  }
+ }
+]

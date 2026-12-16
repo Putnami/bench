@@ -1,0 +1,464 @@
+{
+ "campaign": "2026-12-16-web-bun",
+ "category": "web",
+ "spec_version": 1,
+ "harness_commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+ "machine": {
+  "provider": "gcp",
+  "type": "c4-highcpu-32",
+  "zone": "us-central1-a",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "cmdline": "BOOT_IMAGE=/vmlinuz-7.0.0-1021-gcp root=PARTUUID=8b34a0c9-5b26-4f29-93c0-31c587f1132a ro console=ttyS0,115200 nohz_full=2-5 rcu_nocbs=2-5 irqaffinity=0-1 panic=-1",
+  "docker": "29.1.3",
+  "docker_host": "Ubuntu 24.04.5 LTS, kernel 7.0.0-1021-gcp, 2 CPUs, 67415494656 bytes",
+  "load_generators": {
+   "wrk": "wrk  [epoll] Copyright (C) 2012 Will Glozer",
+   "oha": "oha 1.17.0"
+  },
+  "browser": "159.0.8154.6"
+ },
+ "runtimes": "bun",
+ "anchors": [
+  "react-floor",
+  "putnami-web"
+ ],
+ "aa": null,
+ "vms": [
+  {
+   "vm": "r1",
+   "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+   "exit": "0",
+   "rounds": [
+    "r1"
+   ],
+   "scenarios": [
+    "browser",
+    "cache-behavior",
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup",
+    "timing"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "react-floor",
+    "route": "/",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 26.232149169146506,
+    "median_a_us": 26.227756645522764,
+    "median_b_us": 26.254819245500812,
+    "gap": 0.0010316577495632245,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.018523952837094237
+   }
+  },
+  {
+   "vm": "r2",
+   "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+   "exit": "0",
+   "rounds": [
+    "r2"
+   ],
+   "scenarios": [
+    "browser",
+    "cache-behavior",
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup",
+    "timing"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "react-floor",
+    "route": "/",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 26.313680778362333,
+    "median_a_us": 26.32087917002057,
+    "median_b_us": 26.30648238670409,
+    "gap": 0.000547121607111688,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.012839777969984704
+   }
+  },
+  {
+   "vm": "r3",
+   "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+   "exit": "0",
+   "rounds": [
+    "r3"
+   ],
+   "scenarios": [
+    "browser",
+    "cache-behavior",
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup",
+    "timing"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "react-floor",
+    "route": "/",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 28.407637497195967,
+    "median_a_us": 28.400761523898662,
+    "median_b_us": 28.414513470493272,
+    "gap": 0.00048409328639058036,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.034829247351977954
+   }
+  },
+  {
+   "vm": "r4",
+   "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+   "exit": "0",
+   "rounds": [
+    "r4"
+   ],
+   "scenarios": [
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "react-floor",
+    "route": "/",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 28.788514637777553,
+    "median_a_us": 28.67791422471234,
+    "median_b_us": 28.841832400631368,
+    "gap": 0.005693874032108927,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.03796059588430226
+   }
+  },
+  {
+   "vm": "r5",
+   "commit": "5d4f791530544ff363e7e498c8f329ab29a8d97a",
+   "exit": "0",
+   "rounds": [
+    "r5"
+   ],
+   "scenarios": [
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "react-floor",
+    "route": "/",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 28.121141495376285,
+    "median_a_us": 28.080071251744474,
+    "median_b_us": 28.131735894641697,
+    "gap": 0.0018372171309517093,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.03291571872259695
+   }
+  }
+ ],
+ "parity": {
+  "next-pages-bun-default-cache": true,
+  "tanstack-start-bun-default-cache": true,
+  "putnami-web-minimal-cache": true,
+  "react-router-bun-default-render": true,
+  "tanstack-start-bun-default-render": true,
+  "next-bun-minimal-render": true,
+  "react-floor-default-cache": true,
+  "react-router-bun-default-cache": true,
+  "vike-bun-default-cache": true,
+  "next-cc-bun-default-cache": true,
+  "next-pages-bun-minimal-render": true,
+  "putnami-web-minimal-render": true,
+  "waku-bun-default-cache": true,
+  "next-bun-minimal-cache": true,
+  "vike-bun-default-render": true,
+  "astro-bun-default-render": true,
+  "putnami-web-bare-cache": true,
+  "next-cc-bun-minimal-cache": true,
+  "vike-bun-minimal-render": true,
+  "next-bun-default-cache": true,
+  "putnami-web-default-render": true,
+  "waku-bun-default-render": true,
+  "putnami-web-bare-render": true,
+  "next-pages-bun-default-render": true,
+  "next-pages-bun-minimal-cache": true,
+  "putnami-web-default-cache": true,
+  "next-bun-default-render": true,
+  "react-floor-default-render": true,
+  "astro-bun-default-cache": true,
+  "react-router-bun-minimal-cache": true,
+  "vike-bun-minimal-cache": true,
+  "react-router-bun-minimal-render": true
+ },
+ "rates": {
+  "render:/": 502,
+  "render:/table/1000": 24,
+  "cache:/static": 25
+ },
+ "subjects": {
+  "react-router-bun-render-minimal": {
+   "versions": {
+    "react-router": "8.5.4",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:996985e1681a75dd683432a4c64f5ba2b947674d6fb5c6d4940e527ced93821a",
+   "image_size_bytes": 65482387
+  },
+  "astro-bun-cache": {
+   "versions": {
+    "astro": "7.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:ad46b8cd0f1276efa46fa5519f59bb2c6b35acd1aafc03ab3e18e311b549240c",
+   "image_size_bytes": 110180264
+  },
+  "vike-bun-render": {
+   "versions": {
+    "vike": "0.5.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:df657b717722a4537dcba8cb35a51d646e4d4b4aaecf5c47950af99d365de1af",
+   "image_size_bytes": 83517575
+  },
+  "next-bun-cache-minimal": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:af04bebe08a680dc5f72fecc57063850c57205513ba7400f7b6be5eb5d690cdc",
+   "image_size_bytes": 68852372
+  },
+  "tanstack-start-bun-render": {
+   "versions": {
+    "@tanstack/react-start": "1.170.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:34776552173e7b4630b5b44dece5b9c34260f7fcde76a09d351dbdba65ac9ec3",
+   "image_size_bytes": 57675775
+  },
+  "vike-bun-cache": {
+   "versions": {
+    "vike": "0.5.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:170d1e831cb401775c532864a6f378a10f93bcdb373e7a6addd59b5c0d39bd03",
+   "image_size_bytes": 83544129
+  },
+  "next-pages-bun-cache": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:7a9028b6656b2b7f1b94d7c4bb9306d5342636d58e810e1c073a15fc839277a1",
+   "image_size_bytes": 77462913
+  },
+  "tanstack-start-bun-cache": {
+   "versions": {
+    "@tanstack/react-start": "1.170.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:576648d9db9ffa0b9314a72f156f137c7317f58eaa0b4dedbb046ffcfa069a26",
+   "image_size_bytes": 57700003
+  },
+  "next-bun-render": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:02dd93a6b8b3a01d41fae30ad6e80ec8ca949824409f1587f25477f833c10e57",
+   "image_size_bytes": 68533949
+  },
+  "next-bun-cache": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:5ada6fa03fcf95e5c558ed135996124c9a220844de184b4b6cb1a107ed5ee811",
+   "image_size_bytes": 68852529
+  },
+  "putnami-web-cache": {
+   "versions": {
+    "@putnami/web": "0.7.0",
+    "putnami": "0.7.0",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:d48c53ea40e0de20523be44ca551568f32b5f637f4b02677b2d46bf625801d78",
+   "image_size_bytes": 64772613
+  },
+  "waku-bun-cache": {
+   "versions": {
+    "waku": "1.0.0-rc.6",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:96235ea7890523177f489dab6f3c8274f8b7968e2758dddb1adbd59efbdb2c3c",
+   "image_size_bytes": 57704917
+  },
+  "next-cc-bun-cache": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:22321dd19b683e2dedccdc197bffc0246cf7bb008c57b0f7f2ee259f429c62f0",
+   "image_size_bytes": 68885682
+  },
+  "next-pages-bun-render": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:46ab9324de02bfec17e909b961179aac74cdf7fb1a99beae688bcb0c906610e1",
+   "image_size_bytes": 77361529
+  },
+  "react-floor-cache": {
+   "versions": {
+    "react": "19.3.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:db78c69d19c3cd941200f5759aa2a56b3667cfa0528228e9678b94005ca0e938",
+   "image_size_bytes": 58864057
+  },
+  "react-router-bun-render": {
+   "versions": {
+    "react-router": "8.5.4",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:c95bd240387d7c09ec64e03de1c81f4781c07cc8254baedeca380512aae7761b",
+   "image_size_bytes": 65481345
+  },
+  "astro-bun-render": {
+   "versions": {
+    "astro": "7.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:c60d4a953a5b999b2de377065cc2448e628e978d3ed55017e70e494f2defa359",
+   "image_size_bytes": 110162579
+  },
+  "react-router-bun-cache-minimal": {
+   "versions": {
+    "react-router": "8.5.4",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:740f2a73a31f0a5f3e4d68e3c226342787b5660bbb9fb6c777b1206dc63e83c0",
+   "image_size_bytes": 65483553
+  },
+  "next-pages-bun-cache-minimal": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:c1c52f105be0ff0f8920390d1c447901400c63b1a63041076395233df1e560d8",
+   "image_size_bytes": 77462937
+  },
+  "next-pages-bun-render-minimal": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:77a6da4e9f1cc7746472da0d21c604a5f5ebd912f4cce91daff438e52bd117c2",
+   "image_size_bytes": 77361557
+  },
+  "putnami-web-render": {
+   "versions": {
+    "@putnami/web": "0.7.0",
+    "putnami": "0.7.0",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:7d2a6f7b4ef0cf212682b786ee8baffb095192687b0c69cf2e84a8f7ba56360c",
+   "image_size_bytes": 64723026
+  },
+  "react-floor-render": {
+   "versions": {
+    "react": "19.3.1",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:38e1960482703a9ffbbbc5a8b4d2ccc6c21ee0e1f3700399e8d2a431750f9ef0",
+   "image_size_bytes": 58863462
+  },
+  "waku-bun-render": {
+   "versions": {
+    "waku": "1.0.0-rc.6",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:7bb9c9f64f4ff02acd988b4fd0da491bf3e4d7d61a3256ea6911894f96076e7d",
+   "image_size_bytes": 57626182
+  },
+  "next-bun-render-minimal": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:363ab0342e4e8572019a747ae5f3649db8e8bdf6e09114b3bd0cb70f942b7691",
+   "image_size_bytes": 68533966
+  },
+  "react-router-bun-cache": {
+   "versions": {
+    "react-router": "8.5.4",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:379b54b0e5e5f64cb6d686844339519f183b60fc74e1adbd61cc66fcd22db232",
+   "image_size_bytes": 65482511
+  },
+  "next-cc-bun-cache-minimal": {
+   "versions": {
+    "next": "16.5.2",
+    "runtime": "bun 1.4.5"
+   },
+   "image": "sha256:1fdbe1a28f0768d3e3b6be1d4b052ce435c3c99ec96047a06693e7cc9fc88d6c",
+   "image_size_bytes": 68885519
+  }
+ },
+ "harness": {
+  "cores": {
+   "service": "2",
+   "service_all": "2-5",
+   "generator": "6-9",
+   "probes": "14-15"
+  },
+  "load": {
+   "wrk_threads": 4,
+   "wrk_connections": 64,
+   "wrk_timeout_s": 30,
+   "warmup_s": 5,
+   "measure_s": 20,
+   "rate_s": 20,
+   "generator_max": 0.8
+  }
+ }
+}

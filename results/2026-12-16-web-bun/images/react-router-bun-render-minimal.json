@@ -1,0 +1,12 @@
+{
+ "subject": "react-router-bun",
+ "part": "render",
+ "profile": "minimal",
+ "image": "sha256:996985e1681a75dd683432a4c64f5ba2b947674d6fb5c6d4940e527ced93821a",
+ "size_bytes": 65482387,
+ "build_seconds": 1,
+ "versions": {
+  "react-router": "8.5.4",
+  "runtime": "bun 1.4.5"
+ }
+}

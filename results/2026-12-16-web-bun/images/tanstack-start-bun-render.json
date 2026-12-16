@@ -1,0 +1,12 @@
+{
+ "subject": "tanstack-start-bun",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:34776552173e7b4630b5b44dece5b9c34260f7fcde76a09d351dbdba65ac9ec3",
+ "size_bytes": 57675775,
+ "build_seconds": 6,
+ "versions": {
+  "@tanstack/react-start": "1.170.1",
+  "runtime": "bun 1.4.5"
+ }
+}

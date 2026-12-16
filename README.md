@@ -2,10 +2,11 @@
 
 Reproducible benchmarks of Putnami against other frameworks and tools. Every number comes with its method, its machine, the code of every subject and its raw data, so anyone can run it again and check it.
 
-> **Results of `web`**, in two campaigns that never share a table:
+> **Results of `web`**, in campaigns that never share a table:
 >
-> - [2026-12-07-web-reference](results/2026-12-07-web-reference/README.md): each framework on the runtime its documentation presents first.
-> - [2026-12-07-web-bun](results/2026-12-07-web-bun/README.md): every framework on one shared runtime, Bun.
+> - [2026-12-16-web-reference](results/2026-12-16-web-reference/README.md): `@putnami/web` 0.7.0, each framework on the runtime its documentation presents first.
+> - [2026-12-16-web-bun](results/2026-12-16-web-bun/README.md): `@putnami/web` 0.7.0, every framework on one shared runtime, Bun.
+> - On `@putnami/web` 0.6.2: [2026-12-07-web-reference](results/2026-12-07-web-reference/README.md) and [2026-12-07-web-bun](results/2026-12-07-web-bun/README.md).
 
 ## Categories
 
