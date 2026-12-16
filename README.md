@@ -14,11 +14,12 @@ Benchmarks are organized by kind of application. Each category has one workload,
 
 | Category | Workload | Subjects | Spec |
 |---|---|---|---|
+| `api` | An HTTP API over PostgreSQL: a health route, CRUD on tasks, and a CPU-bound validation route | Putnami (TypeScript), Elysia, Hono, NestJS, Express, Fastify. Floor: `Bun.serve` with no framework | [api/SPEC.md](api/SPEC.md) |
 | `web` | Server-rendered React 19 pages, rendered at each request, then served from each framework's own cache | `@putnami/web`, Next.js (App Router and Pages Router), React Router, TanStack Start, Astro, Vike, Waku. Floor: React alone, on Bun and on Node.js | [web/SPEC.md](web/SPEC.md) |
 
-More categories, such as HTTP APIs and monorepo tooling, join this repository once their own campaigns are ready.
+More categories, such as monorepo tooling, join this repository once their own campaigns are ready.
 
-The KPIs ([KPIS.md](KPIS.md)) cover runtime cost, start-up and footprint, the client (bytes, paint, hydration) and the behavior of each framework's cache.
+The KPIs ([KPIS.md](KPIS.md)) cover runtime cost, start-up and footprint, the features each profile has, checked from outside (`api`), the client (bytes, paint, hydration) and the behavior of each framework's cache (`web`).
 
 ## Principles
 
@@ -26,8 +27,8 @@ The full method is [METHOD.md](METHOD.md). In short:
 
 - **Fixed CPUs, CPU time per request.** Services run on dedicated, pinned cores of one reference machine. The headline measure is CPU time per request at one CPU, not requests per second on a machine of unknown size.
 - **Runtimes.** A campaign runs each framework on the runtime its documentation presents first, with a floor subject on each runtime, or every framework on one shared runtime it names.
-- **Profiles.** `default` is what the framework's starter and documentation produce. `minimal` turns off, through documented options only, the work a framework does on each request beyond the page (`ETag`, compression, a request log, security headers), so every subject does the same work. A comparison always pairs profiles with the same features; the method defines more profiles for categories that set a level of protection.
-- **Behavior is measured, not declared.** Black-box probes record each page's headers, compression and log lines, and check each framework's cache: caching headers, `304`, isolation between users, CSP on a cache hit, freshness after a revalidation.
+- **Profiles.** `default` is what the framework's starter and documentation produce. `minimal` turns off, through documented options only, the work a framework does on each request beyond the page (`ETag`, compression, a request log, security headers), so every subject does the same work. `bare` turns more of a framework's own work off: in `api`, its async request context too, to compare its floor with a stack that has none. Putnami's ladder adds one layer of operability per profile (protections, a request log, telemetry), to show what each layer costs. The bench writes no feature into a subject. A comparison always pairs profiles with the same features: each subject at its floor, or two rungs of the ladder.
+- **Behavior is measured, not declared.** Black-box probes check every API for the same behaviors (body limits, security headers, origin checks, deadlines, validation errors, request ids, request logs, telemetry), record each page's headers, compression and log lines, and check each framework's cache: caching headers, `304`, isolation between users, CSP on a cache hit, freshness after a revalidation.
 - **Released versions only**, for every subject, Putnami included.
 - **No composite score.** Each KPI stands on its own; weighting them is a choice this repository does not make.
 - **Everything is published**: subjects, harness, machine definition and raw data, including where Putnami loses.

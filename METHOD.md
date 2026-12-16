@@ -21,18 +21,18 @@ A result is one KPI ([KPIS.md](KPIS.md)) of one subject, in one profile and one 
 | Profile | What it is |
 |---|---|
 | `default` | What the framework's official starter and documentation produce, unchanged: the subject as shipped. It is measured and reported, but never compared head to head with a subject that does less work on each request. |
-| `matched` | The subject brought to the category's reference level of protection (its `SPEC.md`), with the framework's official plugins or documented options only, never with code written for this bench. Any other work on each request (a request log, telemetry, a request id, content negotiation) is off, through documented options. |
-| `minimal` | For a subject that does work on each request beyond the page by default (protections, a request log, compression, an `ETag`), the same subject with the work its category's `SPEC.md` leaves out of the floor pair turned off, through documented options only. Everything else stays as the framework ships it. It is the subject's side of the floor pair. |
-| `bare` | For a subject with a `minimal`, the same subject with more of its own work off, through documented options only, to price that work. A diagnostic: measured and reported, never compared head to head. The category's `SPEC.md` says what it turns off. |
-| `by-hand` | For a subject whose framework has no plugin or option for the reference level of protection, the subject with those protections written for this bench. It prices what a team writes itself, and pairs with the `matched` profile of a subject that has the same features. |
+| `minimal` | For a subject that does work on each request beyond the page by default (protections, a request log, compression, an `ETag`), the same subject with the work its category's `SPEC.md` leaves out of the floor pair turned off, through documented options only. Everything else stays as the framework ships it. It is the subject's side of the floor pair. In `api`, it is the floor of a stack that keeps an async request context or has its own request objects. |
+| `bare` | For a subject with a `minimal`, the same subject with more of its own work off, through documented options only. The category's `SPEC.md` says what it turns off, and whether `bare` is a floor or a diagnostic. In `api`, it turns the async request context off too, and is the floor of a stack with no async request context, such as Bun, Elysia and Hono. In `web`, it prices the framework's own work: a diagnostic, measured and reported, never compared head to head. |
+| Ladder rungs | Putnami's profiles between its floor and its `default`, and beyond it: each rung adds one layer of operability (protections, a request log, telemetry) to the rung below, through documented options only. The difference between two rungs is the cost of one layer. The category's `SPEC.md` lists the rungs and their options. |
 
-- **A comparison pairs profiles with the same features.** Both sides do the same work on each request, and nothing more: the same protections, and no request log, telemetry, request id or content negotiation on one side only. Two pairs make a comparison:
-  - **Reference pair:** `matched` or `by-hand` on both sides, at the level of protection of the category's `SPEC.md`.
-  - **Floor pair:** `minimal` against a subject that does none of that work by default (its `default`, or its own `minimal`).
+- **No feature is written for the bench.** Every profile uses only what its framework ships and documents. A feature written by hand, or a plugin set up by the bench, can cost a framework more than its users pay, so the bench prices a feature only where the framework ships it: on Putnami's ladder.
+- **A comparison pairs profiles with the same features.** Both sides do the same work on each request, and nothing more: no protection, request log, telemetry, request id or content negotiation on one side only. Two tables make a comparison:
+  - **Floor pair:** each subject at its floor (`minimal`, or `bare` where the category's `SPEC.md` makes it a floor) against a subject that does none of that work by default (its `default`, or its own `minimal`).
+  - **Ladder:** Putnami's rungs, each against the rung below. It answers what making a service operable costs, per request and per layer.
 
   Each category's `SPEC.md` lists its pairs, and any work one side of a pair does that the other does not.
 
-- **Features are measured, not declared.** Black-box probes (the `features` KPIs) run on every subject and profile, and report each behavior as present by default, present in `matched`, or absent. `by-hand` is probed too, to check its protections, but does not count in these KPIs.
+- **Features are measured, not declared.** Black-box probes (the `features` KPIs) run on every subject and profile, and report each behavior as present or absent in that profile.
 
 ## 3. The reference machine
 
@@ -51,10 +51,10 @@ Core layout:
 | 0-1 | System, Docker daemon, interrupts, harness |
 | 2-5 | The service under test: core 2 at 1 CPU, 2-3 at 2 CPUs, 2-5 at 4 CPUs. No timer tick, RCU callback, interrupt or system service runs there (`nohz_full`, `rcu_nocbs`, `irqaffinity`, systemd `CPUAffinity`); the scheduler still balances the service's threads across its cores |
 | 6-9 | Load generator |
-| 10-13 | Idle |
+| 10-13 | PostgreSQL (`api`); idle otherwise |
 | 14-15 | Probes and browser (feature checks, page loads) |
 
-**A/A test.** Before each campaign, the anchor `react-floor` of `web` (profile `default`) serves the page `/` of part A at saturation 10 times, each time on a fresh container, labelled A and B in turn. A result is the median of its rounds, so the test compares two medians, as the campaign compares two subjects. The campaign proceeds only if the gap between the median CPU time per request of the A passes and of the B passes, `|median(A) - median(B)| / median`, is at most 3 %. Otherwise the machine is replaced (a new VM, or a bare-metal C4) and the test runs again. The spread of the passes, `(max - min) / median`, is reported with the gap: it shows the noise of one pass, which a median absorbs.
+**A/A test.** Before each campaign, an anchor of the category, profile `default`, serves one route at saturation 10 times: `react-floor` the page `/` of part A in `web`, `bun` the route `get` in `api`. Each pass runs on a fresh container, labelled A and B in turn. A result is the median of its rounds, so the test compares two medians, as the campaign compares two subjects. The campaign proceeds only if the gap between the median CPU time per request of the A passes and of the B passes, `|median(A) - median(B)| / median`, is at most 3 %. Otherwise the machine is replaced (a new VM, or a bare-metal C4) and the test runs again. The spread of the passes, `(max - min) / median`, is reported with the gap: it shows the noise of one pass, which a median absorbs.
 
 **Machines that never produce reference numbers:** laptops (heterogeneous cores, Docker inside a VM, thermal limits) and shared cloud containers (CPU model and neighbors unknown). They serve to develop the harness and to compare two variants run interleaved in the same session.
 
@@ -65,13 +65,13 @@ Core layout:
 - **Load at a fixed rate** (open loop): oha with latency correction, 20 s per route, at the campaign's fixed rate for that route (section 5). At the end of the window, oha waits for the requests in flight. oha keeps no body: one answer after the window is checked for its shape, and the window's answers must average its size within 2 %. Latency is quoted only from fixed-rate runs: a closed loop hides queueing.
 - **No compression** unless a scenario asks for it.
 - **CPU time per request.** The service container's cgroup `cpu.stat` `usage_usec`, read before and after the measured window, divided by the answers with the expected status in that window.
-- **Validity.** Every answer is checked: its status, and the shape of its body on a sample. One unexpected answer, one socket error, or a load generator above 80 % of its cores invalidates the pass. Each pass records the host load (`uptime`) and the CPU used by the load generator.
+- **Validity.** Every answer is checked: its status, and the shape of its body on a sample. One unexpected answer, one socket error, or a load generator above 80 % of its cores invalidates the pass. Each pass records the host load (`uptime`) and the CPU used by the load generator, and by PostgreSQL in `api`.
 - **Rounds.** Each scenario has its number of rounds, set by its category's `SPEC.md`: five for the load at saturation, which gives the headline KPI; fewer for the scenarios whose results vary less; one for a check whose answer is a fact, such as a header, a `304` or an answer for the wrong user. Within a round every subject runs once; the order rotates by one each round. Each result is the median of its rounds, reported with its minimum and maximum.
 
 ## 5. Campaigns and partial updates
 
-- **A campaign** is the set of results measured under one definition: machine type and CPU model, system image and kernel, Docker, load generators, harness commit, spec version and runtimes (first, or one shared runtime: section 2). The manifest records each. If any of them changes, a new campaign starts; results of two campaigns never share a table.
-- **Anchors.** Each category has anchor subjects that run in every round of a campaign: `react-floor` and `putnami-web` for `web`.
+- **A campaign** is the set of results measured under one definition: machine type and CPU model, system image and kernel, Docker, PostgreSQL (`api`), load generators, harness commit, spec version and runtimes (first, or one shared runtime: section 2). The manifest records each. If any of them changes, a new campaign starts; results of two campaigns never share a table.
+- **Anchors.** Each category has anchor subjects that run in every round of a campaign: `react-floor` and `putnami-web` for `web`, `bun` and `putnami-ts` for `api`.
 - **A campaign on several VMs.** A campaign may run its rounds in parallel, one or more rounds on each VM. Every VM has the campaign's definition (above), runs the A/A test and passes it. Every VM runs its fixed-rate passes at the same rates.
 - **Fixed rates.** The category's `SPEC.md` sets the rule that gives a fixed rate, not its value. A campaign computes its rates once, before its rounds, on one VM of the reference machine, from a `runtime` round of every subject, by that rule. The campaign publishes them with its results (`rates.json`), and its manifest records them. Two campaigns may run at different rates, so their latencies are not compared. A partial update runs at the rates of its campaign. The manifest records each VM and its A/A test.
 - **A partial update** measures, inside an existing campaign, a new version of a subject, a corrected subject, a new subject, or a new scenario. It runs the subject and the anchors, interleaved, for the rounds of each scenario. It is accepted if every anchor's medians are within 3 % of the campaign's; otherwise a full campaign runs. A result is never rescaled to fit a campaign.
@@ -82,7 +82,7 @@ Core layout:
 These rules hold for every article or page that quotes this repository.
 
 1. Every claim names its KPI, scenario, profile and campaign, and links to the results. A claim that compares subjects on two runtimes names both, and gives the runtime's share that the floor subjects measure (section 2). A claim from a campaign on one shared runtime names that runtime.
-2. A performance headline compares profiles with the same features (section 2): the reference pair, or the floor pair. `default` is quoted as shipped, never head to head with a subject that does less work.
+2. A performance headline compares profiles with the same features (section 2): the floor pair, or two rungs of the ladder. `default` is quoted as shipped, never head to head with a subject that does less work.
 3. Choosing the topic is fine; choosing within it is not. An article on caching may leave part A out; an article on server rendering shows every subject of the `web` category.
 4. Every article says where Putnami loses and why, with a link to the work that addresses it.
 5. **Every framework and tool measured is notified, and its maintainers' advice improves its subject.** When a category's first campaign is published, at the latest, an issue opens on the repository of each framework or tool it measures, or a discussion where its contributing guide asks for one. It links the subject, the category's `SPEC.md`, this method and the results, asks whether the subject is written and tuned the way its documentation recommends, and welcomes any correction or optimization. No deadline closes the review: a recommendation is welcome at any time. It is applied within the rules of the profile it concerns (section 2); one that no profile admits is recorded in the subject's README, with the reason. The subject's README links the issue, and names its reviewer once a maintainer has reviewed it.
