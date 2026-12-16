@@ -38,7 +38,7 @@ Output goes to `$BENCH_OUT` (default `out/local`): `results.csv`, `summary.md`, 
 | `parity.sh [subjects]` | The spec's parity check of every part and profile. A subject that fails is not measured. It also records each page's headers and security headers, its compression, the status of `HEAD /` and `OPTIONS /`, and the log lines per request (report only) |
 | `runtime.sh <subject> <profile> <part> <pinned\|quota> <round>` | One runtime pass: each page, warm-up then measure, with wrk |
 | `fixedrate.sh <subject> <profile> <part> <round>` | One fixed-rate pass: each page of `rates.json` at its rate, with oha |
-| `rates.json` | The fixed rates of [web/SPEC.md](../SPEC.md), "Scenarios": `{"<part>:<path>": requests per second}` |
+| `rates.json`, `rates-bun.json` | The fixed rates of [web/SPEC.md](../SPEC.md), "Scenarios": `{"<part>:<path>": requests per second}`. `rates.json` for a campaign on first runtimes, the default; `rates-bun.json` for a campaign on Bun, passed with `--rates` |
 | `rates.py <out>` | Computes rates from a campaign's runtime passes: for each page, half the slowest subject's median `peak_rps` (runtime, pinned). Its output is what `rates.json` gets when the spec changes its rates |
 | `timing.sh <subject> <profile> <part> <round>` | Unloaded timing: 20 requests to warm up, then 50, one client |
 | `browser.sh <subject> <profile> <round>` | Part C in Chromium |
