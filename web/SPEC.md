@@ -147,7 +147,7 @@ Each scenario runs the compared profile of every subject (Pairs). The other prof
 |---|---|---|---|
 | `runtime` | Part A pages at saturation, service pinned to 1 CPU; part B pages as cache hits, the user pages under 1,000 users in turn. Every page for the compared profile, the representative pages for the other profiles | 5 | `cpu_per_request`, `peak_rps`, `memory_under_load` |
 | `runtime-quota` | The same with `--cpus=1` over the four service cores: the anchors (react-floor, putnami-web), part A `/` and `/table/1000` | 5 | the same |
-| `fixed-rate` | Part A `/` and `/table/1000`, part B `/static`, each at the fixed rate of `web/harness/rates.json`: half the lowest `peak_rps` of the subjects on that page, on the reference machine. A partial update runs at the same rates | 3 | `latency_p50`, `latency_p99` |
+| `fixed-rate` | Part A `/` and `/table/1000`, part B `/static`, each at the campaign's fixed rate: half the lowest `peak_rps` of the subjects on that page, computed once per campaign on the reference machine and published with its results (`rates.json`; [METHOD.md](../METHOD.md), section 5). A partial update runs at the rates of its campaign | 3 | `latency_p50`, `latency_p99` |
 | `timing` | Unloaded, one client, every page | 3 | `ttfb`, `first_content`, `last_byte` |
 | `browser` | Part C | 3 | client KPIs |
 | `cache-behavior` | Caching headers and `304` of each page; isolation (50 users, 500 requests, 16 at a time, no answer carries another user's page); CSP on a cache hit; ISR freshness (`/isr` polled every 50 ms for 21 s); publication (above); hydration from the cache. Once for the profiles other than the compared one | 3 | `cache_headers`, `conditional_get`, `user_isolation`, `csp_from_cache`, freshness times, `publish_*` |
