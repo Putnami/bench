@@ -1,5 +1,5 @@
 {
- "harness_commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+ "harness_commit": "b8bccb96ec41e09c50435ba936bb5ccd11102e87",
  "zone": "us-central1-a",
  "machine_type": "c4-highcpu-32",
  "system_image": "ubuntu-2404-noble-amd64-v20261210",

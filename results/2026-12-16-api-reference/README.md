@@ -179,7 +179,7 @@ putnami-ts `logged` and `default` write no log line for a request that succeeds:
 
 ## Deviations from the method
 
-1. **The campaign's harness differs from the `api/` of commit `a95b769`.** The method names the harness by its commit (section 5). The harness that ran is not in this repository, so the result files name `a95b769`, whose `api/` differs from it as follows:
+1. **The campaign's harness differs from the `api/` of commit `a95b769`.** The method names the harness by its commit (section 5). The harness that ran is not in this repository. The result files name its commit, `b8bccb96ec41e09c50435ba936bb5ccd11102e87`. The `api/` of `a95b769` differs from it as follows:
 
    | Difference | Effect on the results |
    |---|---|
@@ -190,7 +190,7 @@ putnami-ts `logged` and `default` write no log line for a request that succeeds:
 
    **Replay proof.** `api/harness/results.py` of the harness that ran and that of `a95b769` read the same raw output of this campaign. The two output directories are the same: `diff -r` prints nothing.
 
-2. **The harness commit in the result files.** 13 files that hold no measure name the commit of the harness: `manifest.json`, `machine.json`, `vms.json`, and `vms/<vm>/commit.txt` and `vms/<vm>/machine.json` of each VM. They name `a95b7698cf07c2e3609edcbfc7d44e05192aeeb4`. This is the only change to the raw output.
+2. **The harness commit in the result files.** 13 files that hold no measure name the commit of the harness that ran, `b8bccb96ec41e09c50435ba936bb5ccd11102e87`: `manifest.json`, `machine.json`, `vms.json`, and `vms/<vm>/commit.txt` and `vms/<vm>/machine.json` of each VM. That commit is not in this repository. The raw output is published as the VMs wrote it, with no change.
 3. **The campaign's id.** The result files name the campaign `2026-12-16-api-0.7-reference`. Its directory is `2026-12-16-api-reference`, the name the results README sets for a reference campaign.
 4. **The machine scripts.** The VMs boot the image `ubuntu-2404-noble-amd64-v20261210` by name, and install Docker 29.1.3 from pinned and held package versions. `machines/` of `a95b769` takes the newest image of the family and the newest Docker packages. `machine.json` and `vms/<vm>/machine.json` record the image and the Docker packages that ran; `manifest.json` records the kernel and Docker. The kernel is 7.0.0-1021-gcp on all 5 VMs.
 5. **Round 4 ran after the others.** The zone refused the first creation of VM `r4` because it had no C4 capacity. `r4` then ran round 4 alone, from the same commit and with the same command. Its first pass starts at 12:09 UTC. `merge.py`, then `results.py`, then ran on the 5 outputs, as `reference.sh` runs them.
