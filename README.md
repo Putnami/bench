@@ -8,6 +8,10 @@ Reproducible benchmarks of Putnami against other frameworks and tools. Every num
 > - [2026-12-16-web-bun](results/2026-12-16-web-bun/README.md): `@putnami/web` 0.7.0, every framework on one shared runtime, Bun.
 > - On `@putnami/web` 0.6.2: [2026-12-07-web-reference](results/2026-12-07-web-reference/README.md) and [2026-12-07-web-bun](results/2026-12-07-web-bun/README.md).
 
+> **Results of `api`:**
+>
+> - [2026-12-16-api-reference](results/2026-12-16-api-reference/README.md): Putnami 0.7.0 and its ladder, against plain Bun, Elysia and Hono on Bun, and NestJS, Express and Fastify on Node.js.
+
 ## Categories
 
 Benchmarks are organized by kind of application. Each category has one workload, written in its `SPEC.md`, and every subject implements that workload.

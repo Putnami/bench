@@ -1,0 +1,158 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"7a4fafed-7260-428e-95f2-831e36b46eaa\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:22:05.144Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "160"
+  },
+  "body": "{\"statusCode\":400,\"code\":\"FST_ERR_CTP_INVALID_JSON_BODY\",\"error\":\"Bad Request\",\"message\":\"Body is not valid JSON but content-type is set to 'application/json'\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "129"
+  },
+  "body": "{\"statusCode\":400,\"code\":\"FST_ERR_VALIDATION\",\"error\":\"Bad Request\",\"message\":\"body/title must NOT have fewer than 1 characters\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 413,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "120"
+  },
+  "body": "{\"statusCode\":413,\"code\":\"FST_ERR_CTP_BODY_TOO_LARGE\",\"error\":\"Payload Too Large\",\"message\":\"Request body is too large\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"a284af8b-24ae-4ab1-a39a-900ab8b45209\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:22:05.148Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"599002a7-bda7-4d7b-b4fa-6ed2e7d62301\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:22:05.150Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"9beb6257-7668-483d-b0eb-077e2602ed82\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:22:05.151Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"ea2b1a3a-53d9-442b-b8a2-f85d79f305cc\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T12:22:05.139Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "26"
+  },
+  "body": "{\"error\":\"task not found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "191"
+  },
+  "body": "{\"statusCode\":400,\"code\":\"FST_ERR_VALIDATION\",\"error\":\"Bad Request\",\"message\":\"params/id must match pattern \\\"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$\\\"\"}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "111"
+  },
+  "body": "{\"statusCode\":400,\"code\":\"FST_ERR_VALIDATION\",\"error\":\"Bad Request\",\"message\":\"querystring/limit must be >= 1\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 40.0,
+  "bytes_sent": 8
+ }
+]

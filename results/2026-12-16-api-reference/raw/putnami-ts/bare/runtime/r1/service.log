@@ -1,0 +1,5 @@
+{"severity":"INFO","message":"migration applied","timestamp":"2026-12-16T10:50:22.148Z","logger":"database.migration","migration":{"name":"tasks/20261201000000-create-tasks","datasource":"default","durationMs":5,"outcome":"success"}}
+{"severity":"INFO","message":"migrations applied","timestamp":"2026-12-16T10:50:22.148Z","logger":"database.migration","migration":{"count":1,"datasources":1}}
+{"severity":"WARNING","message":"⚠️  security middleware disabled (secure: false) — origin guard, security headers, and auto HEAD/OPTIONS are off","timestamp":"2026-12-16T10:50:22.149Z","logger":"putnami"}
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-16T10:50:22.152Z","logger":"putnami","durationMs":4,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":4}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-16T10:50:22.154Z","logger":"putnami","durationMs":28,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":28}}

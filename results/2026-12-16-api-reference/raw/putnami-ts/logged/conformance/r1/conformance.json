@@ -1,0 +1,360 @@
+{
+ "suites": [
+  "base",
+  "titles"
+ ],
+ "checks": [
+  {
+   "name": "GET /health",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /health body",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks answers a task, done false",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks with done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks with done answers done true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 200 characters",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 201 characters",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks empty title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks no title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title not a string",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks done not a boolean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks bad JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks body not an object",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{id}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{id} answers the created task",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{unknown id}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{bad uuid}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks 21 times",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks answers {items:[...]}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks default limit 20",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks newest first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks items are tasks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=5 answers the 5 newest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=100 answers up to 100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=101",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=abc",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks?limit=2.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH done keeps the title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH title keeps done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{id} after PATCH",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH is stored",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} empty title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} done not a boolean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} bad JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{unknown id}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{bad uuid}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "DELETE /tasks/{id}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "DELETE /tasks/{id} again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /tasks/{deleted id}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "DELETE /tasks/{bad uuid}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check 1,000 items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check answers the expected rejections",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check no items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check no items answers 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check body without items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check bad JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GET /nope",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks 3 markers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 200 astral code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 200 astral code points is answered as sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 201 astral code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 200 with variation selectors code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 200 with variation selectors code points is answered as sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 201 with variation selectors code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 1 astral code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks title of 1 astral code points is answered as sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check titles counted in code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "POST /tasks/check rejects the titles over 200 code points only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} title of 201 astral code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH /tasks/{id} title of 200 astral code points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PATCH title of 200 astral code points is stored",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "markers": [
+  "ef16dfb8-f25e-4ffb-ab85-a6aed0caa3df",
+  "52687ff8-5656-4b9c-bd2e-f4948de24088",
+  "b35f5420-da2a-4b1f-854f-124185caf3a1"
+ ],
+ "passed": 69,
+ "failed": 0
+}

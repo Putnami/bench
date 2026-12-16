@@ -1,0 +1,158 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"2b846d0f-83aa-4c48-9821-7b65ebb55010\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:50:26.758Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "42"
+  },
+  "body": "{\"error\":\"Malformed JSON in request body\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "24"
+  },
+  "body": "{\"error\":\"invalid body\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "24"
+  },
+  "body": "{\"error\":\"invalid body\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"eb5f385b-39e0-4911-870d-3332a396964a\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:50:26.764Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"b86bdd09-d7bd-4e43-95fd-62049f623412\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:50:26.764Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"0f6246e4-5848-46fc-87f7-42ef435df4c9\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:50:26.765Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"b8c45281-e871-4ef6-94f2-7c64e68a9149\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T11:50:26.755Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "26"
+  },
+  "body": "{\"error\":\"task not found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "22"
+  },
+  "body": "{\"error\":\"invalid id\"}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "25"
+  },
+  "body": "{\"error\":\"invalid query\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "0"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 9.3,
+  "bytes_sent": 1
+ }
+]

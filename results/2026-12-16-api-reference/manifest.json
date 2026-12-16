@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-16",
+ "bench": "api",
+ "campaign": "2026-12-16-api-0.7-reference",
+ "category": "api",
+ "spec_version": 1,
+ "harness_commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+ "machine": {
+  "provider": "gcp",
+  "type": "c4-highcpu-32",
+  "threads_per_core": 1,
+  "turbo_mode": "ALL_CORE_MAX",
+  "zone": "us-central1-a",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+  "kernel": "7.0.0-1021-gcp",
+  "cmdline": "BOOT_IMAGE=/vmlinuz-7.0.0-1021-gcp root=PARTUUID=8b34a0c9-5b26-4f29-93c0-31c587f1132a ro console=ttyS0,115200 nohz_full=2-5 rcu_nocbs=2-5 irqaffinity=0-1 panic=-1",
+  "docker": "29.1.3",
+  "postgres": "postgres@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9",
+  "load_generators": {
+   "wrk": "wrk  [epoll] Copyright (C) 2012 Will Glozer",
+   "oha": "oha 1.17.0"
+  }
+ },
+ "anchors": [
+  "bun",
+  "putnami-ts"
+ ],
+ "aa": null,
+ "vms": [
+  {
+   "vm": "r1",
+   "commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+   "exit": "0",
+   "rounds": [
+    "r1"
+   ],
+   "scenarios": [
+    "conformance",
+    "features",
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "bun",
+    "route": "get",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 18.19461718849458,
+    "median_a_us": 18.20360188062794,
+    "median_b_us": 18.18563249636122,
+    "gap": 0.0009876209035100535,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.0866943331080093
+   }
+  },
+  {
+   "vm": "r2",
+   "commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+   "exit": "0",
+   "rounds": [
+    "r2"
+   ],
+   "scenarios": [
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "bun",
+    "route": "get",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 18.160175568178566,
+    "median_a_us": 18.1474904471708,
+    "median_b_us": 18.17286068918633,
+    "gap": 0.0013970262523224353,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.0663485534488669
+   }
+  },
+  {
+   "vm": "r3",
+   "commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+   "exit": "0",
+   "rounds": [
+    "r3"
+   ],
+   "scenarios": [
+    "fixed-rate",
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "bun",
+    "route": "get",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 18.213157938603413,
+    "median_a_us": 18.18025575632608,
+    "median_b_us": 18.246060120880745,
+    "gap": 0.0036130123494504452,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.09629902857264733
+   }
+  },
+  {
+   "vm": "r4",
+   "commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+   "exit": "0",
+   "rounds": [
+    "r4"
+   ],
+   "scenarios": [
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "bun",
+    "route": "get",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 19.18036341110247,
+    "median_a_us": 19.096535163667138,
+    "median_b_us": 19.2641916585378,
+    "gap": 0.00874104891952232,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.10443899794089773
+   }
+  },
+  {
+   "vm": "r5",
+   "commit": "a95b7698cf07c2e3609edcbfc7d44e05192aeeb4",
+   "exit": "0",
+   "rounds": [
+    "r5"
+   ],
+   "scenarios": [
+    "runtime",
+    "runtime-quota",
+    "startup"
+   ],
+   "zone": "us-central1-a",
+   "machine_type": "c4-highcpu-32",
+   "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+   "kernel": "7.0.0-1021-gcp",
+   "docker": "29.1.3",
+   "aa": {
+    "subject": "bun",
+    "route": "get",
+    "passes": 10,
+    "valid_passes": 10,
+    "median_us": 18.515096598758852,
+    "median_a_us": 18.412424503882658,
+    "median_b_us": 18.60322662730928,
+    "gap": 0.010305218901175585,
+    "bound": 0.03,
+    "passed": true,
+    "spread": 0.09933583905834263
+   }
+  }
+ ],
+ "rates": {
+  "check": 85,
+  "get": 7612,
+  "health": 14787,
+  "list": 3735,
+  "post": 4603
+ },
+ "subjects": {
+  "nestjs": {
+   "versions": {
+    "@nestjs/core": "12.7.0",
+    "node": "26.15.0"
+   },
+   "image": "sha256:4366f65c43dcaa47998f0079e01b3b47cc35289a70de9bf899a0a5bae6cfdd9c",
+   "image_size_bytes": 96434005
+  },
+  "elysia": {
+   "versions": {
+    "elysia": "1.4.32",
+    "bun": "1.4.5"
+   },
+   "image": "sha256:7c119cc2b90103fe042363d4e7006a6700af7a0cde7f6486c8071f0c20c550cc",
+   "image_size_bytes": 104680466
+  },
+  "express": {
+   "versions": {
+    "express": "5.3.0",
+    "pg": "8.23.1",
+    "node": "26.15.0"
+   },
+   "image": "sha256:4f1b55cd9f3be7adcc10a6a4ad9aacd18a0fe23a55078aa0106fc8bf2b65a4bd",
+   "image_size_bytes": 91181446
+  },
+  "bun": {
+   "versions": {
+    "bun": "1.4.5"
+   },
+   "image": "sha256:b0edabe0fbc5c7674675a5bca0c1e21fafadb97440066b07ecbb64a4e755ed56",
+   "image_size_bytes": 58434496
+  },
+  "fastify": {
+   "versions": {
+    "fastify": "5.12.10",
+    "pg": "8.23.1",
+    "node": "26.15.0"
+   },
+   "image": "sha256:d060778cc398ec65258e71e6a48195565de0f4f282a9a3cec6b86100df7ced02",
+   "image_size_bytes": 92298829
+  },
+  "putnami-ts": {
+   "versions": {
+    "@putnami/application": "0.7.0",
+    "putnami": "0.7.0",
+    "bun": "1.4.5"
+   },
+   "image": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd",
+   "image_size_bytes": 64048502,
+   "images": {
+    "bare": "sha256:e8f16d107273cb44a5ab6759e5b0a60b6fc36e32017632ea42b46ff86bbc0ab5",
+    "minimal": "sha256:0a1dade973975a487310acfd2d4d6fcf75ef5b2e26274c8c2399fa74ca3a8cf6",
+    "secure": "sha256:f1559f4830faae8953c9aa9548c0b671a6cbd15e0a3999cfae305d27c87f99c2",
+    "logged": "sha256:778e290de13685c29ce7d7a8ad4cb6fce9bb6b96b25c3d881480c906144780c2",
+    "default": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd",
+    "observed": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd"
+   }
+  },
+  "hono": {
+   "versions": {
+    "hono": "5.0.3",
+    "bun": "1.4.5"
+   },
+   "image": "sha256:03610028b443fe786996498dff532cdf234dc59af64cd931e1092b952ab3465d",
+   "image_size_bytes": 104454087
+  }
+ },
+ "harness": {
+  "cores": {
+   "service": "2",
+   "service_all": "2-5",
+   "generator": "6-9",
+   "postgres": "10-13",
+   "probes": "14-15"
+  },
+  "load": {
+   "wrk_threads": 4,
+   "wrk_connections": 64,
+   "wrk_timeout_s": 30,
+   "warmup_s": 5,
+   "measure_s": 20,
+   "rate_s": 20,
+   "generator_max": 0.8
+  }
+ },
+ "agent": null
+}

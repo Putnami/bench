@@ -1,0 +1,11 @@
+{
+ "subject": "fastify",
+ "image": "sha256:d060778cc398ec65258e71e6a48195565de0f4f282a9a3cec6b86100df7ced02",
+ "size_bytes": 92298829,
+ "build_seconds": 5,
+ "versions": {
+  "fastify": "5.12.10",
+  "pg": "8.23.1",
+  "node": "26.15.0"
+ }
+}

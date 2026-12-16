@@ -1,0 +1,158 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"16caf368-3529-49c3-afa6-d808aa1be10f\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T10:50:11.325Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "35"
+  },
+  "body": "{\"error\":\"body must be valid JSON\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "45"
+  },
+  "body": "{\"error\":\"title must be 1 to 200 characters\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "45"
+  },
+  "body": "{\"error\":\"title must be 1 to 200 characters\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"ccb9cb66-d973-4309-bd06-2b00df010285\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T10:50:11.334Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"9434077c-b313-40ca-8807-ada80b1b102f\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T10:50:11.334Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"13c9f082-2182-4ef6-9aac-79a80e8d5871\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T10:50:11.335Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"06d54edc-acca-423b-b317-cb6386113a24\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T10:50:11.322Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "26"
+  },
+  "body": "{\"error\":\"task not found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "29"
+  },
+  "body": "{\"error\":\"id must be a UUID\"}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "50"
+  },
+  "body": "{\"error\":\"limit must be an integer from 1 to 100\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "15"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "21"
+  },
+  "body": "{\"error\":\"not found\"}"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "21"
+  },
+  "body": "{\"error\":\"not found\"}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "21"
+  },
+  "body": "{\"error\":\"not found\"}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 9.3,
+  "bytes_sent": 1
+ }
+]
