@@ -4,7 +4,7 @@ The reference campaign of `api` ([api/SPEC.md](../../api/SPEC.md), spec version 
 
 No maintainer has reviewed a subject yet. Every subject is open to correction ([METHOD.md](../../METHOD.md), section 6).
 
-The harness that ran is not byte for byte the `api/` of commit `a95b769`: "Deviations from the method" lists each difference, and shows that it gives the same results.
+The harness that ran is not byte for byte the `api/` of commit `8ef8ea5`: "Deviations from the method" lists each difference, and shows that it gives the same results.
 
 ## What ran
 
@@ -15,7 +15,7 @@ The harness that ran is not byte for byte the `api/` of commit `a95b769`: "Devia
 | System | `ubuntu-2404-noble-amd64-v20261210`: kernel 7.0.0-1021-gcp, Docker 29.1.3 |
 | Database | PostgreSQL 17.12, `postgres@sha256:97fb5337…`, on cores 10-13 |
 | Load generators | wrk 4.2.0 from Alpine 3.25.0, oha 1.17.0 |
-| Harness | commit `a95b769` of this repository, with the deviations below |
+| Harness | commit `8ef8ea5` of this repository, with the deviations below |
 | VMs | 5, by `api/harness/reference.sh`: VM `rK` ran round K. `r1` ran every scenario; `r2` and `r3` ran `runtime`, `runtime-quota`, `startup` and `fixed-rate`; `r4` and `r5` ran `runtime`, `runtime-quota` and `startup` |
 | Rounds | 5 for `runtime`, `runtime-quota` and `startup` (4 starts each); 3 for `fixed-rate`; 1 for `features` and `conformance` ([api/SPEC.md](../../api/SPEC.md#scenarios)). A result is the median of its rounds, with their minimum and maximum |
 | Fixed rates | `health` 14,787/s, `get` 7,612/s, `list` 3,735/s, `post` 4,603/s, `check` 85/s (`rates.json`): half the peak rate of the slowest cell, nestjs `default`, on each route. One reference VM set them before the rounds, from one `runtime` round of every cell |
@@ -179,20 +179,20 @@ putnami-ts `logged` and `default` write no log line for a request that succeeds:
 
 ## Deviations from the method
 
-1. **The campaign's harness differs from the `api/` of commit `a95b769`.** The method names the harness by its commit (section 5). The harness that ran is not in this repository. The result files name its commit, `b8bccb96ec41e09c50435ba936bb5ccd11102e87`. The `api/` of `a95b769` differs from it as follows:
+1. **The campaign's harness differs from the `api/` of commit `8ef8ea5`.** The method names the harness by its commit (section 5). The harness that ran is not in this repository. The result files name its commit, `b8bccb96ec41e09c50435ba936bb5ccd11102e87`. The `api/` of `8ef8ea5` differs from it as follows:
 
    | Difference | Effect on the results |
    |---|---|
-   | The harness that ran also holds a separate study: 24 files, and 54 lines of `api/harness/results.py` that read that study's output. `a95b769` does not have them | None. The campaign does not run that study, and its output directory holds none of it |
-   | The harness that ran also holds a script that exports a campaign's rows to a history file outside this repository. `a95b769` does not have it | None. That script runs after the campaign, on its results |
+   | The harness that ran also holds a separate study: 24 files, and 54 lines of `api/harness/results.py` that read that study's output. `8ef8ea5` does not have them | None. The campaign does not run that study, and its output directory holds none of it |
+   | The harness that ran also holds a script that exports a campaign's rows to a history file outside this repository. `8ef8ea5` does not have it | None. That script runs after the campaign, on its results |
    | The conformance checks are at `api/harness/checks/conformance.py`. In the harness that ran, they are in the directory of the study above. The code is the same; the module description differs on 3 lines | None. `api/harness/lib.sh` mounts the same file at the same path in the tools container, `/checks`. In `lib.sh`, the mount source is the only code line that changes |
    | `api/SPEC.md` (5 lines), `api/harness/README.md` (6 lines), and the comments of `build.sh`, `conformance.sh`, `lib.sh` and `tools/features.py` (1 line each) | None. Text and comments only |
 
-   **Replay proof.** `api/harness/results.py` of the harness that ran and that of `a95b769` read the same raw output of this campaign. The two output directories are the same: `diff -r` prints nothing.
+   **Replay proof.** `api/harness/results.py` of the harness that ran and that of `8ef8ea5` read the same raw output of this campaign. The two output directories are the same: `diff -r` prints nothing.
 
 2. **The harness commit in the result files.** 13 files that hold no measure name the commit of the harness that ran, `b8bccb96ec41e09c50435ba936bb5ccd11102e87`: `manifest.json`, `machine.json`, `vms.json`, and `vms/<vm>/commit.txt` and `vms/<vm>/machine.json` of each VM. That commit is not in this repository. The raw output is published as the VMs wrote it, with no change.
 3. **The campaign's id.** The result files name the campaign `2026-12-16-api-0.7-reference`. Its directory is `2026-12-16-api-reference`, the name the results README sets for a reference campaign.
-4. **The machine scripts.** The VMs boot the image `ubuntu-2404-noble-amd64-v20261210` by name, and install Docker 29.1.3 from pinned and held package versions. `machines/` of `a95b769` takes the newest image of the family and the newest Docker packages. `machine.json` and `vms/<vm>/machine.json` record the image and the Docker packages that ran; `manifest.json` records the kernel and Docker. The kernel is 7.0.0-1021-gcp on all 5 VMs.
+4. **The machine scripts.** The VMs boot the image `ubuntu-2404-noble-amd64-v20261210` by name, and install Docker 29.1.3 from pinned and held package versions. `machines/` of `8ef8ea5` takes the newest image of the family and the newest Docker packages. `machine.json` and `vms/<vm>/machine.json` record the image and the Docker packages that ran; `manifest.json` records the kernel and Docker. The kernel is 7.0.0-1021-gcp on all 5 VMs.
 5. **Round 4 ran after the others.** The zone refused the first creation of VM `r4` because it had no C4 capacity. `r4` then ran round 4 alone, from the same commit and with the same command. Its first pass starts at 12:09 UTC. `merge.py`, then `results.py`, then ran on the 5 outputs, as `reference.sh` runs them.
 6. **wrk has no version in the manifest.** wrk prints no version number, so the manifest records its banner. It comes from the Alpine 3.25.0 package `wrk=4.2.0-r4` of the tools image (`api/harness/tools/Dockerfile`).
 7. **The run logs and the calibration output are not here.** The logs hold the operator's account paths and no measure. `passes.csv` gives each pass, its duration and its exit status. `rates.json` gives the rates the calibration set.
