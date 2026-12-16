@@ -1,0 +1,10 @@
+{
+ "subject": "elysia",
+ "image": "sha256:7c119cc2b90103fe042363d4e7006a6700af7a0cde7f6486c8071f0c20c550cc",
+ "size_bytes": 104680466,
+ "build_seconds": 6,
+ "versions": {
+  "elysia": "1.4.32",
+  "bun": "1.4.5"
+ }
+}

@@ -35,9 +35,9 @@ From the repository root, at a committed state (the run records the commit):
 machines/gcp/remote.sh <project> <zone> out/<run> -- <command run on the VM from the repository root>
 ```
 
-The reference campaign of `web` runs each round on its own VM, then merges them: `IAP=1 web/harness/reference.sh <project> us-central1-a out/<campaign>` ([web/harness/README.md](../web/harness/README.md)).
+The reference campaign of `web` runs each round on its own VM, then merges them: `IAP=1 web/harness/reference.sh <project> us-central1-a out/<campaign>` ([web/harness/README.md](../web/harness/README.md)). The reference campaign of `api` runs the same way: `IAP=1 api/harness/reference.sh <project> us-central1-a out/<campaign>` ([api/harness/README.md](../api/harness/README.md)).
 
-`remote.sh` creates the VM, copies the repository's committed tree to it, tunes it (with one reboot), runs the command with `BENCH_OUT` pointing to an output directory, copies that directory back to `out/<run>`, and deletes the VM, even when the command fails. The command runs detached on the VM, so a dropped SSH connection does not stop it; the workstation polls it every minute. `MAX_MINUTES` (default 180) bounds the VM's life: past it, the output so far comes back and the VM is deleted. `KEEP=1` keeps the VM for inspection; delete it afterwards with `destroy.sh`. `IAP=1` connects through Identity-Aware Proxy, for a network whose firewall allows SSH only from the IAP range (`35.235.240.0/20`).
+`remote.sh` creates the VM, copies the repository's committed tree to it, tunes it (with one reboot), runs the command with `BENCH_OUT` pointing to an output directory, copies that directory back to `out/<run>`, and deletes the VM, even when the command fails. The command runs detached on the VM, so a dropped SSH connection does not stop it; the workstation polls it every minute. `MAX_MINUTES` (default 180) bounds the VM's life: past it, the output so far comes back and the VM is deleted. A stop (`INT`, `TERM`, `HUP`) does the same: the output so far comes back first, then the VM is deleted. `KEEP=1` keeps the VM for inspection; delete it afterwards with `destroy.sh`. `IAP=1` connects through Identity-Aware Proxy, for a network whose firewall allows SSH only from the IAP range (`35.235.240.0/20`).
 
 ## Step by step
 

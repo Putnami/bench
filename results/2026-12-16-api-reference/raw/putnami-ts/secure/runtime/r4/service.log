@@ -1,0 +1,4 @@
+{"severity":"INFO","message":"migration applied","timestamp":"2026-12-16T12:16:19.140Z","logger":"database.migration","migration":{"name":"tasks/20261201000000-create-tasks","datasource":"default","durationMs":3,"outcome":"success"}}
+{"severity":"INFO","message":"migrations applied","timestamp":"2026-12-16T12:16:19.141Z","logger":"database.migration","migration":{"count":1,"datasources":1}}
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-16T12:16:19.145Z","logger":"putnami","durationMs":4,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":4}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-16T12:16:19.147Z","logger":"putnami","durationMs":28,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":28}}

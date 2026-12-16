@@ -1,0 +1,25 @@
+{
+ "features": {
+  "security_headers": "absent",
+  "origin_check": "absent",
+  "body_limit": "present",
+  "request_deadline": "absent",
+  "method_handling": "absent",
+  "validation_errors": "present",
+  "request_id": "absent",
+  "request_log": "absent",
+  "telemetry": "absent"
+ },
+ "routing": {
+  "unknown id 404": true,
+  "unknown path 404": true
+ },
+ "operability": {
+  "requests": 20,
+  "answered_200": 20,
+  "request_id_headers": [],
+  "log_lines": 0,
+  "json_log_lines": 0,
+  "otlp": {}
+ }
+}

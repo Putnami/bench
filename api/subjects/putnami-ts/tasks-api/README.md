@@ -1,0 +1,27 @@
+# tasks-api
+
+A TypeScript HTTP server with API routes, created from Putnami's
+`typescript-server` template.
+
+## Commands
+
+```bash
+bun install        # install it
+bun dev            # serve it, restarting on a change under src/
+bun test           # run its tests
+bun run typecheck  # type-check it, tests included: Bun runs a type error, tsc reports it
+bun run build      # type-check it, then build it
+```
+
+Inside a Putnami workspace:
+
+```bash
+putnami serve tasks-api            # run it locally, reloading on change
+putnami lint,test,build tasks-api  # check it the way CI does
+```
+
+## Documentation
+
+This README is the project's entry point. Put longer pages under `doc/` and
+link them from here: `putnami lint` fails on a relative link or an anchor that
+does not resolve. Putnami itself is documented at <https://putnami.dev/docs>.

@@ -1,0 +1,18 @@
+{
+  "name": "putnami-ts",
+  "private": true,
+  "workspaces": [
+    "tasks-api"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/bun": "^1.4.0",
+    "typescript": "^6.0.2"
+  },
+  "catalog": {
+    "@putnami/application": "0.7.0",
+    "@putnami/database": "0.7.0",
+    "@putnami/runtime": "0.7.0"
+  },
+  "packageManager": "bun@1.4.5"
+}

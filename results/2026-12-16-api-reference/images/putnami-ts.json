@@ -1,0 +1,19 @@
+{
+ "subject": "putnami-ts",
+ "image": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd",
+ "size_bytes": 64048502,
+ "build_seconds": 67,
+ "versions": {
+  "@putnami/application": "0.7.0",
+  "putnami": "0.7.0",
+  "bun": "1.4.5"
+ },
+ "images": {
+  "bare": "sha256:e8f16d107273cb44a5ab6759e5b0a60b6fc36e32017632ea42b46ff86bbc0ab5",
+  "minimal": "sha256:0a1dade973975a487310acfd2d4d6fcf75ef5b2e26274c8c2399fa74ca3a8cf6",
+  "secure": "sha256:f1559f4830faae8953c9aa9548c0b671a6cbd15e0a3999cfae305d27c87f99c2",
+  "logged": "sha256:778e290de13685c29ce7d7a8ad4cb6fce9bb6b96b25c3d881480c906144780c2",
+  "default": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd",
+  "observed": "sha256:4a3a73601f6aefe3d5e044a36daf3d238616fdf391dc7bd1330cab9bca0d68fd"
+ }
+}
