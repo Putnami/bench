@@ -23,6 +23,8 @@ if ! grep -q "nohz_full=$SERVICE_CPUS" /proc/cmdline; then
   apt-get update -q
   # shellcheck disable=SC2086 # one package per word
   apt-get install -y -q $DOCKER_PACKAGES postgresql-client jq python3 git curl ca-certificates
+  # Hold the pinned packages: no apt run on the VM moves them during a campaign.
+  for pkg in $DOCKER_PACKAGES; do apt-mark hold "${pkg%%=*}"; done
   mkdir -p /etc/systemd/system.conf.d
   printf '[Manager]\nCPUAffinity=%s\n' "$HOUSE_CPUS" > /etc/systemd/system.conf.d/bench.conf
   # The harness runs as the login user: let it use Docker from its next session.
