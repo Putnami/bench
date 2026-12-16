@@ -1,0 +1,12 @@
+isolated: 
+nohz_full: 2-5
+four busy threads, --cpuset-cpus=2-5:
+  cpu2: 100% busy
+  cpu3: 100% busy
+  cpu4: 100% busy
+  cpu5: 100% busy
+four busy threads, --cpuset-cpus=2-5 --cpus=1:
+  cpu2: 25% busy
+  cpu3: 25% busy
+  cpu4: 25% busy
+  cpu5: 25% busy

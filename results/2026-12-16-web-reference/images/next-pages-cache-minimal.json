@@ -1,0 +1,12 @@
+{
+ "subject": "next-pages",
+ "part": "cache",
+ "profile": "minimal",
+ "image": "sha256:0ff1ac09a2771ffb412c092abba6ce6a04b9ec8a5e078460debdee06e01b8d32",
+ "size_bytes": 82949038,
+ "build_seconds": 6,
+ "versions": {
+  "next": "16.5.2",
+  "runtime": "node v24.24.0"
+ }
+}

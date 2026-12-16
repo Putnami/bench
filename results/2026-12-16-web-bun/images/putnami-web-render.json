@@ -1,0 +1,13 @@
+{
+ "subject": "putnami-web",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:7d2a6f7b4ef0cf212682b786ee8baffb095192687b0c69cf2e84a8f7ba56360c",
+ "size_bytes": 64723026,
+ "build_seconds": 25,
+ "versions": {
+  "@putnami/web": "0.7.0",
+  "putnami": "0.7.0",
+  "runtime": "bun 1.4.5"
+ }
+}

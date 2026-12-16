@@ -1,0 +1,174 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 1379,
+   "html_gzip_bytes": 627,
+   "scripts": 4,
+   "client_js_gzip_bytes": 94660,
+   "text_ok": true,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "W/\"563-1a27e6db628\"",
+    "last-modified": "Wed, 16 Dec 2026 10:37:29 GMT",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 100709,
+   "html_gzip_bytes": 16720,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95015,
+   "text_ok": true,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "W/\"18965-1a27e6db628\"",
+    "last-modified": "Wed, 16 Dec 2026 10:37:29 GMT",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 100792,
+   "html_gzip_bytes": 16798,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95055,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.26
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 100771,
+   "html_gzip_bytes": 16780,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95056,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.13
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 12364,
+   "html_gzip_bytes": 2370,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95038,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.09
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 12360,
+   "html_gzip_bytes": 2371,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95037,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.1
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 1649,
+   "html_gzip_bytes": 728,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95038,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 1645,
+   "html_gzip_bytes": 731,
+   "scripts": 5,
+   "client_js_gzip_bytes": 95037,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [
+   "/",
+   "/static"
+  ],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 200,
+   "allow": null
+  },
+  "compressed": {
+   "/": "br",
+   "/static": "br"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 67,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

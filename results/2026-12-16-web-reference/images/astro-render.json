@@ -1,0 +1,12 @@
+{
+ "subject": "astro",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:8892d2a463da18eaf8c995d656cb9d7cedff3162138f609d4c11e43646ccced4",
+ "size_bytes": 115648963,
+ "build_seconds": 18,
+ "versions": {
+  "astro": "7.5.2",
+  "runtime": "node v24.24.0"
+ }
+}

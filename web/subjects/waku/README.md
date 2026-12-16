@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Waku, the minimal React Ser
 
 | Item | Value |
 |---|---|
-| Framework | `waku` 1.0.0-rc.5; part B adds `waku-cache` 0.0.2, the cache the Waku docs name (Waku has none); `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `waku`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `waku-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `waku` 1.0.0-rc.6; part B adds `waku-cache` 0.0.2, the cache the Waku docs name (Waku has none); `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `waku`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `waku-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 
@@ -33,7 +33,7 @@ The subject `waku-bun` runs this subject on Bun, for a campaign on Bun ([METHOD.
 
 | Item | Value |
 |---|---|
-| Docs followed | The Waku README, "Bun (experimental)": `src/waku.server.tsx` with the adapter `waku/adapters/bun`, built with `bun run --bun build` ([README of 1.0.0-rc.5](https://github.com/wakujs/waku/blob/v1.0.0-rc.5/README.md#bun-experimental)). The README gives no start command: the adapter writes `dist/serve-bun.js`, a `Bun.serve` server, and the image starts it |
+| Docs followed | The Waku README, "Bun (experimental)": `src/waku.server.tsx` with the adapter `waku/adapters/bun`, built with `bun run --bun build` ([README of 1.0.0-rc.6](https://github.com/wakujs/waku/blob/v1.0.0-rc.6/README.md#bun-experimental)). The README gives no start command: the adapter writes `dist/serve-bun.js`, a `Bun.serve` server, and the image starts it |
 | Image | The `bun-build` stage: the dependencies of the `build` stage, `waku.server.bun.tsx` (the README's server entry) copied to `src/waku.server.tsx`, then `bun run --bun build`. The `bun` target: `bun dist/serve-bun.js` on `oven/bun:1.4.5-alpine`; `Bun.serve` reads `PORT` |
 | Profiles | `default`, as `waku` |
 | Experimental | Waku marks its Bun adapter experimental |

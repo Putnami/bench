@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with the App Router
 
 | Item | Value |
 |---|---|
-| Framework | `next` 16.5.0; React from the canary Next.js vendors for the App Router |
-| Runtime | Subject `next`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `next` 16.5.2; React from the canary Next.js vendors for the App Router |
+| Runtime | Subject `next`: Node.js 24.24.0 (`node:24.24.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 

@@ -1,0 +1,3 @@
+{"severity":"INFO","message":"generated routes not served: the compiled routes answer","timestamp":"2026-12-16T11:48:16.483Z","logger":"putnami","reason":"Bun matches no route of this server (no endpoint, or a rewrite routes every request)"}
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-16T11:48:16.484Z","logger":"putnami","durationMs":2,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":2}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-16T11:48:16.485Z","logger":"putnami","durationMs":5,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":5}}

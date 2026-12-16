@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Next.js with the Pages Rout
 
 | Item | Value |
 |---|---|
-| Framework | `next` 16.5.0; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `next-pages`: Node.js 24.23.0 (`node:24.23.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-pages-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `next` 16.5.2; `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `next-pages`: Node.js 24.24.0 (`node:24.24.0-alpine`), the runtime the Next.js deployment docs present first. Subject `next-pages-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 

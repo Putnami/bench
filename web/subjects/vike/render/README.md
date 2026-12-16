@@ -10,9 +10,9 @@ docker build -t web-vike-render .                                             # 
 
 ## Versions
 
-vike 0.4.271, vike-react 0.6.33, react-streaming 0.4.28, react and react-dom 19.3.1, @vikejs/hono 0.4.1, hono 4.13.23,
-vite 8.4.1, @vitejs/plugin-react 6.3.1; srvx 1.0.8 (Vike's built-in production server, a dependency of vike).
-Runtime: `node:24.23.0-alpine` (Node.js 24.23.0), `NODE_ENV=production`.
+vike 0.5.1, vike-react 0.6.35, react-streaming 0.4.29, react and react-dom 19.3.1, @vikejs/hono 0.4.4, hono 5.0.3,
+vite 8.4.4, @vitejs/plugin-react 6.3.1; srvx 1.0.10 (Vike's built-in production server, a dependency of vike).
+Runtime: `node:24.24.0-alpine` (Node.js 24.24.0), `NODE_ENV=production`.
 
 ## How it renders
 

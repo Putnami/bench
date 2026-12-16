@@ -1,0 +1,93 @@
+{
+ "browser": "159.0.8154.6",
+ "static": {
+  "miss": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Static",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  },
+  "hit": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Static",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  }
+ },
+ "isr": {
+  "miss": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "ISR",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  },
+  "hit": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "ISR",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  }
+ },
+ "tagged": {
+  "miss": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Tagged",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  },
+  "hit": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Tagged",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  }
+ },
+ "user-cached": {
+  "miss": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Hello user 4242",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  },
+  "hit": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Hello user 4242",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  }
+ },
+ "user-live": {
+  "miss": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Hello user 4242",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  },
+  "hit": {
+   "status": 200,
+   "hydrated": true,
+   "h1": "Hello user 4242",
+   "data_requests": [],
+   "csp_violations": [],
+   "console_errors": []
+  }
+ }
+}

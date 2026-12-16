@@ -1,0 +1,12 @@
+{
+ "subject": "react-floor-node",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:1cabf4d6d9115db7ceec503e35a825c7752eee8f3c012f0979ee6cf028d0a0ab",
+ "size_bytes": 64345348,
+ "build_seconds": 1,
+ "versions": {
+  "react": "19.3.1",
+  "runtime": "node v24.24.0"
+ }
+}

@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on TanStack Start, deployed wi
 
 | Item | Value |
 |---|---|
-| Framework | `@tanstack/react-start` 1.170.1, `@tanstack/react-router` 1.171.0, `nitro` 3.0.261103-rc; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `tanstack-start`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `tanstack-start-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `@tanstack/react-start` 1.170.1, `@tanstack/react-router` 1.171.0, `nitro` 3.0.261211-rc; `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `tanstack-start`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `tanstack-start-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 

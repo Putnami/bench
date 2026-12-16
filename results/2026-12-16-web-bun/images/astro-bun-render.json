@@ -1,0 +1,12 @@
+{
+ "subject": "astro-bun",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:c60d4a953a5b999b2de377065cc2448e628e978d3ed55017e70e494f2defa359",
+ "size_bytes": 110162579,
+ "build_seconds": 19,
+ "versions": {
+  "astro": "7.5.2",
+  "runtime": "bun 1.4.5"
+ }
+}

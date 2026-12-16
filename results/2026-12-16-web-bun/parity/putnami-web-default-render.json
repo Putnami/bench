@@ -1,0 +1,177 @@
+{
+ "part": "render",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 938,
+   "html_gzip_bytes": 540,
+   "scripts": 2,
+   "client_js_gzip_bytes": 87001,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-EJrzbkotKHgLjAGMK+m3/w=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=a36b15b61e542fee8aefb7fcc36501564bd7529acbaa54323963f8dfc48fecd7; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/table/100": {
+   "status": 200,
+   "html_bytes": 10347,
+   "html_gzip_bytes": 2141,
+   "scripts": 2,
+   "client_js_gzip_bytes": 87001,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-gagRrovosJncNC8eDy3NZA=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=18919e0b2891c0a116bd50fea8338dee276743f40a8420da4cf41e40ccc3fed0; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/table/1000": {
+   "status": 200,
+   "html_bytes": 101181,
+   "html_gzip_bytes": 17315,
+   "scripts": 2,
+   "client_js_gzip_bytes": 87001,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-ufc8Egyg84x+Gf7OLhtkkw=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=cd010dd1407f66ee95759104e3ca8c5f5797fbd199a95bb8f89c4724de790607; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/nested/a/b/c": {
+   "status": 200,
+   "html_bytes": 1415,
+   "html_gzip_bytes": 605,
+   "scripts": 2,
+   "client_js_gzip_bytes": 87001,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-5q0rY7JqrR4Rx6a4uan8Kg=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=a3a50e99ca9dc41c3b3deadc1e7bf67f2dd5b9e38f84826b1623a3d5e6f314d1; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/stream": {
+   "status": 200,
+   "html_bytes": 3216,
+   "html_gzip_bytes": 1185,
+   "scripts": 2,
+   "client_js_gzip_bytes": 87001,
+   "text_ok": true,
+   "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-z4vcK3HfZ3jkvXK7Hxh0jw=='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "content-type": "text/html;charset=utf-8",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "set-cookie": "_csrf=432d2b47d0a27c6cc48781ea2c5e94440643498f2f0e8dddb0165d9facc68084; Path=/; SameSite=Strict; Secure",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-xss-protection": "0"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.08
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/0": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/5001": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [
+   "/",
+   "/nested/a/b/c",
+   "/stream",
+   "/table/100",
+   "/table/1000"
+  ],
+  "security_headers": [
+   "/",
+   "/nested/a/b/c",
+   "/stream",
+   "/table/100",
+   "/table/1000"
+  ],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 204,
+   "allow": "GET, HEAD, OPTIONS"
+  },
+  "compressed": {
+   "/": "br",
+   "/nested/a/b/c": "br",
+   "/stream": "br",
+   "/table/100": "br",
+   "/table/1000": "br"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 31,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

@@ -1,0 +1,12 @@
+{
+ "subject": "next-cc",
+ "part": "cache",
+ "profile": "minimal",
+ "image": "sha256:b3babca1af84694b610343cf69354729608bb9fc34341d6b6a571f0bcf9d447c",
+ "size_bytes": 74371637,
+ "build_seconds": 6,
+ "versions": {
+  "next": "16.5.2",
+  "runtime": "node v24.24.0"
+ }
+}

@@ -23,7 +23,7 @@ Each page has one class. The client KPIs (part C) compare the pages of one class
 - **The document page of the other subjects:** their pre-rendered page, as each framework ships it. The current docs of Next.js and React Router show no page without client script. Vike documents HTML-only pages ([vike.dev/render-modes](https://vike.dev/render-modes)) for Vike itself, not for `vike-react`, which the subject uses. Each subject's review checks its framework for such a mode.
 - **react-floor hydrates.** Part A: a client bundle hydrates the full page. Part B: the counter hydrates as a React island. It is the floor of a hydrated React page, on the server and in the browser.
 - **astro hydrates nothing in part A.** Its per-request pages are HTML only, with no client script, as its documentation shows. Its interactive pages (part B) hydrate the counter as an Astro island.
-- **putnami-web 0.6 cannot render a per-request page without hydrating it.** `.static()` is not allowed in part A. Its per-request pages ship the full client script, and the results show that loss.
+- **putnami-web 0.6 and 0.7 cannot render a per-request page without hydrating it.** `.static()` is not allowed in part A. Its per-request pages ship the full client script, and the results show that loss.
 
 ## Pairs
 
@@ -56,7 +56,7 @@ The profile of a subject in the floor pair is its **compared profile**. Every ta
 | `react-floor` | React alone on Bun: the floor |
 | putnami-web `bare` | The framework's own work: routing, layouts, data loading, its hydration output. A diagnostic, never compared head to head |
 | putnami-web `minimal` | The automatic `HEAD` and `OPTIONS` answers. The compared profile |
-| putnami-web `default` | The `logger()` middleware (at the default level it writes no line per request), the HTTP protections (security middleware, request deadline, body size limit), the page security headers and the CSRF cookie |
+| putnami-web `default` | The `logger()` middleware (at the default level it writes no line per request), the HTTP protections (security middleware, request deadline, body size limit), the page security headers, the CSRF cookie, and from 0.7 the compression of page HTML (Brotli or gzip, to a request that accepts it) |
 
 - **The price of the defaults:** `default` − `minimal` for every subject that has a `minimal`, and `minimal` − `bare` for putnami-web. The summary has one table per part, from `cpu_per_request`.
 - **As shipped:** the `default` of next, next-pages and next-cc (`ETag`, `X-Powered-By`, compression), of react-router (a request log, compression, the `ETag` of a pre-rendered page) and of vike (compression of static files and pre-rendered pages, their `ETag`). Measured, never head to head.
@@ -147,7 +147,7 @@ Each scenario runs the compared profile of every subject (Pairs). The other prof
 |---|---|---|---|
 | `runtime` | Part A pages at saturation, service pinned to 1 CPU; part B pages as cache hits, the user pages under 1,000 users in turn. Every page for the compared profile, the representative pages for the other profiles | 5 | `cpu_per_request`, `peak_rps`, `memory_under_load` |
 | `runtime-quota` | The same with `--cpus=1` over the four service cores: the anchors (react-floor, putnami-web), part A `/` and `/table/1000` | 5 | the same |
-| `fixed-rate` | Part A `/` and `/table/1000`, part B `/static`, each at the fixed rate of `web/harness/rates.json`: half the lowest `peak_rps` of the subjects on that page, on the reference machine. A partial update runs at the same rates | 3 | `latency_p50`, `latency_p99` |
+| `fixed-rate` | Part A `/` and `/table/1000`, part B `/static`, each at the campaign's fixed rate: half the lowest `peak_rps` of the subjects on that page, computed once per campaign on the reference machine and published with its results (`rates.json`; [METHOD.md](../METHOD.md), section 5). A partial update runs at the rates of its campaign | 3 | `latency_p50`, `latency_p99` |
 | `timing` | Unloaded, one client, every page | 3 | `ttfb`, `first_content`, `last_byte` |
 | `browser` | Part C | 3 | client KPIs |
 | `cache-behavior` | Caching headers and `304` of each page; isolation (50 users, 500 requests, 16 at a time, no answer carries another user's page); CSP on a cache hit; ISR freshness (`/isr` polled every 50 ms for 21 s); publication (above); hydration from the cache. Once for the profiles other than the compared one | 3 | `cache_headers`, `conditional_get`, `user_isolation`, `csp_from_cache`, freshness times, `publish_*` |
