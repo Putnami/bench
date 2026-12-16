@@ -10,8 +10,11 @@ RUN npm run build
 
 # Bun, for a campaign on Bun (METHOD.md, section 2): the hosting guide's Bun deployment, Nitro's bun preset, here set
 # by NITRO_PRESET, the variable Nitro reads its preset from, then `bun run .output/server/index.mjs`. The harness
-# builds it with --target bun (subject tanstack-start-bun).
+# builds it with --target bun (subject tanstack-start-bun). From Nitro 3.0.261211-rc, the preview server of the bun
+# preset runs `bun run`, and the prerender of the cache part fetches its pages through that preview: the build stage
+# needs the bun binary, the one of the runtime image.
 FROM deps AS bun-build
+COPY --from=oven/bun:1.4.5-alpine@sha256:da816670775f4c2b4e990b6b1847cf5540dcdc721a42033dd331ce7a88ba6a3b /usr/local/bin/bun /usr/local/bin/bun
 ENV NITRO_PRESET=bun
 COPY . .
 RUN npm run build

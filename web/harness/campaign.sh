@@ -15,7 +15,7 @@
 # variant of each subject on Node.js (lib.sh, BUN_SUBJECTS); the machine record names the campaign's runtimes.
 # SUBJECTS and PARTS pick subjects and parts; CELLS ("<subject>/<profile> ...") picks the cells measured
 # after parity, which still checks every profile. Every pass's wall time goes to $OUT/passes.csv; a failed
-# pass is recorded and the campaign goes on. A subject that fails parity is not measured.
+# pass is recorded and the campaign goes on. A subject that fails its build or parity is not measured.
 source "$(dirname "$0")/lib.sh"
 rounds=5 first=1 rates=$RATES starts=4 aa=10 loads=10
 scenarios="runtime runtime-quota timing browser cache-behavior startup fixed-rate"
@@ -63,13 +63,18 @@ has fixed-rate && cp "$rates" "$OUT/rates.json"
 "$HARNESS/machine.sh"
 pass setup - - - - "$HARNESS/setup.sh"
 pass isolation - - - - "$HARNESS/isolation.sh"
-for subject in $SUBJECTS; do pass build "$subject" - - - "$HARNESS/build.sh" "$subject"; done
+unbuilt=""
+for subject in $SUBJECTS; do
+  pass build "$subject" - - - "$HARNESS/build.sh" "$subject"
+  [ "$(tail -n 1 "$PASSES" | cut -d, -f8)" = 0 ] || unbuilt="$unbuilt $subject"
+done
 [ "$aa" -gt 0 ] && pass aa react-floor default pinned - "$HARNESS/aa.sh" "$aa"
 "$HARNESS/setup.sh"   # a failed build may have removed part of the setup
 
 cells=()
 for subject in $SUBJECTS; do
   [ -n "$(parts_of "$subject")" ] || continue
+  case " $unbuilt " in *" $subject "*) log "$subject failed its build: not measured"; continue ;; esac
   if "$HARNESS/parity.sh" "$subject"; then
     for profile in $(profiles_of "$subject"); do
       case " ${CELLS:-$subject/$profile} " in *" $subject/$profile "*) cells+=("$subject/$profile") ;; esac
