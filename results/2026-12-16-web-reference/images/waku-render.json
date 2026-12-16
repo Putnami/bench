@@ -1,0 +1,12 @@
+{
+ "subject": "waku",
+ "part": "render",
+ "profile": "default",
+ "image": "sha256:8f7fc1123fb0f31180d5eed5727c1e14ac08b4a57ff216740c98e8cc48a0c91f",
+ "size_bytes": 63121841,
+ "build_seconds": 5,
+ "versions": {
+  "waku": "1.0.0-rc.6",
+  "runtime": "node v24.24.0"
+ }
+}

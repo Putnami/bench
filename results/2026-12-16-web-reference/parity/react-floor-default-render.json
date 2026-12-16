@@ -1,0 +1,119 @@
+{
+ "part": "render",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 672,
+   "html_gzip_bytes": 404,
+   "scripts": 1,
+   "client_js_gzip_bytes": 66810,
+   "text_ok": true,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/table/100": {
+   "status": 200,
+   "html_bytes": 10109,
+   "html_gzip_bytes": 1981,
+   "scripts": 1,
+   "client_js_gzip_bytes": 66810,
+   "text_ok": true,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.02
+  },
+  "/table/1000": {
+   "status": 200,
+   "html_bytes": 99883,
+   "html_gzip_bytes": 16321,
+   "scripts": 1,
+   "client_js_gzip_bytes": 66810,
+   "text_ok": true,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.05
+  },
+  "/nested/a/b/c": {
+   "status": 200,
+   "html_bytes": 1173,
+   "html_gzip_bytes": 483,
+   "scripts": 1,
+   "client_js_gzip_bytes": 66810,
+   "text_ok": true,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.01
+  },
+  "/stream": {
+   "status": 200,
+   "html_bytes": 2884,
+   "html_gzip_bytes": 1070,
+   "scripts": 1,
+   "client_js_gzip_bytes": 66810,
+   "text_ok": true,
+   "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked"
+   },
+   "encoding": null,
+   "scripts_encoded_unasked": {},
+   "seconds": 0.08
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/0": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  },
+  "/table/5001": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 200,
+   "allow": null
+  },
+  "compressed": {},
+  "scripts_encoded_unasked": []
+ },
+ "requests": 26,
+ "log_lines": 0,
+ "log_lines_per_request": 0.0
+}

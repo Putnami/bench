@@ -1,0 +1,4 @@
+{"severity":"WARNING","message":"⚠️  security middleware disabled (secure: false) — origin guard, security headers, and auto HEAD/OPTIONS are off","timestamp":"2026-12-16T10:19:27.881Z","logger":"putnami"}
+{"severity":"INFO","message":"generated routes not served: the compiled routes answer","timestamp":"2026-12-16T10:19:27.881Z","logger":"putnami","reason":"Bun matches no route of this server (no endpoint, or a rewrite routes every request)"}
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-16T10:19:27.882Z","logger":"putnami","durationMs":1,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":1}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-16T10:19:27.884Z","logger":"putnami","durationMs":4,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":4}}

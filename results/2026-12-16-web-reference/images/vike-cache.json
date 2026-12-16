@@ -1,0 +1,12 @@
+{
+ "subject": "vike",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:caf1ba2921a7c8a42533fb2e121c226622aa85203f98bdc70965d42c76db6bc7",
+ "size_bytes": 89030310,
+ "build_seconds": 10,
+ "versions": {
+  "vike": "0.5.1",
+  "runtime": "node v24.24.0"
+ }
+}
