@@ -1,0 +1,158 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"dbd16e77-4d4d-49e7-8835-5cc658592083\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:42:53.746Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "29"
+  },
+  "body": "{\"error\":\"invalid JSON body\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "80"
+  },
+  "body": "{\"error\":\"invalid body\",\"detail\":\"Expected string length greater or equal to 1\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "69"
+  },
+  "body": "{\"error\":\"invalid body\",\"detail\":\"title must be 1 to 200 characters\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"74c7001d-8006-4ec9-b34f-edac51d3b15c\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:42:53.757Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"9d7dd17e-affd-42c3-b350-0b179ac65370\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:42:53.758Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"bc6015a9-2bb9-48df-9dbb-0c871eea49c0\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:42:53.759Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"6f1a751d-cea3-4ad2-8232-439fc59556c4\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T11:42:53.743Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "26"
+  },
+  "body": "{\"error\":\"task not found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "76"
+  },
+  "body": "{\"error\":\"invalid params\",\"detail\":\"Expected string to match 'uuid' format\"}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "84"
+  },
+  "body": "{\"error\":\"invalid property\",\"detail\":\"Expected integer to be greater or equal to 1\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "15"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json;charset=utf-8",
+   "content-length": "27"
+  },
+  "body": "{\"error\":\"route not found\"}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 29.3,
+  "bytes_sent": 5
+ }
+]

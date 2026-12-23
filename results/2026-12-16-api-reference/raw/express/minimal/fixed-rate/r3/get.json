@@ -1,0 +1,33 @@
+{
+ "rate": 7612.0,
+ "url": "http://10.77.42.10:8080/tasks/",
+ "method": "GET",
+ "expect": 200,
+ "pattern": "\"id\"%s*:%s*\"%x+%-",
+ "random_ids": 1000,
+ "after": {
+  "status": 200,
+  "body_bytes": 123
+ },
+ "latency_p50_ms": 0.28525300000000003,
+ "latency_p99_ms": 0.620329,
+ "achieved_rps": 7611.202326310784,
+ "answers": 152227,
+ "statuses": {
+  "200": 152227
+ },
+ "errors": {},
+ "summary": {
+  "successRate": 1.0,
+  "total": 20.000388043,
+  "slowest": 0.003034197,
+  "fastest": 0.000159879,
+  "average": 0.0002999826444651745,
+  "requestsPerSec": 7611.202326310784,
+  "totalData": 18657059,
+  "sizePerRequest": 122,
+  "sizePerSec": 932834.8509982957
+ },
+ "valid": true,
+ "invalid": []
+}

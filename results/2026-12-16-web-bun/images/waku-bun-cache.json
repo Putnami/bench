@@ -1,0 +1,12 @@
+{
+ "subject": "waku-bun",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:96235ea7890523177f489dab6f3c8274f8b7968e2758dddb1adbd59efbdb2c3c",
+ "size_bytes": 57704917,
+ "build_seconds": 7,
+ "versions": {
+  "waku": "1.0.0-rc.6",
+  "runtime": "bun 1.4.5"
+ }
+}

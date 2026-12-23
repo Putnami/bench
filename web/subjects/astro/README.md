@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Astro with the React integr
 
 | Item | Value |
 |---|---|
-| Framework | `astro` 7.4.14, `@astrojs/node` 11.1.15, `@astrojs/react` 7.1.9; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `astro`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `astro-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `astro` 7.5.2, `@astrojs/node` 11.2.1, `@astrojs/react` 7.1.10; `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `astro`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `astro-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 | Review request | [withastro/community-support#18](https://github.com/withastro/community-support/discussions/18), opened on 2026-12-08 |

@@ -4,8 +4,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on React Router in framework m
 
 | Item | Value |
 |---|---|
-| Framework | `react-router`, `@react-router/node`, `@react-router/serve` 8.5.3; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `react-router`: Node.js 24.23.0 (`node:24.23.0-alpine`). Subject `react-router-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
+| Framework | `react-router`, `@react-router/node`, `@react-router/serve` 8.5.4; `react`, `react-dom` 19.3.1 |
+| Runtime | Subject `react-router`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `react-router-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 | Review request | [remix-run/react-router#15888](https://github.com/remix-run/react-router/discussions/15888), opened on 2026-12-08 |

@@ -1,0 +1,30 @@
+{
+ "rate": 25.0,
+ "url": "http://10.77.43.10:8080/static",
+ "users": 0,
+ "pattern": "Item 1000<",
+ "after": {
+  "status": 200,
+  "body_bytes": 247211
+ },
+ "latency_p50_ms": 0.729294,
+ "latency_p99_ms": 1.9437250000000001,
+ "achieved_rps": 24.997139409856494,
+ "statuses": {
+  "200": 500
+ },
+ "errors": {},
+ "summary": {
+  "successRate": 1.0,
+  "total": 20.002288734,
+  "slowest": 0.007514216,
+  "fastest": 0.00054724,
+  "average": 0.000804691472,
+  "requestsPerSec": 24.997139409856494,
+  "totalData": 123605500,
+  "sizePerRequest": 247211,
+  "sizePerSec": 6179567.830650034
+ },
+ "valid": true,
+ "invalid": []
+}

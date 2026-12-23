@@ -5,9 +5,9 @@ instead of the App Router. Standalone output on Node.js.
 
 | | Version |
 |---|---|
-| next | 16.5.0 (the same as `../next`), Turbopack build (the Next.js 16 default) |
+| next | 16.5.2 (the same as `../next`), Turbopack build (the Next.js 16 default) |
 | react, react-dom | 19.3.1: the Pages Router renders with the installed React, not the canary that Next.js vendors for the App Router |
-| Node.js | 24, `node:24.23.0-alpine` |
+| Node.js | 24, `node:24.24.0-alpine` |
 
 ```bash
 npm ci && npm run build && npm run start                                                   # on the host

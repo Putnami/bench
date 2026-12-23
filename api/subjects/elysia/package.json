@@ -1,0 +1,22 @@
+{
+  "name": "tasks-api-elysia",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@sinclair/typebox": "0.34.52",
+    "elysia": "1.4.32"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@types/bun": "^1.4.5",
+    "typescript": "^7"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "lint": "biome check . && tsc --noEmit",
+    "test": "bun test",
+    "build": "bun build src/index.ts --target bun --outdir dist --minify-whitespace --minify-syntax --sourcemap=linked",
+    "package": "docker build -t api-elysia ."
+  }
+}

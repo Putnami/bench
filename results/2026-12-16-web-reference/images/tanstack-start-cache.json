@@ -1,0 +1,12 @@
+{
+ "subject": "tanstack-start",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:f3cffa940c9ed1899ca38e892d1784ec0ee8caabeb3dd892b4dc1a64f15e6152",
+ "size_bytes": 63197404,
+ "build_seconds": 6,
+ "versions": {
+  "@tanstack/react-start": "1.170.1",
+  "runtime": "node v24.24.0"
+ }
+}

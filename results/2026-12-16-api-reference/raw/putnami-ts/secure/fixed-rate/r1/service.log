@@ -1,0 +1,2 @@
+{"severity":"INFO","message":"⚡️ listening http://localhost:8080","timestamp":"2026-12-16T11:09:58.521Z","logger":"putnami","durationMs":3,"putnami.ready":{"target":"server","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":3}}
+{"severity":"INFO","message":"🤖 ready","timestamp":"2026-12-16T11:09:58.523Z","logger":"putnami","durationMs":18,"putnami.ready":{"target":"workload","endpoints":[{"scheme":"http","host":"localhost","port":8080}],"durationMs":18}}

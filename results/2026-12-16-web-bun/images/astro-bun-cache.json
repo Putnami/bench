@@ -1,0 +1,12 @@
+{
+ "subject": "astro-bun",
+ "part": "cache",
+ "profile": "default",
+ "image": "sha256:ad46b8cd0f1276efa46fa5519f59bb2c6b35acd1aafc03ab3e18e311b549240c",
+ "size_bytes": 110180264,
+ "build_seconds": 19,
+ "versions": {
+  "astro": "7.5.2",
+  "runtime": "bun 1.4.5"
+ }
+}

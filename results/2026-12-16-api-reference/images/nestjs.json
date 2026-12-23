@@ -1,0 +1,10 @@
+{
+ "subject": "nestjs",
+ "image": "sha256:4366f65c43dcaa47998f0079e01b3b47cc35289a70de9bf899a0a5bae6cfdd9c",
+ "size_bytes": 96434005,
+ "build_seconds": 18,
+ "versions": {
+  "@nestjs/core": "12.7.0",
+  "node": "26.15.0"
+ }
+}

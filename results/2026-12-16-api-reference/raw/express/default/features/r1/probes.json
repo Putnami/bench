@@ -1,0 +1,164 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"48f16cfb-f842-483a-b23d-5cf1dd3a9136\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:08:49.317Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "81"
+  },
+  "body": "{\"error\":\"Expected property name or '}' in JSON at position 1 (line 1 column 2)\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "45"
+  },
+  "body": "{\"error\":\"title must be 1 to 200 characters\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 413,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "36"
+  },
+  "body": "{\"error\":\"request entity too large\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"a7697bd0-343e-4071-bf26-29e6c0ae9e8e\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:08:49.327Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"37a09c0f-cd3a-4839-b842-5cab580c6f6c\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:08:49.333Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"22f597e5-58b6-40b7-885e-669988257215\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T12:08:49.337Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"4b93ac27-fa8d-4313-a1fb-d83ade059f84\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T12:08:49.312Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "26"
+  },
+  "body": "{\"error\":\"task not found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "29"
+  },
+  "body": "{\"error\":\"id must be a UUID\"}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "50"
+  },
+  "body": "{\"error\":\"limit must be an integer from 1 to 100\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 200,
+  "headers": {
+   "allow": "GET, HEAD, POST",
+   "content-type": "text/plain",
+   "x-content-type-options": "nosniff",
+   "content-length": "15"
+  },
+  "body": "GET, HEAD, POST"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "content-security-policy": "default-src 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "144"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot PUT /tasks</pre>\n</body>\n</html>\n"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "text/html; charset=utf-8",
+   "content-security-policy": "default-src 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "143"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /nope</pre>\n</body>\n</html>\n"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 40.0,
+  "bytes_sent": 8
+ }
+]

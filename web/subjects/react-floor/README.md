@@ -10,7 +10,7 @@ Neither is a framework to compare against. The two together price the runtime al
 | Item | Value |
 |---|---|
 | Framework | none; `react`, `react-dom` 19.3.1 |
-| Runtime | Subject `react-floor`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`). Subject `react-floor-node`: Node.js 24.23.0 (`node:24.23.0-alpine`), its server compiled to one ES module by `bun build`, React left as a package |
+| Runtime | Subject `react-floor`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`). Subject `react-floor-node`: Node.js 24.24.0 (`node:24.24.0-alpine`), its server compiled to one ES module by `bun build`, React left as a package |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
 

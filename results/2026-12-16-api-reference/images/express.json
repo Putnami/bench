@@ -1,0 +1,11 @@
+{
+ "subject": "express",
+ "image": "sha256:4f1b55cd9f3be7adcc10a6a4ad9aacd18a0fe23a55078aa0106fc8bf2b65a4bd",
+ "size_bytes": 91181446,
+ "build_seconds": 4,
+ "versions": {
+  "express": "5.3.0",
+  "pg": "8.23.1",
+  "node": "26.15.0"
+ }
+}

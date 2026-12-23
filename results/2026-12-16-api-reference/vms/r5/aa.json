@@ -1,0 +1,13 @@
+{
+ "subject": "bun",
+ "route": "get",
+ "passes": 10,
+ "valid_passes": 10,
+ "median_us": 18.515096598758852,
+ "median_a_us": 18.412424503882658,
+ "median_b_us": 18.60322662730928,
+ "gap": 0.010305218901175585,
+ "bound": 0.03,
+ "passed": true,
+ "spread": 0.09933583905834263
+}

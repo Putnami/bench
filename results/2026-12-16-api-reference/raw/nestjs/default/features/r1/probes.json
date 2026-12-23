@@ -1,0 +1,158 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"6e8fc77b-1b9d-42fd-9ac1-a9216eaad6aa\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:55:30.250Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "122"
+  },
+  "body": "{\"message\":\"Expected property name or '}' in JSON at position 1 (line 1 column 2)\",\"error\":\"Bad Request\",\"statusCode\":400}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "88"
+  },
+  "body": "{\"message\":[\"title must be 1 to 200 characters\"],\"error\":\"Bad Request\",\"statusCode\":400}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 413,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "55"
+  },
+  "body": "{\"statusCode\":413,\"message\":\"request entity too large\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"6ed36a48-0302-4603-8d24-0dec1c50a44e\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:55:30.258Z\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"0778d05e-f41d-4c53-a972-814024eab409\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:55:30.259Z\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"72809645-3d02-4eb0-b219-9c53a8ba5183\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:55:30.260Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "115"
+  },
+  "body": "{\"id\":\"7be75129-a04c-408c-a182-034a2546143a\",\"title\":\"features\",\"done\":true,\"createdAt\":\"2026-12-16T11:55:30.246Z\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 204,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "65"
+  },
+  "body": "{\"message\":\"task not found\",\"error\":\"Not Found\",\"statusCode\":404}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "89"
+  },
+  "body": "{\"message\":\"Validation failed (uuid is expected)\",\"error\":\"Bad Request\",\"statusCode\":400}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "84"
+  },
+  "body": "{\"message\":[\"limit must not be less than 1\"],\"error\":\"Bad Request\",\"statusCode\":400}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "15"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "72"
+  },
+  "body": "{\"message\":\"Cannot OPTIONS /tasks\",\"error\":\"Not Found\",\"statusCode\":404}"
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "68"
+  },
+  "body": "{\"message\":\"Cannot PUT /tasks\",\"error\":\"Not Found\",\"statusCode\":404}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "content-length": "67"
+  },
+  "body": "{\"message\":\"Cannot GET /nope\",\"error\":\"Not Found\",\"statusCode\":404}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": null,
+  "seconds": 40.0,
+  "bytes_sent": 8
+ }
+]

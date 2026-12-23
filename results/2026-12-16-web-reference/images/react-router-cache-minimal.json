@@ -1,0 +1,12 @@
+{
+ "subject": "react-router",
+ "part": "cache",
+ "profile": "minimal",
+ "image": "sha256:6798acaf436baba0753b737abeca2f9f877e93a0d7994c2770e87f66697e44ea",
+ "size_bytes": 70969396,
+ "build_seconds": 0,
+ "versions": {
+  "react-router": "8.5.4",
+  "runtime": "node v24.24.0"
+ }
+}

@@ -27,9 +27,9 @@
     },
   },
   "catalog": {
-    "@putnami/application": "0.6.2",
-    "@putnami/runtime": "0.6.2",
-    "@putnami/web": "0.6.2",
+    "@putnami/application": "0.7.0",
+    "@putnami/runtime": "0.7.0",
+    "@putnami/web": "0.7.0",
   },
   "packages": {
     "@biomejs/biome": ["@biomejs/biome@2.5.15", "", { "optionalDependencies": { "@biomejs/cli-darwin-arm64": "2.5.15", "@biomejs/cli-darwin-x64": "2.5.15", "@biomejs/cli-linux-arm64": "2.5.15", "@biomejs/cli-linux-arm64-musl": "2.5.15", "@biomejs/cli-linux-x64": "2.5.15", "@biomejs/cli-linux-x64-musl": "2.5.15", "@biomejs/cli-win32-arm64": "2.5.15", "@biomejs/cli-win32-x64": "2.5.15" }, "bin": { "biome": "bin/biome" } }, "sha512-WZTW4slm/pdkh92K6t/3aEN++44JD1PQ7squ7RCMLI1flHGl43DVOIGXvCjHiZgBMO1V4uYxoFNtqrIA4qGuIQ=="],
@@ -50,17 +50,17 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@2.5.15", "", { "os": "win32", "cpu": "x64" }, "sha512-yAzh4UqEImV6Hcy0zjUqNfJAsUhoD64FBQCdTG8Md/Z2wQeVP/ZmJ3XRYAs1g8J9fjTFyl2fCtc5FB5til47+g=="],
 
-    "@putnami/application": ["@putnami/application@0.6.2", "https://npm.putnami.dev/@putnami/application/-/application-0.6.2.tgz", { "dependencies": { "@putnami/migration": "0.6.2", "@putnami/runtime": "0.6.2", "@putnami/utils": "0.6.2" }, "bin": { "putnami-application-config-extract": "./bin/config-extract.js", "putnami-application-generate": "./bin/generate.js", "putnami-build": "./bin/putnami-build.js", "putnami-dev": "./bin/putnami-dev.js", "putnami-generate": "./bin/putnami-generate.js" } }, "sha256-zo7WwZEoc+jXr3K0ms8oULtM8qZxVDsEaXzwzmp03Ls=="],
+    "@putnami/application": ["@putnami/application@0.7.0", "https://npm.putnami.dev/@putnami/application/-/application-0.7.0.tgz", { "dependencies": { "@putnami/migration": "0.7.0", "@putnami/runtime": "0.7.0", "@putnami/utils": "0.7.0" }, "bin": { "putnami-application-config-extract": "./bin/config-extract.js", "putnami-application-generate": "./bin/generate.js", "putnami-build": "./bin/putnami-build.js", "putnami-dev": "./bin/putnami-dev.js", "putnami-generate": "./bin/putnami-generate.js" } }, "sha256-DLXOoH35vNYvwWwi4lMsvgSgvlS/NJVf7EE7qTa0d9s=="],
 
-    "@putnami/migration": ["@putnami/migration@0.6.2", "https://npm.putnami.dev/@putnami/migration/-/migration-0.6.2.tgz", { "dependencies": { "@putnami/runtime": "0.6.2" } }, "sha256-OxHQDaLUKuew/ay0g4/T4awbqj6nWb78i+94tdQf4g8=="],
+    "@putnami/migration": ["@putnami/migration@0.7.0", "https://npm.putnami.dev/@putnami/migration/-/migration-0.7.0.tgz", { "dependencies": { "@putnami/runtime": "0.7.0" } }, "sha256-9W4Fc25aTzO8FFXnFyeFAAYsWdEOf3TsyTXVZ9T+O8M=="],
 
-    "@putnami/runtime": ["@putnami/runtime@0.6.2", "https://npm.putnami.dev/@putnami/runtime/-/runtime-0.6.2.tgz", { "dependencies": { "@putnami/spectest": "0.6.2", "@putnami/utils": "0.6.2" } }, "sha256-TSpOUrnTjmQc/ZuEUxsiXJ24+Js2uOcY8gcisNugh2g=="],
+    "@putnami/runtime": ["@putnami/runtime@0.7.0", "https://npm.putnami.dev/@putnami/runtime/-/runtime-0.7.0.tgz", { "dependencies": { "@putnami/spectest": "0.7.0", "@putnami/utils": "0.7.0" } }, "sha256-WPdW5lNWiMR9/4X2BIcgj37Lqrh7UPTrjgGr5BH98o0=="],
 
-    "@putnami/spectest": ["@putnami/spectest@0.6.2", "https://npm.putnami.dev/@putnami/spectest/-/spectest-0.6.2.tgz", {}, "sha256-bw0kR0YZXr7Uhk8P3N+zDQpaxvwxM5SIAk7GoCzGUE8=="],
+    "@putnami/spectest": ["@putnami/spectest@0.7.0", "https://npm.putnami.dev/@putnami/spectest/-/spectest-0.7.0.tgz", {}, "sha256-MGzjqnHN1pOaQi1lnOeAeBmF/66IlH9ZHtX7mjB0K+k=="],
 
-    "@putnami/utils": ["@putnami/utils@0.6.2", "https://npm.putnami.dev/@putnami/utils/-/utils-0.6.2.tgz", {}, "sha256-m5f/qOmZlP5Qj/ZbaWHCbOw+Wq2xxOPDs/Klaw0iOVI=="],
+    "@putnami/utils": ["@putnami/utils@0.7.0", "https://npm.putnami.dev/@putnami/utils/-/utils-0.7.0.tgz", {}, "sha256-/SF8OoJgmf+lmgc9x4js8vBpfJZ1y0ZOJyCMFI7GEdk=="],
 
-    "@putnami/web": ["@putnami/web@0.6.2", "https://npm.putnami.dev/@putnami/web/-/web-0.6.2.tgz", { "dependencies": { "@putnami/application": "0.6.2", "@putnami/runtime": "0.6.2", "@putnami/utils": "0.6.2", "react": "^19.2.3", "react-dom": "^19.2.3", "react-router": "^7.14.2" }, "bin": { "putnami-react-generate": "./bin/generate.js", "putnami-web-client-build": "./bin/client-build.js", "putnami-web-manifest-budget": "./bin/manifest-budget.js", "putnami-web-manifest-diff": "./bin/manifest-diff.js" } }, "sha256-7TrZN7B6KLzCbugpGEWwBhSsxkMJFVEJEHFyU2u/XM8=="],
+    "@putnami/web": ["@putnami/web@0.7.0", "https://npm.putnami.dev/@putnami/web/-/web-0.7.0.tgz", { "dependencies": { "@putnami/application": "0.7.0", "@putnami/runtime": "0.7.0", "@putnami/utils": "0.7.0", "react": "^19.2.3", "react-dom": "^19.2.3" }, "bin": { "putnami-react-generate": "./bin/generate.js", "putnami-web-client-build": "./bin/client-build.js", "putnami-web-manifest-budget": "./bin/manifest-budget.js", "putnami-web-manifest-diff": "./bin/manifest-diff.js" } }, "sha256-bbFywasWPL/MijhUKQ7QjViVEDT7rQvg4mE6p/VL22A=="],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
@@ -72,19 +72,13 @@
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
-    "cookie": ["cookie@1.1.1", "", {}, "sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ=="],
-
     "csstype": ["csstype@3.2.4", "", {}, "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ=="],
 
     "react": ["react@19.3.1", "", {}, "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="],
 
     "react-dom": ["react-dom@19.3.1", "", { "dependencies": { "scheduler": "^0.28.0" }, "peerDependencies": { "react": "^19.3.1" } }, "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ=="],
 
-    "react-router": ["react-router@7.18.7", "", { "dependencies": { "cookie": "^1.0.1", "set-cookie-parser": "^2.6.0" }, "peerDependencies": { "@types/react": ">=18", "react": ">=18", "react-dom": ">=18" }, "optionalPeers": ["@types/react", "react-dom"] }, "sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow=="],
-
     "scheduler": ["scheduler@0.28.0", "", {}, "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="],
-
-    "set-cookie-parser": ["set-cookie-parser@2.7.3", "", {}, "sha512-irZHtTqurLna57KQG/s+fzOwv/J6XSH4cs8M/vsrY3uCaQ3S6+QJguAH0WdN47SXlk82voMZ4naWMQf8fdEoIg=="],
 
     "typescript": ["typescript@6.0.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="],
 

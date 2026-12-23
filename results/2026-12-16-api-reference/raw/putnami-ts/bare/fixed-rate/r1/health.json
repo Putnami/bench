@@ -1,0 +1,33 @@
+{
+ "rate": 14787.0,
+ "url": "http://10.77.42.10:8080/health",
+ "method": "GET",
+ "expect": 200,
+ "pattern": "\"status\"%s*:%s*\"ok\"",
+ "random_ids": 0,
+ "after": {
+  "status": 200,
+  "body_bytes": 15
+ },
+ "latency_p50_ms": 0.08573,
+ "latency_p99_ms": 0.215152,
+ "achieved_rps": 14785.635630262492,
+ "answers": 295730,
+ "statuses": {
+  "200": 295730
+ },
+ "errors": {},
+ "summary": {
+  "successRate": 1.0,
+  "total": 20.001169202,
+  "slowest": 0.001513277,
+  "fastest": 2.0944e-05,
+  "average": 9.105583881580985e-05,
+  "requestsPerSec": 14785.635630262492,
+  "totalData": 4435950,
+  "sizePerRequest": 15,
+  "sizePerSec": 221784.53445393738
+ },
+ "valid": true,
+ "invalid": []
+}

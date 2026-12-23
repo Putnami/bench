@@ -1,0 +1,9 @@
+{
+ "subject": "bun",
+ "image": "sha256:b0edabe0fbc5c7674675a5bca0c1e21fafadb97440066b07ecbb64a4e755ed56",
+ "size_bytes": 58434496,
+ "build_seconds": 7,
+ "versions": {
+  "bun": "1.4.5"
+ }
+}

@@ -1,28 +1,50 @@
 # KPIs
 
-Every KPI the `web` category reports ([web/SPEC.md](web/SPEC.md)). The id is the `kpi` column of the long-format results ([results/README.md](results/README.md)). Units are fixed: a KPI never changes unit between campaigns.
+Every KPI the `api` and `web` categories report ([api/SPEC.md](api/SPEC.md), [web/SPEC.md](web/SPEC.md)); a section that one category reports alone names it. The id is the `kpi` column of the long-format results ([results/README.md](results/README.md)). Units are fixed: a KPI never changes unit between campaigns.
 
-## Runtime
+## Runtime (`api`, `web`)
 
 | Id | Unit | Definition | How |
 |---|---|---|---|
 | `cpu_per_request` | µs | CPU time the service spends per answered request, at saturation | cgroup `cpu.stat` `usage_usec` delta over the measured window, divided by the answers with the expected status |
 | `peak_rps` | requests/s | Answers per second at saturation | wrk, 64 connections, 20 s, after a 5 s warm-up |
-| `latency_p50`, `latency_p99` | ms | Latency at the page's fixed rate (`web/harness/rates.json`) | oha, open loop, latency corrected, 20 s |
+| `latency_p50`, `latency_p99` | ms | Latency at the fixed rate of the route (`api`) or page (`web`), in `<category>/harness/rates.json` | oha, open loop, latency corrected, 20 s |
 | `memory_under_load` | MiB | Peak memory of the service during the measured window | cgroup `memory.peak`, reset before the window |
 | `bytes_per_request` | KiB | Bytes the service sends per answer at saturation, headers included, uncompressed: no client sends `Accept-Encoding` | wrk's bytes read over the measured window, divided by its requests |
 
-## Start-up and footprint
+## Start-up and footprint (`api`, `web`)
 
 | Id | Unit | Definition | How |
 |---|---|---|---|
 | `start_to_ready` | ms | From the container's start to the first `200` on `/health` | a client already running polls every 5 ms; Docker's start event is time zero; 4 starts per round, 20 in all |
-| `start_to_first_query` | ms | From the container's start to the first `200` on the page `/` | same |
+| `start_to_first_query` | ms | From the container's start to the first `200` on `GET /tasks?limit=20`, which reads the database (`api`), or on the page `/` (`web`) | same |
 | `first_request` | ms | Latency of the first real request after ready, before any warm-up | same run, one request |
 | `memory_idle` | MiB | Memory of the service 5 s after ready | cgroup `memory.current` |
 | `image_size` | MiB | Size of the service's image, uncompressed and compressed | `docker image inspect`, and the compressed layers in the registry format |
 
-## Client
+## Toolchain (`api`)
+
+| Id | Unit | Definition | How |
+|---|---|---|---|
+| `install`, `lint`, `test`, `build`, `package` | s | Wall time of each step of the subject's documented workflow | from an empty cache (`cold`) and with nothing changed (`warm`); 3 runs, median |
+
+## Features (`api`)
+
+Each feature KPI is `present` or `absent`, per subject and profile, from the probes of [api/SPEC.md](api/SPEC.md) ("Feature probes").
+
+| Id | Behavior checked from outside |
+|---|---|
+| `body_limit` | A body over the limit is refused with `413` before the handler reads it |
+| `security_headers` | The reference security headers are on every answer |
+| `origin_check` | A cross-site `POST`, `PATCH` or `DELETE` is refused |
+| `request_deadline` | A request whose body arrives too slowly is ended with `408` |
+| `method_handling` | `HEAD` and `OPTIONS` are answered; a wrong method gets `405` with `Allow` |
+| `validation_errors` | An invalid input gets `400` with a structured body and no stack trace |
+| `request_id` | Every answer carries a request id or trace header, with a value of its own |
+| `request_log` | The service writes one structured (JSON) log line or more per request |
+| `telemetry` | The service pushes metrics or traces to an OTLP collector |
+
+## Client (`web`)
 
 | Id | Unit | Definition | How |
 |---|---|---|---|
@@ -31,7 +53,7 @@ Every KPI the `web` category reports ([web/SPEC.md](web/SPEC.md)). The id is the
 | `lcp`, `tbt` | ms | Largest contentful paint and total blocking time | Chromium, empty cache, CPU slowed 4 times, 10 loads, median |
 | `hydrated` | yes/no | The page's interactive element works after load | Chromium clicks it and reads the result |
 
-## Cache (part B)
+## Cache (`web`, part B)
 
 | Id | Unit | Definition | How |
 |---|---|---|---|

@@ -49,6 +49,8 @@ for subject in "$@"; do
     esac
     log "build $subject $part${opts:+ $profile}"
     start=$(date +%s)
+    # An image left by an earlier build would be measured if this one fails: remove it first.
+    docker rmi "$img" >/dev/null 2>&1 || true
     case $(base_of "$subject") in
       putnami-web)
         [ -z "$opts" ] || { echo "putnami package takes no docker build options: $subject/$profile" >&2; exit 1; }
@@ -56,9 +58,11 @@ for subject in "$@"; do
         putnami_cli "$pin"
         v=$(cd "$dir" && "$PUTNAMI" --version)
         case $v in "putnami $pin"*) ;; *) echo "the workspace runs $v, $pin pinned" >&2; exit 1 ;; esac
+        # --no-cache: a task served from the putnami cache loads no image into Docker, so web:bench would be missing.
         (cd "$dir" && PATH="$(dirname "$PUTNAMI"):$PATH" && "$PUTNAMI" install >&2 &&
-          "$PUTNAMI" package --projects web --docker-load --docker-tag bench --platform "linux/$arch" >&2)
-        docker tag web:bench "$img" && docker rmi web:bench >/dev/null
+          "$PUTNAMI" package --projects web --no-cache --docker-load --docker-tag bench --platform "linux/$arch" >&2)
+        docker tag web:bench "$img"
+        docker rmi web:bench >/dev/null
         version=$(json_get "$dir/package.json" 'd["catalog"]["@putnami/web"]')
         # The image holds one executable compiled by Bun, and no shell: BUN_BE_BUN=1 makes it answer as
         # the bun CLI, so it prints the Bun version it embeds.

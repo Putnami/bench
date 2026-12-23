@@ -1,6 +1,6 @@
 # react-router (cache)
 
-Part B of the `react-router` subject ([web/SPEC.md](../../../SPEC.md)): the same React Router 8.5.3 framework mode,
+Part B of the `react-router` subject ([web/SPEC.md](../../../SPEC.md)): the same React Router 8.5.4 framework mode,
 versions, Dockerfile and `react-router-serve` server as part A (`../render/`). React Router keeps no page or data cache
 on the server. Its documentation offers two things instead: pre-rendering at build, and the route `headers` export to
 send `Cache-Control` to an HTTP cache. `/` is pre-rendered. Every other page runs its loader and renders for every

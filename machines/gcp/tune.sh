@@ -5,7 +5,11 @@
 # callbacks, no interrupts, and no systemd service runs there; HOUSE_CPUS (default 0-1) keep the
 # system, Docker and interrupts. No isolcpus: it takes the cores out of load balancing, so a service
 # given several of them (--cpuset-cpus=2-5) would keep all its threads on one core. MACHINE_TXT sets where the description goes (default ./machine.txt).
+# Docker is part of a campaign's definition (METHOD.md, section 5): DOCKER_PACKAGES pins the Ubuntu packages of
+# Docker, its build plugin and its runtimes to exact versions. The Ubuntu archive keeps the newest update of a
+# package only: if one is replaced, the install fails, and the pin moves with a new campaign.
 set -euo pipefail
+DOCKER_PACKAGES=${DOCKER_PACKAGES:-docker.io=29.1.3-0ubuntu3~24.04.2 docker-buildx=0.30.1-0ubuntu1~24.04.1 containerd=2.2.1-0ubuntu1~24.04.4 runc=1.3.4-0ubuntu1~24.04.1}
 SERVICE_CPUS=${SERVICE_CPUS:-2-5}
 HOUSE_CPUS=${HOUSE_CPUS:-0-1}
 MACHINE_TXT=${MACHINE_TXT:-machine.txt}
@@ -17,7 +21,10 @@ if ! grep -q "nohz_full=$SERVICE_CPUS" /proc/cmdline; then
     systemctl disable --now "$unit" >/dev/null 2>&1 || true
   done
   apt-get update -q
-  apt-get install -y -q docker.io docker-buildx postgresql-client jq python3 git curl ca-certificates
+  # shellcheck disable=SC2086 # one package per word
+  apt-get install -y -q $DOCKER_PACKAGES postgresql-client jq python3 git curl ca-certificates
+  # Hold the pinned packages: no apt run on the VM moves them during a campaign.
+  for pkg in $DOCKER_PACKAGES; do apt-mark hold "${pkg%%=*}"; done
   mkdir -p /etc/systemd/system.conf.d
   printf '[Manager]\nCPUAffinity=%s\n' "$HOUSE_CPUS" > /etc/systemd/system.conf.d/bench.conf
   # The harness runs as the login user: let it use Docker from its next session.

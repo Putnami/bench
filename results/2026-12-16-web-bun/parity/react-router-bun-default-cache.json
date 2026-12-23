@@ -1,0 +1,189 @@
+{
+ "part": "cache",
+ "pages": {
+  "/health": {
+   "status": 200,
+   "body": "ok"
+  },
+  "/": {
+   "status": 200,
+   "html_bytes": 4997,
+   "html_gzip_bytes": 1900,
+   "scripts": 6,
+   "client_js_gzip_bytes": 114693,
+   "text_ok": true,
+   "headers": {
+    "accept-ranges": "bytes",
+    "cache-control": "public, max-age=0",
+    "connection": "close",
+    "content-length": "4997",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "W/\"1385-1a27e6ca4b8\"",
+    "last-modified": "Wed, 16 Dec 2026 10:36:19 GMT",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.03
+  },
+  "/static": {
+   "status": 200,
+   "html_bytes": 137889,
+   "html_gzip_bytes": 28514,
+   "scripts": 7,
+   "client_js_gzip_bytes": 115061,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "max-age=3600, s-maxage=86400",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.84
+  },
+  "/isr": {
+   "status": 200,
+   "html_bytes": 137971,
+   "html_gzip_bytes": 28588,
+   "scripts": 7,
+   "client_js_gzip_bytes": 115101,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "s-maxage=5",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.68
+  },
+  "/tagged": {
+   "status": 200,
+   "html_bytes": 137963,
+   "html_gzip_bytes": 28566,
+   "scripts": 7,
+   "client_js_gzip_bytes": 115100,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.63
+  },
+  "/user/cached": {
+   "status": 200,
+   "html_bytes": 19894,
+   "html_gzip_bytes": 4878,
+   "scripts": 8,
+   "client_js_gzip_bytes": 115239,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, max-age=60",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.16
+  },
+  "/user/live": {
+   "status": 200,
+   "html_bytes": 19878,
+   "html_gzip_bytes": 4877,
+   "scripts": 8,
+   "client_js_gzip_bytes": 115239,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.16
+  },
+  "/user/cached#guest": {
+   "status": 200,
+   "html_bytes": 6527,
+   "html_gzip_bytes": 2117,
+   "scripts": 8,
+   "client_js_gzip_bytes": 115239,
+   "text_ok": true,
+   "headers": {
+    "cache-control": "private, max-age=60",
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/user/live#guest": {
+   "status": 200,
+   "html_bytes": 6511,
+   "html_gzip_bytes": 2116,
+   "scripts": 8,
+   "client_js_gzip_bytes": 115239,
+   "text_ok": true,
+   "headers": {
+    "connection": "close",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding"
+   },
+   "encoding": "br",
+   "scripts_encoded_unasked": {},
+   "seconds": 0.04
+  },
+  "/missing": {
+   "status": 404,
+   "not_found_ok": true,
+   "says_not_found": true
+  }
+ },
+ "ok": true,
+ "probe": {
+  "etag": [
+   "/"
+  ],
+  "x_powered_by": [],
+  "set_cookie": [],
+  "security_headers": [],
+  "head": {
+   "status": 200,
+   "allow": null
+  },
+  "options": {
+   "status": 405,
+   "allow": null
+  },
+  "compressed": {
+   "/": "br",
+   "/isr": "br",
+   "/static": "br",
+   "/tagged": "br",
+   "/user/cached": "br",
+   "/user/cached#guest": "br",
+   "/user/live": "br",
+   "/user/live#guest": "br"
+  },
+  "scripts_encoded_unasked": []
+ },
+ "requests": 87,
+ "log_lines": 39,
+ "log_lines_per_request": 0.45
+}

@@ -1,0 +1,142 @@
+{
+ "wrk_output": "Running 20s test @ http://10.77.43.10:8080/health\n  4 threads and 64 connections\n  Thread Stats   Avg      Stdev     Max   +/- Stdev\n    Latency    14.34ms   17.56ms 482.76ms   97.54%\n    Req/Sec     1.25k   249.48     2.55k    59.77%\n  Latency Distribution\n     50%   11.62ms\n     75%   13.16ms\n     90%   22.51ms\n     99%   38.15ms\n  98973 requests in 20.02s, 16.14MB read\nRequests/sec:   4943.40\nTransfer/sec:    825.51KB\nBENCH {\"requests\":98973,\"duration_us\":20021248,\"bytes\":16924383,\"errors\":{\"connect\":0,\"read\":0,\"write\":0,\"status\":0,\"timeout\":0},\"statuses\":{\"200\":98973},\"sampled\":992,\"bad_shape\":0,\"latency_us\":{\"p50\":11617,\"p90\":22513,\"p99\":38155,\"max\":482764}}\n",
+ "prime": {
+  "status": 200,
+  "seconds": 0.02
+ },
+ "warmup": {
+  "requests": 14811,
+  "duration_us": 5023920,
+  "bytes": 2532681,
+  "errors": {
+   "connect": 0,
+   "read": 0,
+   "write": 0,
+   "status": 0,
+   "timeout": 0
+  },
+  "statuses": {
+   "200": 14811
+  },
+  "sampled": 150,
+  "bad_shape": 0,
+  "latency_us": {
+   "p50": 16258,
+   "p90": 51551,
+   "p99": 734372,
+   "max": 1095900
+  }
+ },
+ "idle_wait_s": 1.0,
+ "memory_method": "memory.peak reset",
+ "wrk": {
+  "requests": 98973,
+  "duration_us": 20021248,
+  "bytes": 16924383,
+  "errors": {
+   "connect": 0,
+   "read": 0,
+   "write": 0,
+   "status": 0,
+   "timeout": 0
+  },
+  "statuses": {
+   "200": 98973
+  },
+  "sampled": 992,
+  "bad_shape": 0,
+  "latency_us": {
+   "p50": 11617,
+   "p90": 22513,
+   "p99": 38155,
+   "max": 482764
+  }
+ },
+ "expected_answers": 98973,
+ "cpu_per_request_us": 202.31504551746437,
+ "peak_rps": 4943.398133822627,
+ "memory_under_load_mib": 93.234375,
+ "service_cpu_usec": 20023727,
+ "generator_cpu_usec": 1135987,
+ "window_us": 20028256.353,
+ "generator_share": 0.014179804022603324,
+ "loadavg_before": [
+  1.89,
+  1.76,
+  1.35
+ ],
+ "loadavg_after": [
+  1.93,
+  1.78,
+  1.36
+ ],
+ "cores": {
+  "cpu0": {
+   "busy": 0.002,
+   "steal": 0.0
+  },
+  "cpu1": {
+   "busy": 0.013,
+   "steal": 0.0
+  },
+  "cpu2": {
+   "busy": 1.0,
+   "steal": 0.0
+  },
+  "cpu3": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu4": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu5": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu6": {
+   "busy": 0.0222,
+   "steal": 0.0
+  },
+  "cpu7": {
+   "busy": 0.0131,
+   "steal": 0.0
+  },
+  "cpu8": {
+   "busy": 0.011,
+   "steal": 0.0
+  },
+  "cpu9": {
+   "busy": 0.0025,
+   "steal": 0.0
+  },
+  "cpu10": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu11": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu12": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu13": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu14": {
+   "busy": 0.0,
+   "steal": 0.0
+  },
+  "cpu15": {
+   "busy": 0.0,
+   "steal": 0.0
+  }
+ },
+ "steal_max": 0.0,
+ "valid": true,
+ "invalid": []
+}

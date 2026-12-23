@@ -1,0 +1,191 @@
+[
+ {
+  "probe": "GET /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "15"
+  },
+  "body": "{\"status\":\"ok\"}"
+ },
+ {
+  "probe": "POST /tasks",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"61e47e18-cb0c-450c-bf39-0592aba3f301\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:20:10.156Z\"}"
+ },
+ {
+  "probe": "POST /tasks bad JSON",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "72"
+  },
+  "body": "{\"statusCode\":400,\"message\":\"Malformed JSON body\",\"error\":\"Bad Request\"}"
+ },
+ {
+  "probe": "POST /tasks empty title",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "91"
+  },
+  "body": "{\"statusCode\":400,\"message\":\"body.title must be 1 to 200 characters\",\"error\":\"Bad Request\"}"
+ },
+ {
+  "probe": "POST /tasks 1.1 MB",
+  "status": 413,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "104"
+  },
+  "body": "{\"statusCode\":413,\"message\":\"Payload Too Large: body exceeds 1048576 bytes\",\"error\":\"Payload Too Large\"}"
+ },
+ {
+  "probe": "POST /tasks cross-site",
+  "status": 403,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "40"
+  },
+  "body": "{\"error\":\"Cross-origin request blocked\"}"
+ },
+ {
+  "probe": "POST /tasks foreign Origin",
+  "status": 403,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "40"
+  },
+  "body": "{\"error\":\"Cross-origin request blocked\"}"
+ },
+ {
+  "probe": "POST /tasks own Origin",
+  "status": 201,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "109"
+  },
+  "body": "{\"id\":\"a1043899-d3a1-4547-8bc0-e01d8ed8a685\",\"title\":\"x\",\"done\":false,\"createdAt\":\"2026-12-16T11:20:10.160Z\"}"
+ },
+ {
+  "probe": "PATCH foreign Origin",
+  "status": 403,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "40"
+  },
+  "body": "{\"error\":\"Cross-origin request blocked\"}"
+ },
+ {
+  "probe": "DELETE foreign Origin",
+  "status": 403,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "40"
+  },
+  "body": "{\"error\":\"Cross-origin request blocked\"}"
+ },
+ {
+  "probe": "GET /tasks/{unknown}",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "65"
+  },
+  "body": "{\"statusCode\":404,\"message\":\"task not found\",\"error\":\"Not Found\"}"
+ },
+ {
+  "probe": "GET /tasks/nope",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "159"
+  },
+  "body": "{\"statusCode\":400,\"message\":\"params.id must be a valid UUID\",\"error\":\"Bad Request\",\"errors\":[{\"field\":\"params.id\",\"message\":\"params.id must be a valid UUID\"}]}"
+ },
+ {
+  "probe": "GET /tasks?limit=0",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "97"
+  },
+  "body": "{\"statusCode\":400,\"message\":\"query.limit must be an integer from 1 to 100\",\"error\":\"Bad Request\"}"
+ },
+ {
+  "probe": "HEAD /health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "content-security-policy": "frame-ancestors 'none'",
+   "x-content-type-options": "nosniff",
+   "content-length": "0"
+  },
+  "body": ""
+ },
+ {
+  "probe": "OPTIONS /tasks",
+  "status": 204,
+  "headers": {
+   "allow": "GET, HEAD, OPTIONS, POST",
+   "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+   "x-content-type-options": "nosniff"
+  },
+  "body": ""
+ },
+ {
+  "probe": "PUT /tasks",
+  "status": 405,
+  "headers": {
+   "allow": "GET, POST, HEAD, OPTIONS",
+   "content-type": "application/json",
+   "content-length": "47"
+  },
+  "body": "{\"error\":\"Method Not Allowed\",\"statusCode\":405}"
+ },
+ {
+  "probe": "GET /nope",
+  "status": 404,
+  "headers": {
+   "content-type": "application/json",
+   "content-length": "38"
+  },
+  "body": "{\"error\":\"Not Found\",\"statusCode\":404}"
+ },
+ {
+  "probe": "POST /tasks slow body",
+  "status": 408,
+  "seconds": 30.0,
+  "bytes_sent": 5
+ }
+]

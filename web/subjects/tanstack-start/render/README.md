@@ -2,7 +2,7 @@
 
 Part A of the `tanstack-start` subject ([web/SPEC.md](../../../SPEC.md)): TanStack Start with TanStack Router file routes,
 streaming SSR with full-page hydration, built with Vite and deployed the way the hosting guide documents for
-Node.js: the Nitro Vite plugin (`node-server` preset), `node .output/server/index.mjs` on `node:24.23.0-alpine`.
+Node.js: the Nitro Vite plugin (`node-server` preset), `node .output/server/index.mjs` on `node:24.24.0-alpine`.
 
 ```bash
 npm ci && npm run build && PORT=8080 npm run start                                     # on the host
@@ -15,10 +15,10 @@ docker build -t web-tanstack-start-render .                                     
 |---|---|
 | `@tanstack/react-start` | 1.170.1 (`@tanstack/start-plugin-core` 1.173.1, `@tanstack/react-start-server` 1.167.53) |
 | `@tanstack/react-router` | 1.171.0 (`@tanstack/router-core` 1.172.0) |
-| `nitro` | 3.0.261103-rc (the `latest` tag; h3 2.0.8, srvx 1.0.8) |
-| `vite` / `@vitejs/plugin-react` | 8.4.1 / 6.3.1 |
+| `nitro` | 3.0.261211-rc (the `latest` tag; h3 2.1.1, srvx 1.0.10) |
+| `vite` / `@vitejs/plugin-react` | 8.4.4 / 6.3.1 |
 | `react` / `react-dom` | 19.3.1 |
-| Runtime | Node.js 24.23.0 (`node:24.23.0-alpine`) |
+| Runtime | Node.js 24.24.0 (`node:24.24.0-alpine`) |
 
 ## How it renders
 

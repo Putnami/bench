@@ -34,12 +34,12 @@ Output goes to `$BENCH_OUT` (default `out/local`): `results.csv`, `summary.md`, 
 | `reference.sh <project> <zone> <campaign-dir> [rounds] [-- <campaign.sh options>]` | The campaign on several VMs, from a workstation: one VM per round, every scenario, then the merge and the results ([METHOD.md](../../METHOD.md), section 5). `-- --runtime bun` runs it on Bun |
 | `merge.py <campaign-dir>` | Merges the VMs' outputs under `<campaign-dir>/vms/` into one campaign. Refuses a VM that did not exit 0 or failed its A/A test, two VMs with different definitions or fixed rates, and a raw file from two VMs |
 | `setup.sh`, `teardown.sh` | The Docker network, the tools image and the Chromium image |
-| `build.sh [subjects]` | Builds each subject's images, and records each image's versions and runtime, read in the image. `putnami-web` builds with the `putnami` CLI its workspace pins (`putnami pin`, in `putnami.lock.json`) |
+| `build.sh [subjects]` | Builds each subject's images, and records each image's versions and runtime, read in the image. It first removes the image of an earlier build, and `campaign.sh` does not measure a subject whose build fails. `putnami-web` builds with the `putnami` CLI its workspace pins (`putnami pin`, in `putnami.lock.json`), without the putnami cache |
 | `parity.sh [subjects]` | The spec's parity check of every part and profile. A subject that fails is not measured. It also records each page's headers and security headers, its compression, the status of `HEAD /` and `OPTIONS /`, and the log lines per request (report only) |
 | `runtime.sh <subject> <profile> <part> <pinned\|quota> <round>` | One runtime pass: each page, warm-up then measure, with wrk; in part B, with the count of `fetchRows` calls |
 | `fixedrate.sh <subject> <profile> <part> <round>` | One fixed-rate pass: each page of `rates.json` at its rate, with oha |
-| `rates.json` | The fixed rates of [web/SPEC.md](../SPEC.md), "Scenarios": `{"<part>:<path>": requests per second}` |
-| `rates.py <out>` | Computes rates from a campaign's runtime passes: for each page, half the slowest subject's median `peak_rps` (runtime, pinned). Its output is what `rates.json` gets when the spec changes its rates |
+| `rates.json`, `rates-bun.json` | The fixed rates of the current campaign, by the rule of [web/SPEC.md](../SPEC.md), "Scenarios": `{"<part>:<path>": requests per second}`. `rates.json` for a campaign on first runtimes, the default; `rates-bun.json` for a campaign on Bun, passed with `--rates` |
+| `rates.py <out>` | Computes rates from a campaign's runtime passes: for each page, half the slowest subject's median `peak_rps` (runtime, pinned). Its output is what `rates.json` gets before a campaign |
 | `timing.sh <subject> <profile> <part> <round>` | Unloaded timing: 20 requests to warm up, then 50, one client |
 | `browser.sh <subject> <profile> <round>` | Part C in Chromium |
 | `cache.sh <subject> <profile> <round>` | The cache-behavior checks of part B, then the hydration check in Chromium |
@@ -72,6 +72,30 @@ On macOS, the Docker host is Docker Desktop's Linux VM: the core numbers are its
 ```bash
 BENCH_OUT=out/smoke WARMUP_S=2 MEASURE_S=5 RATE_S=5 web/harness/campaign.sh --rounds 1 --starts 2 --aa 0 --loads 2
 ```
+
+## Pinned versions
+
+A campaign's definition ([METHOD.md](../../METHOD.md), section 5) holds its load generators, its browser and its system. Each is pinned, so every VM of a campaign, and a later run of the same commit, gets the same ones. A pin that moves starts a new campaign.
+
+| Item | Pin | Where |
+|---|---|---|
+| Tools image base | `python:3.12.13-alpine3.22`, by digest: Python 3.12.13 on Alpine 3.22 | `tools/Dockerfile` |
+| wrk | `wrk=4.2.0-r2`, `luajit=2.1_p20240815-r1`, Alpine 3.22 packages. An Alpine mirror keeps the newest build of a package only: if one is replaced, the build fails | `tools/Dockerfile` |
+| oha | 1.17.0, the static binary of its GitHub release for the build's architecture, checked by SHA-256 | `tools/Dockerfile` |
+| Browser image | `mcr.microsoft.com/playwright:v1.65.2-noble`, by digest, with Playwright 1.65.2 from `package-lock.json` | `browser/Dockerfile` |
+| Subject runtimes | `node:24.24.0-alpine` and `oven/bun:1.4.5-alpine`, by digest; putnami-web's Bun and CLI from its `putnami.lock.json` | each subject's `Dockerfile` |
+| System image | `ubuntu-2404-noble-amd64-v20261210` | [machines/gcp/create.sh](../../machines/gcp/create.sh) |
+| Docker | `docker.io` 29.1.3, `docker-buildx`, `containerd` and `runc`, exact Ubuntu package versions | [machines/gcp/tune.sh](../../machines/gcp/tune.sh) |
+
+## Fixed rates
+
+`rates.json` holds the rates of the `fixed-rate` scenario. They are set once per campaign, on the reference machine, before its rounds, and every VM of the campaign runs at them ([METHOD.md](../../METHOD.md), section 5; `merge.py` refuses two VMs with different rates):
+
+1. On one reference VM, run the `runtime` scenario of every subject, one round: `campaign.sh --rounds 1 --scenarios runtime --aa 0`, with `--runtime bun` for a campaign on Bun.
+2. `rates.py <out>` writes `rates-computed.json`: for each page, half the lowest median `peak_rps` of every cell (subject and profile) on that page. `rates-from.json` names that cell.
+3. Copy the pages `fixed-rate` runs (`render:/`, `render:/table/1000`, `cache:/static`) to `rates.json`, or pass the file with `--rates`, and run the campaign at a committed state.
+
+A machine other than the reference never sets rates.
 
 ## Measures
 
