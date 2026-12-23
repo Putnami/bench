@@ -1,4 +1,4 @@
-# web — spec version 1
+# web — spec version 2
 
 Every subject serves the same React 19 pages, rendered on the server. Part A renders every request with every cache off: it measures the framework's rendering. Part B serves pages from each framework's own cache: it measures that cache, what it does and what it costs. Part C loads the pages in a browser.
 
@@ -103,6 +103,7 @@ No page, data or fetch cache, no static generation: each request renders. Data i
 Each page uses its framework's own cache API for the mode the page names. No CDN, no reverse proxy: HTTP headers are recorded, not used.
 
 - Data comes from `fetchRows(count, prefix)`: a 20 ms wait (a database or an upstream API), then `count` rows `{ id: i, name: "<prefix> i", price: (i * 1.5).toFixed(2) }`. A cache hit does not wait those 20 ms.
+- `fetchRows` counts its calls. On `SIGUSR2`, the process prints `bench-fetches <calls>` on its standard output; the first call sets that handler, so loading the module does nothing. The harness reads the count before and after each measured window: the calls per answer (`fetches_per_request`, [KPIS.md](../KPIS.md)) say how many answers were not cache hits.
 - The content version is a process-wide integer starting at 1; `POST /publish` increments it, invalidates the pages that show it with the framework's on-demand revalidation, and answers `{ "version": n }`.
 - The user is the `uid` cookie, a positive integer; no cookie is a guest.
 - Every page but `/health` and `/` has one interactive element, `<button id="counter">Clicked {n}</button>`, that counts clicks once the page has hydrated. `/` is the document page (Page classes).
@@ -119,6 +120,19 @@ Each page uses its framework's own cache API for the mode the page names. No CDN
 | `POST /publish` | | increments the content version, revalidates `content` |
 
 Where a framework has no cache for a mode, its subject does what its documentation offers instead, and the results say so.
+
+**One process.** The service is one process, and its cache lives in that process's memory. `POST /publish` invalidates that copy, and `/tagged` measures nothing else: with several instances and in-memory caches, each one holds its own copy, and a purge on one does not reach the others. A deployment on several instances needs a shared cache, or an invalidation sent to each of them, which this category does not measure.
+
+**Hits and regenerations.** `/isr` is regenerated during the measured window, once its content is 5 s old, so its `cpu_per_request` holds the cache hits and the regenerations together. `fetches_per_request` separates them: it counts the regenerations per answer. Where the framework caches `/tagged`, that page is the reference on hits alone: nothing invalidates it during the window.
+
+### Variants of a page
+
+A subject can serve a page a second way its framework documents, on a route of its own below the page: same text, another cache option. A variant passes the parity check of its page. It runs `runtime` for the compared profile, after the spec's pages, and the ISR freshness check. The summary shows a page and its variants in a table of their own; no table that compares subjects shows a variant.
+
+| Subject | Variant | What differs from `/isr` |
+|---|---|---|
+| next-cc | `/isr/short` | A short-lived cache, `cacheLife({ stale: 5, revalidate: 5, expire: 60 })`: Next.js leaves it out of the prerender and puts it into the page on every request |
+| next-cc | `/isr/page` | `'use cache'` on the page, not on a component inside `<Suspense>` |
 
 ## Part C: the page in a browser
 
@@ -145,7 +159,7 @@ Each scenario runs the compared profile of every subject (Pairs). The other prof
 
 | Scenario | What runs | Rounds | KPIs |
 |---|---|---|---|
-| `runtime` | Part A pages at saturation, service pinned to 1 CPU; part B pages as cache hits, the user pages under 1,000 users in turn. Every page for the compared profile, the representative pages for the other profiles | 5 | `cpu_per_request`, `peak_rps`, `memory_under_load` |
+| `runtime` | Part A pages at saturation, service pinned to 1 CPU; part B pages as cache hits. The user pages go through 1,000 users in turn, each user's page requested once before the warm-up; `/user/cached` runs a second time for user 1 alone, its control (`/user/cached as user 1`). Every page for the compared profile, the representative pages for the other profiles | 5 | `cpu_per_request`, `peak_rps`, `memory_under_load`, `bytes_per_request`; part B: `fetches_per_request` |
 | `runtime-quota` | The same with `--cpus=1` over the four service cores: the anchors (react-floor, putnami-web), part A `/` and `/table/1000` | 5 | the same |
 | `fixed-rate` | Part A `/` and `/table/1000`, part B `/static`, each at the campaign's fixed rate: half the lowest `peak_rps` of the subjects on that page, computed once per campaign on the reference machine and published with its results (`rates.json`; [METHOD.md](../METHOD.md), section 5). A partial update runs at the rates of its campaign | 3 | `latency_p50`, `latency_p99` |
 | `timing` | Unloaded, one client, every page | 3 | `ttfb`, `first_content`, `last_byte` |

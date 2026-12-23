@@ -4,13 +4,14 @@ import { fetchRows } from "../../lib/content";
 import { Counter } from "../counter";
 import { Rows } from "../rows";
 
-// ISR on time: the content is cached and revalidated once 5 s have passed. A cache that short is
-// not prerendered: Next.js asks for it inside <Suspense>, served from its cache at request time.
-// `expire` stays under 5 minutes, the documented form of a short-lived cache: with `expire` at a year,
-// the content rendered at build was served for good and never revalidated.
+// ISR on time: the content is cached and revalidated once 5 s have passed. With `expire` at 10 minutes
+// the cache is not short-lived, so Next.js prerenders the whole page at build (`next build` lists /isr
+// as static, revalidate 5s, expire 10m) and serves it from its cache, regenerated in the background
+// once 5 s have passed. A short-lived cache, `expire` under 5 minutes, is left out of the prerender:
+// a dynamic hole inside <Suspense>, put into the page's shell on every request.
 async function IsrContent() {
   "use cache";
-  cacheLife({ stale: 5, revalidate: 5, expire: 60 });
+  cacheLife({ stale: 60, revalidate: 5, expire: 600 });
   const generatedAt = Date.now();
   const items = await fetchRows(1000);
   return (

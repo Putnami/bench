@@ -8,6 +8,7 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Astro with the React integr
 | Runtime | Subject `astro`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `astro-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
+| Review request | [withastro/community-support#18](https://github.com/withastro/community-support/discussions/18), opened on 2026-12-08 |
 
 ## Profiles
 

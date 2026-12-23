@@ -14,8 +14,9 @@ for subject in "$@"; do
     for part in $(parts_of "$subject"); do
       name=$subject-$profile-$part
       svc_start "$subject" "$profile" "$part" pinned
-      lines=0
-      if svc_wait && lines=$(svc_log_lines) && tools python3 /w/parity.py "$part" "http://$SVC_IP:8080" "/out/parity/$name.json"; then
+      lines=0 variants=()
+      for page in $(variants_of "$subject" "$part"); do variants+=("$(path_of "$page")"); done
+      if svc_wait && lines=$(svc_log_lines) && tools python3 /w/parity.py "$part" "http://$SVC_IP:8080" "/out/parity/$name.json" ${variants[@]+"${variants[@]}"}; then
         log "parity $name: ok"
       else
         log "parity $name: FAILED ($OUT/parity/$name.json)"; failed=1

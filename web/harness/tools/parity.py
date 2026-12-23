@@ -1,6 +1,7 @@
 """Parity check (web/SPEC.md): every page answers with the visible text the spec gives it.
 
-usage: parity.py <part> <base-url> <out.json>
+usage: parity.py <part> <base-url> <out.json> [<variant path>...]
+A variant of a page (web/SPEC.md, "Variants of a page"), such as /isr/short, has the text of its page, /isr.
 Visible text: the HTML with <script>, <style>, <template> and <head> removed, comments and hidden
 <div>s removed, every tag removed, the Suspense fallback ("Loading") dropped, whitespace collapsed,
 and compared as a sorted list of words: React moves streamed segments to the end of the document.
@@ -61,6 +62,8 @@ PAGES = {
         "/user/live#guest": (layout("Hello guest Clicked 0"), layout("Hello guest Clicked 0 Id Name Price")),
     },
 }[part]
+for variant in sys.argv[4:]:
+    PAGES[variant] = PAGES[variant.rsplit("/", 1)[0]]
 NOT_FOUND = {"render": ["/missing", "/table/0", "/table/5001"], "cache": ["/missing"]}[part]
 
 

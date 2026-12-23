@@ -45,6 +45,7 @@ MEASURE_S=${MEASURE_S:-20}
 RATE_S=${RATE_S:-20}                 # the fixed-rate window
 GEN_MAX=${GEN_MAX:-0.8}              # a generator above this share of its threads' CPU invalidates the pass
 USERS=1000                           # the users the part B user pages rotate through
+DOCKER_SOCK=${DOCKER_SOCK:-/var/run/docker.sock} # the Engine's socket, mounted in the tools to count fetchRows (runtime.sh)
 # Every client sends a browser User-Agent: bot detection (isbot in React Router and TanStack Start,
 # react-streaming in Vike) answers a crawler, or a request without a User-Agent, with a buffered document.
 UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36'
@@ -111,18 +112,25 @@ quota_of() { case $1 in render) echo "home table-1000" ;; cache) echo "" ;; esac
 RATES=$HARNESS/rates.json
 
 # pages_of <part> [runtime]: the pages of a part. The runtime scenarios leave part B's /health out: the
-# same server answers it in part A.
+# same server answers it in part A. They add user-one, /user/cached for user 1 alone: the control of
+# user-cached, which goes through 1,000 users (web/SPEC.md, "Scenarios").
 pages_of() {
   case $1 in
     render) echo "health home table-100 table-1000 nested stream" ;;
-    cache) [ "${2:-}" = runtime ] && echo "home static isr tagged user-cached user-live" || echo "health home static isr tagged user-cached user-live" ;;
+    cache) [ "${2:-}" = runtime ] && echo "home static isr tagged user-cached user-one user-live" || echo "health home static isr tagged user-cached user-live" ;;
   esac
+}
+# variants_of <subject> <part>: the variants of a page the subject has beside the spec's pages (web/SPEC.md,
+# "Variants of a page"). runtime.sh, parity.sh and cache.sh add them; no table that compares subjects shows them.
+variants_of() {
+  case $(base_of "$1")/$2 in next-cc/cache) echo "isr-short isr-page" ;; esac
 }
 path_of() {
   case $1 in
     health) echo /health ;; home) echo / ;; table-100) echo /table/100 ;; table-1000) echo /table/1000 ;;
     nested) echo /nested/a/b/c ;; stream) echo /stream ;; static) echo /static ;; isr) echo /isr ;;
-    tagged) echo /tagged ;; user-cached) echo /user/cached ;; user-live) echo /user/live ;;
+    isr-short) echo /isr/short ;; isr-page) echo /isr/page ;;
+    tagged) echo /tagged ;; user-cached | user-one) echo /user/cached ;; user-live) echo /user/live ;;
   esac
 }
 # pattern_of <part> <page>: a Lua pattern the body of a right answer matches (checked on 1 answer in 100).
@@ -136,7 +144,7 @@ pattern_of() {
     render/nested) echo '#l3%-5' ;;
     render/stream) echo '50</li>' ;;
     cache/home) echo 'Hello cache' ;;
-    cache/static | cache/isr | cache/tagged) echo 'Item 1000<' ;;
+    cache/static | cache/isr | cache/isr-* | cache/tagged) echo 'Item 1000<' ;;
     cache/user-*) echo 'item 100<' ;;
   esac
 }
@@ -144,10 +152,12 @@ log() { printf '%s %s\n' "$(date -u +%H:%M:%S)" "$*" >&2; }
 
 # tools_on <cpus> <command...>, tools <command...>: runs the tools image on the given cores (tools: the
 # probe cores), with the host's cgroups (to read the service's counters) and the output directory
-# mounted. On Docker Desktop, the host is the Docker VM: its cgroups and its /proc/stat.
+# mounted. On Docker Desktop, the host is the Docker VM: its cgroups and its /proc/stat. TOOLS_ARGS, an
+# array, adds docker run arguments: runtime.sh mounts the Engine's socket there for part B.
 tools_on() {
   local cpus=$1; shift
-  docker run --rm --network "$NET" --cpuset-cpus="$cpus" -e UA="$UA" -v /sys/fs/cgroup:/host/cgroup -v "$OUT:/out" "$TOOLS" "$@"
+  docker run --rm --network "$NET" --cpuset-cpus="$cpus" -e UA="$UA" -v /sys/fs/cgroup:/host/cgroup -v "$OUT:/out" \
+    ${TOOLS_ARGS[@]+"${TOOLS_ARGS[@]}"} "$TOOLS" "$@"
 }
 tools() { tools_on "$PROBE_CPUS" "$@"; }
 # browser <command...>: runs the Chromium image on the probe cores.

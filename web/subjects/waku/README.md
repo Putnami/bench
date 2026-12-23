@@ -8,8 +8,11 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Waku, the minimal React Ser
 | Runtime | Subject `waku`: Node.js 24.24.0 (`node:24.24.0-alpine`). Subject `waku-bun`: Bun 1.4.5 (`oven/bun:1.4.5-alpine`), for a campaign on Bun ([On Bun](#on-bun)) |
 | Parts | A ([render/](render/README.md)), B ([cache/](cache/README.md)), C (in the images of A and B) |
 | Reviewer | none yet |
+| Review request | [wakujs/waku#2499](https://github.com/wakujs/waku/discussions/2499), opened on 2026-12-08 |
 
 Waku 1.0 is a release candidate: no stable 1.0 exists yet.
+
+`waku-cache` is experimental, and the usage Waku recommends is `render: 'static'`, with lazy slices for the parts that are dynamic and matter less ([answer of a Waku maintainer](https://github.com/wakujs/waku/discussions/2499)). `/` and `/static` use `render: 'static'`; `/isr`, `/tagged` and `/user/cached` need a cache, so their results are those of `waku-cache`.
 
 ## Profiles
 
