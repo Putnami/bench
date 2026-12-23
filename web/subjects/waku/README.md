@@ -12,6 +12,8 @@ The `web` workload ([web/SPEC.md](../../SPEC.md)) on Waku, the minimal React Ser
 
 Waku 1.0 is a release candidate: no stable 1.0 exists yet.
 
+`waku-cache` is experimental, and the usage Waku recommends is `render: 'static'`, with lazy slices for the parts that are dynamic and matter less ([answer of a Waku maintainer](https://github.com/wakujs/waku/discussions/2499)). `/` and `/static` use `render: 'static'`; `/isr`, `/tagged` and `/user/cached` need a cache, so their results are those of `waku-cache`.
+
 ## Profiles
 
 | Profile | What changes |

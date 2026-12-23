@@ -49,6 +49,11 @@ https://docs.astro.build/en/guides/endpoints/ (`POST` endpoint).
   body type when its `Origin` header is not the server's own origin (`http://localhost:<PORT>`, because no
   `security.allowedDomains` is set) and it has no `Sec-Fetch-Site: same-origin`. A `POST /publish` without an
   `Origin` header passes. The default is kept.
+- **One process.** The memory provider holds its entries in the server's process, and `POST /publish` purges them there.
+  With several instances, each one holds its own copy, and a purge on one does not clear the others: `/tagged` measures
+  one instance ([web/SPEC.md](../../../SPEC.md), part B, "One process").
+- **Hits and background renders.** Under load, the CPU per request of `/isr` holds the hits and the background renders.
+  `fetches_per_request` counts those renders; `/tagged` is the same cache on hits alone.
 - **No request coalescing.** On a miss (the first request, or the first after a purge), every concurrent request
   renders the page. During the `swr` window, every request that gets the stale page starts its own background
   render until one of them stores the new page.
