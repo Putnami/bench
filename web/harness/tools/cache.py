@@ -1,7 +1,7 @@
 """The cache-behavior scenario (web/SPEC.md, part B): checks of one subject's caches, from outside, on an
 unloaded service.
 
-usage: cache.py <base-url> <out.json> [<service container id>]
+usage: cache.py <base-url> <out.json> [<service container id> [<variant of /isr>...]]
 With the container id, publish also reads the service's CPU (its cgroup, mounted at /host/cgroup).
 Checks, in this order (each one's method is in its function):
   pages      every page 200 with its markers; HTML, gzip and client JavaScript bytes; the visible text's digest
@@ -12,6 +12,7 @@ Checks, in this order (each one's method is in its function):
   publish    where a publication rebuilds /tagged and what it costs: 10 publishes read by one reader, then 10
              read by 64 readers at once; the time of the POST and of the first read, and the service's CPU
   miss_hit   30 new users: the first request (cache miss) against the next five (hits), on both user pages
+  variants   the isr check on each variant of /isr the subject has (web/SPEC.md, "Variants of a page")
 The service and this script share the host's clock, so ages are exact to the millisecond.
 """
 import concurrent.futures, gzip, hashlib, html, json, os, random, re, statistics, sys, threading, time, urllib.error, urllib.request
@@ -20,6 +21,7 @@ import cgroup
 
 BASE, OUT = sys.argv[1].rstrip("/"), sys.argv[2]
 SVC = cgroup.of_container(sys.argv[3]) if len(sys.argv) > 3 else None
+VARIANTS = sys.argv[4:]
 READERS = 64      # the readers of a burst: the connections of the load at saturation (METHOD.md, section 4)
 DATA_WAIT_MS = 20  # fetchRows waits 20 ms (web/SPEC.md, part B): a render of /tagged takes 20 ms at least
 UA = os.environ["UA"]
@@ -138,14 +140,14 @@ def isolation():
     return out
 
 
-def isr():
-    """Poll /isr every 50 ms for 21 s (4 periods of 5 s), from the first request the page gets after the
+def isr(path="/isr"):
+    """Poll /isr, or a variant of it, every 50 ms for 21 s (4 periods of 5 s), from the first request the page gets after the
     service starts. The first content served can be the build's: how long it is served is reported apart
     (build_content_served_ms), and the ages after it (steady) show how stale the page gets at most."""
     polls = []  # (seconds since the first poll, generatedAt, age ms, latency ms)
     t0 = time.time()
     while time.time() < t0 + 21:
-        _, _, body, ms = get("/isr")
+        _, _, body, ms = get(path)
         now = time.time()
         m = re.search(r'id="generated-at">(\d+)<', body.decode())
         if m:
@@ -287,5 +289,7 @@ def miss_hit():
 result = {}
 for check in (isr, pages, headers, nonce, isolation, publish, miss_hit):
     result[check.__name__] = check()
+if VARIANTS:
+    result["isr_variants"] = {path: isr(path) for path in VARIANTS}
 json.dump(result, open(OUT, "w"), indent=1)
 print(f"cache-behavior -> {OUT}", file=sys.stderr)

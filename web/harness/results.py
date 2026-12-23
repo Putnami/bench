@@ -18,9 +18,12 @@ OUT = sys.argv[1]
 CAMPAIGN = os.environ.get("CAMPAIGN", os.path.basename(os.path.abspath(OUT)))
 PATHS = {"health": "/health", "home": "/", "table-100": "/table/100", "table-1000": "/table/1000",
          "nested": "/nested/a/b/c", "stream": "/stream", "static": "/static", "isr": "/isr", "tagged": "/tagged",
+         "isr-short": "/isr/short", "isr-page": "/isr/page",
          "user-cached": "/user/cached", "user-one": "/user/cached as user 1", "user-live": "/user/live"}
 CACHE_PAGES = {"home": "/", "static": "/static", "isr": "/isr", "tagged": "/tagged", "user-cached": "/user/cached",
                "user-live": "/user/live"}
+# The variants of a page (web/SPEC.md, "Variants of a page"): a table of their own, never a column across subjects.
+VARIANTS = {"/isr": ("/isr/short", "/isr/page")}
 # id, key of the raw JSON, unit, scale, digits. fetches_per_request: part B only (measure.py counts fetchRows there).
 RUNTIME_KPIS = (("cpu_per_request", "cpu_per_request_us", "µs", 1, 2), ("peak_rps", "peak_rps", "requests/s", 1, 2),
                 ("memory_under_load", "memory_under_load_mib", "MiB", 1, 2),
@@ -167,10 +170,10 @@ for path in sorted(glob.glob(f"{OUT}/raw/*/*/cache-behavior/r*/cache.json")):
             row(subject, profile, scenario, "", item, "hydrated_from_cache", rnd, "yes" if hy["hit"]["hydrated"] else "no", "yes/no", date)
     for name, iso in c["isolation"].items():
         row(subject, profile, scenario, "", f"cache:{CACHE_PAGES[name]}", "user_isolation", rnd, iso["wrong_user"], "wrong answers", date)
-    isr = c["isr"]
-    for kpi, key in (("isr_age_p50", "steady_age_ms_p50"), ("isr_age_max", "steady_age_ms_max")):
-        if isr.get(key) is not None:
-            row(subject, profile, scenario, "", "cache:/isr", kpi, rnd, isr[key], "ms", date)
+    for page, isr in {"/isr": c["isr"], **c.get("isr_variants", {})}.items():
+        for kpi, key in (("isr_age_p50", "steady_age_ms_p50"), ("isr_age_max", "steady_age_ms_max")):
+            if isr.get(key) is not None:
+                row(subject, profile, scenario, "", f"cache:{page}", kpi, rnd, isr[key], "ms", date)
     pub = c["publish"]
     if "error" in pub:
         bad(subject, profile, scenario, rnd, "cache:/tagged", pub["error"])
@@ -333,6 +336,21 @@ for part, name in (("render", "part A"), ("cache", "part B")):
         lines += table(f"{name}, fixed-rate: {kpi} ms", "fixed-rate", kpi, part, fmt="{:.2f}")
     for kpi in ("ttfb", "first_content", "last_byte"):
         lines += table(f"{name}, timing: {kpi} ms", "timing", kpi, part, fmt="{:.2f}")
+
+
+VARIANT_KPIS = (("runtime", "cpu_per_request", "cpu_per_request µs", "{:.0f}"), ("runtime", "peak_rps", "peak_rps", "{:.0f}"),
+                ("runtime", "bytes_per_request", "bytes_per_request KiB", "{:.1f}"),
+                ("runtime", "fetches_per_request", "fetches_per_request", "{:.4f}"),
+                ("cache-behavior", "isr_age_p50", "isr_age_p50 ms", "{:.0f}"), ("cache-behavior", "isr_age_max", "isr_age_max ms", "{:.0f}"))
+for page, variants in VARIANTS.items():
+    measured = [(s, p) for s, p in compared_cells if any(r["subject"] == s and r["profile"] == p and r["item"] in
+                                                         [f"cache:{v}" for v in variants] for r in rows)]
+    if measured:
+        lines += [f"## part B, variants of {page}: median (min-max)", "", "The page and its variants in one subject (web/SPEC.md,"
+                  " \"Variants of a page\").", "", "| subject | profile | page | " + " | ".join(k[2] for k in VARIANT_KPIS) + " |",
+                  "|---|---|---|" + "---|" * len(VARIANT_KPIS)]
+        lines += [f"| {s} | {p} | {v} | " + " | ".join(med(s, p, sc, f"cache:{v}", k, fmt=f) for sc, k, _, f in VARIANT_KPIS) + " |"
+                  for s, p in measured for v in (page, *variants)] + [""]
 
 
 def median_of(subject, profile, scenario, item, kpi):

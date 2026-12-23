@@ -120,10 +120,16 @@ pages_of() {
     cache) [ "${2:-}" = runtime ] && echo "home static isr tagged user-cached user-one user-live" || echo "health home static isr tagged user-cached user-live" ;;
   esac
 }
+# variants_of <subject> <part>: the variants of a page the subject has beside the spec's pages (web/SPEC.md,
+# "Variants of a page"). runtime.sh, parity.sh and cache.sh add them; no table that compares subjects shows them.
+variants_of() {
+  case $(base_of "$1")/$2 in next-cc/cache) echo "isr-short isr-page" ;; esac
+}
 path_of() {
   case $1 in
     health) echo /health ;; home) echo / ;; table-100) echo /table/100 ;; table-1000) echo /table/1000 ;;
     nested) echo /nested/a/b/c ;; stream) echo /stream ;; static) echo /static ;; isr) echo /isr ;;
+    isr-short) echo /isr/short ;; isr-page) echo /isr/page ;;
     tagged) echo /tagged ;; user-cached | user-one) echo /user/cached ;; user-live) echo /user/live ;;
   esac
 }
@@ -138,7 +144,7 @@ pattern_of() {
     render/nested) echo '#l3%-5' ;;
     render/stream) echo '50</li>' ;;
     cache/home) echo 'Hello cache' ;;
-    cache/static | cache/isr | cache/tagged) echo 'Item 1000<' ;;
+    cache/static | cache/isr | cache/isr-* | cache/tagged) echo 'Item 1000<' ;;
     cache/user-*) echo 'item 100<' ;;
   esac
 }

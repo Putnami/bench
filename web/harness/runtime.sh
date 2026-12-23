@@ -22,7 +22,8 @@ if [ "$part" = cache ]; then
   TOOLS_ARGS=(-v "$DOCKER_SOCK:/var/run/docker.sock")
 fi
 
-for page in ${PAGES:-$(pages_of "$part" runtime)}; do
+# The variants of a page come last, so the spec's pages run on the same service as in every other subject.
+for page in ${PAGES:-$(pages_of "$part" runtime) $(variants_of "$subject" "$part")}; do
   url=http://$SVC_IP:8080$(path_of "$page")
   case $page in
     user-one) args=(-s /w/users.lua "$url" -- expect=200 "pattern=$(pattern_of "$part" "$page")" users=1) ;;

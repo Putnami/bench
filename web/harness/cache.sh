@@ -2,6 +2,7 @@
 # One cache-behavior pass (part B): on a fresh container pinned to 1 CPU, cache.py (headers and 304,
 # CSP on a cache hit, user isolation, ISR freshness, on-demand revalidation and its rebuild, miss against
 # hit), then the hydration check in Chromium (browser.cjs hydrate).
+# The variants of /isr the subject has get the ISR freshness check too.
 # usage: cache.sh <subject> <profile> <round> [<dir>]   Writes <dir>/cache.json and <dir>/hydrate.json.
 source "$(dirname "$0")/lib.sh"
 subject=$1 profile=$2 round=$3
@@ -12,7 +13,9 @@ svc_start "$subject" "$profile" cache pinned
 trap 'svc_stop "$dir/service.log"' EXIT
 svc_wait
 log "cache-behavior $subject/$profile r$round"
-tools python3 /w/cache.py "http://$SVC_IP:8080" "/out/$rel/cache.json" "$(svc_id)"
+variants=()
+for page in $(variants_of "$subject" cache); do variants+=("$(path_of "$page")"); done
+tools python3 /w/cache.py "http://$SVC_IP:8080" "/out/$rel/cache.json" "$(svc_id)" ${variants[@]+"${variants[@]}"}
 browser node /w/browser.cjs hydrate "http://$SVC_IP:8080" "/out/$rel/hydrate.json"
 python3 - "$dir" <<'PY' >&2
 import json, sys
